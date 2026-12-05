@@ -1,0 +1,14 @@
+{
+  "regular-field-negative-repair-257": {
+    "source": "890e7381b20a3e3f0b0c0210e96a2828a7d4240ffdee8b28110a528395c8498a",
+    "binary": "82bf5bf1eff090043e0a63f916230f841eb9b02783ea55e45cfbdab7e6aadebe",
+    "test": "fbe170a674ceb3a54287e4e3404de8ebe86b5b1dcd0539bd8470a72c083b25fb",
+    "result": "4608 planted coefficient errors repaired, 46 collision checks passed"
+  },
+  "billion-packed-cubic-repair-127": {
+    "source": "edce834cdbd622ff05f169236463521434a4d0159c62e114bb529e03f2d1f758",
+    "binary": "0d4d9f5a153da98ee44bb6d5383c5e220a8865f6d97055d98b539b0ca8b2e0c5",
+    "test": "fbe170a674ceb3a54287e4e3404de8ebe86b5b1dcd0539bd8470a72c083b25fb",
+    "result": "4608 planted coefficient errors repaired, 46 collision checks passed"
+  }
+}

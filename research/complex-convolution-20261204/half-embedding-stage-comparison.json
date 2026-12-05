@@ -1,0 +1,1460 @@
+{
+  "original": "7facb4c16badb726cf24235f8dddf5036456641a246b9926de64913502c6d453",
+  "source": "1ba35c3e1160a2f8a2912bf1c3f8eff8d2eaf38a7da02e420132d9a097d722cc",
+  "binary": "364dec98646fc68628ba0efbe4d99c78cfa515815edf8f16ee938605f1ef6055",
+  "cpu": 4,
+  "cases": [
+    "max_random_00",
+    "max_random_01",
+    "max_ans_zero_00",
+    "fft_killer_00",
+    "fft_killer_07",
+    "fft_killer_09"
+  ],
+  "samples": [
+    {
+      "case": "max_random_00",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1465703,
+        "lift": 1565759,
+        "transforms": 4191112,
+        "interpolate": 1108715,
+        "verify": 651168,
+        "other_arithmetic": 86291,
+        "write": 3820907
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1546582,
+        "lift": 1430056,
+        "transforms": 4394561,
+        "interpolate": 1070713,
+        "verify": 672739,
+        "other_arithmetic": 95128,
+        "write": 3761095
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1799436,
+        "lift": 1513681,
+        "transforms": 4616076,
+        "interpolate": 1097302,
+        "verify": 698496,
+        "other_arithmetic": 95790,
+        "write": 3984265
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1824192,
+        "lift": 1798114,
+        "transforms": 4991238,
+        "interpolate": 1257012,
+        "verify": 836315,
+        "other_arithmetic": 109023,
+        "write": 4007478
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1820296,
+        "lift": 1660456,
+        "transforms": 4936115,
+        "interpolate": 1232475,
+        "verify": 767154,
+        "other_arithmetic": 104907,
+        "write": 4039867
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1754592,
+        "lift": 1449020,
+        "transforms": 4606199,
+        "interpolate": 1147688,
+        "verify": 783676,
+        "other_arithmetic": 112379,
+        "write": 4273114
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1482714,
+        "lift": 1564899,
+        "transforms": 4601577,
+        "interpolate": 1100629,
+        "verify": 727811,
+        "other_arithmetic": 101861,
+        "write": 3812831
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1307918,
+        "lift": 1531042,
+        "transforms": 4393099,
+        "interpolate": 1169087,
+        "verify": 692776,
+        "other_arithmetic": 93696,
+        "write": 3781474
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1353874,
+        "lift": 1559407,
+        "transforms": 4360557,
+        "interpolate": 1140163,
+        "verify": 694369,
+        "other_arithmetic": 98836,
+        "write": 3778740
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1248396,
+        "lift": 1405070,
+        "transforms": 4465956,
+        "interpolate": 1073338,
+        "verify": 723465,
+        "other_arithmetic": 90188,
+        "write": 3778278
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1358924,
+        "lift": 1414077,
+        "transforms": 4460964,
+        "interpolate": 1080350,
+        "verify": 706953,
+        "other_arithmetic": 95438,
+        "write": 3978455
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 0,
+      "accepted": 1,
+      "ns": {
+        "read": 1290545,
+        "lift": 1610101,
+        "transforms": 4482919,
+        "interpolate": 1169347,
+        "verify": 688989,
+        "other_arithmetic": 101850,
+        "write": 3948887
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1361877,
+        "lift": 1400340,
+        "transforms": 4469623,
+        "interpolate": 1061186,
+        "verify": 689391,
+        "other_arithmetic": 88776,
+        "write": 3791434
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1258285,
+        "lift": 1522351,
+        "transforms": 4386755,
+        "interpolate": 1143149,
+        "verify": 689179,
+        "other_arithmetic": 91851,
+        "write": 3825899
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1343001,
+        "lift": 1542075,
+        "transforms": 4343847,
+        "interpolate": 1142718,
+        "verify": 711291,
+        "other_arithmetic": 91010,
+        "write": 3713969
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1253224,
+        "lift": 1410659,
+        "transforms": 4401375,
+        "interpolate": 1053971,
+        "verify": 727231,
+        "other_arithmetic": 92754,
+        "write": 3771796
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1314909,
+        "lift": 1398576,
+        "transforms": 4405964,
+        "interpolate": 1074349,
+        "verify": 679352,
+        "other_arithmetic": 91261,
+        "write": 3757650
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1222167,
+        "lift": 1521044,
+        "transforms": 4470362,
+        "interpolate": 1160381,
+        "verify": 671636,
+        "other_arithmetic": 107462,
+        "write": 3704058
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1684672,
+        "lift": 1514072,
+        "transforms": 4279509,
+        "interpolate": 1132168,
+        "verify": 680192,
+        "other_arithmetic": 94036,
+        "write": 3784772
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1552714,
+        "lift": 1406643,
+        "transforms": 4364134,
+        "interpolate": 1055876,
+        "verify": 682316,
+        "other_arithmetic": 90859,
+        "write": 3784971
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1654756,
+        "lift": 1397775,
+        "transforms": 4364896,
+        "interpolate": 1083226,
+        "verify": 717543,
+        "other_arithmetic": 104836,
+        "write": 3760405
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1529620,
+        "lift": 1522155,
+        "transforms": 4387010,
+        "interpolate": 1164260,
+        "verify": 700469,
+        "other_arithmetic": 92063,
+        "write": 3683780
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1625222,
+        "lift": 1525443,
+        "transforms": 4418107,
+        "interpolate": 1137529,
+        "verify": 672699,
+        "other_arithmetic": 91751,
+        "write": 3677640
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 1,
+      "accepted": 1,
+      "ns": {
+        "read": 1582292,
+        "lift": 1434202,
+        "transforms": 4362572,
+        "interpolate": 1069812,
+        "verify": 677588,
+        "other_arithmetic": 97501,
+        "write": 3692940
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1687687,
+        "lift": 1527456,
+        "transforms": 4332817,
+        "interpolate": 1155442,
+        "verify": 685402,
+        "other_arithmetic": 90729,
+        "write": 3740547
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1534580,
+        "lift": 1468659,
+        "transforms": 4383379,
+        "interpolate": 1067587,
+        "verify": 681294,
+        "other_arithmetic": 99046,
+        "write": 3740526
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1364291,
+        "lift": 1356199,
+        "transforms": 4315122,
+        "interpolate": 1049643,
+        "verify": 672368,
+        "other_arithmetic": 95458,
+        "write": 3751240
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1479107,
+        "lift": 1816177,
+        "transforms": 4878195,
+        "interpolate": 1166443,
+        "verify": 749732,
+        "other_arithmetic": 94817,
+        "write": 3770975
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1699828,
+        "lift": 1552023,
+        "transforms": 4372139,
+        "interpolate": 1150362,
+        "verify": 687316,
+        "other_arithmetic": 90209,
+        "write": 3714177
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1532187,
+        "lift": 1407314,
+        "transforms": 4399679,
+        "interpolate": 1079180,
+        "verify": 685162,
+        "other_arithmetic": 89196,
+        "write": 3769351
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1324048,
+        "lift": 1375913,
+        "transforms": 4369203,
+        "interpolate": 1084720,
+        "verify": 717912,
+        "other_arithmetic": 94235,
+        "write": 3725428
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1182533,
+        "lift": 1586629,
+        "transforms": 4424318,
+        "interpolate": 1138620,
+        "verify": 688919,
+        "other_arithmetic": 91261,
+        "write": 3671961
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 1668050,
+        "lift": 1539229,
+        "transforms": 4442131,
+        "interpolate": 1240099,
+        "verify": 707222,
+        "other_arithmetic": 110627,
+        "write": 4127630
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 2026151,
+        "lift": 1743051,
+        "transforms": 6301579,
+        "interpolate": 1804657,
+        "verify": 1230212,
+        "other_arithmetic": 157484,
+        "write": 5883467
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 2709358,
+        "lift": 3132761,
+        "transforms": 12322503,
+        "interpolate": 3195629,
+        "verify": 2410057,
+        "other_arithmetic": 322333,
+        "write": 12009742
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 2,
+      "accepted": 1,
+      "ns": {
+        "read": 3789460,
+        "lift": 4049134,
+        "transforms": 12130761,
+        "interpolate": 2220223,
+        "verify": 1255058,
+        "other_arithmetic": 165340,
+        "write": 7269540
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 2175960,
+        "lift": 2550602,
+        "transforms": 8787678,
+        "interpolate": 1732332,
+        "verify": 1041849,
+        "other_arithmetic": 130685,
+        "write": 5188398
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 1626633,
+        "lift": 2165483,
+        "transforms": 6726362,
+        "interpolate": 1680403,
+        "verify": 1014067,
+        "other_arithmetic": 130895,
+        "write": 5408238
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 3264545,
+        "lift": 3130698,
+        "transforms": 11076070,
+        "interpolate": 3303050,
+        "verify": 1836516,
+        "other_arithmetic": 213879,
+        "write": 9654000
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 5276493,
+        "lift": 4701104,
+        "transforms": 18475604,
+        "interpolate": 4653035,
+        "verify": 2994182,
+        "other_arithmetic": 352420,
+        "write": 14613124
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 5423454,
+        "lift": 5791774,
+        "transforms": 19801251,
+        "interpolate": 5633600,
+        "verify": 2911206,
+        "other_arithmetic": 421689,
+        "write": 16162043
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 4857027,
+        "lift": 5858109,
+        "transforms": 20387187,
+        "interpolate": 5227429,
+        "verify": 3407715,
+        "other_arithmetic": 351357,
+        "write": 15395966
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 2627595,
+        "lift": 2812441,
+        "transforms": 7394594,
+        "interpolate": 1933096,
+        "verify": 1098194,
+        "other_arithmetic": 142357,
+        "write": 6201991
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 3037054,
+        "lift": 3256733,
+        "transforms": 13537766,
+        "interpolate": 3710502,
+        "verify": 2398950,
+        "other_arithmetic": 287447,
+        "write": 12300913
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 2285225,
+        "lift": 2198464,
+        "transforms": 8083650,
+        "interpolate": 1789109,
+        "verify": 1151443,
+        "other_arithmetic": 162775,
+        "write": 6276465
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 1894065,
+        "lift": 2583685,
+        "transforms": 7806343,
+        "interpolate": 1919541,
+        "verify": 1134632,
+        "other_arithmetic": 149820,
+        "write": 5806413
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 2521888,
+        "lift": 2297468,
+        "transforms": 7394044,
+        "interpolate": 1932176,
+        "verify": 1175057,
+        "other_arithmetic": 143188,
+        "write": 5725339
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 3,
+      "accepted": 1,
+      "ns": {
+        "read": 2381307,
+        "lift": 2057960,
+        "transforms": 7413601,
+        "interpolate": 1785029,
+        "verify": 1104967,
+        "other_arithmetic": 143708,
+        "write": 5912514
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 2513885,
+        "lift": 2273414,
+        "transforms": 7380528,
+        "interpolate": 1973522,
+        "verify": 1131828,
+        "other_arithmetic": 154288,
+        "write": 5721276
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 2387635,
+        "lift": 2019798,
+        "transforms": 7361029,
+        "interpolate": 1788456,
+        "verify": 1113393,
+        "other_arithmetic": 136517,
+        "write": 5841939
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 1878014,
+        "lift": 2020029,
+        "transforms": 7402709,
+        "interpolate": 1783907,
+        "verify": 1137228,
+        "other_arithmetic": 144620,
+        "write": 5915767
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 1777054,
+        "lift": 2234079,
+        "transforms": 7374348,
+        "interpolate": 1911656,
+        "verify": 1113524,
+        "other_arithmetic": 139982,
+        "write": 5803567
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 2474810,
+        "lift": 2284213,
+        "transforms": 7398840,
+        "interpolate": 1926854,
+        "verify": 1115767,
+        "other_arithmetic": 137617,
+        "write": 5713651
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 2369895,
+        "lift": 2036058,
+        "transforms": 7356814,
+        "interpolate": 1787014,
+        "verify": 1101760,
+        "other_arithmetic": 133570,
+        "write": 5716403
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 1894445,
+        "lift": 1991635,
+        "transforms": 7364781,
+        "interpolate": 1805237,
+        "verify": 1115998,
+        "other_arithmetic": 132438,
+        "write": 5728547
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 1851804,
+        "lift": 2348431,
+        "transforms": 7435926,
+        "interpolate": 1920092,
+        "verify": 1100299,
+        "other_arithmetic": 142917,
+        "write": 5740411
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 2520155,
+        "lift": 2221766,
+        "transforms": 7398023,
+        "interpolate": 1918009,
+        "verify": 1123301,
+        "other_arithmetic": 137378,
+        "write": 5659568
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 2383239,
+        "lift": 2021579,
+        "transforms": 7354762,
+        "interpolate": 1793584,
+        "verify": 1100308,
+        "other_arithmetic": 135123,
+        "write": 5672133
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 1901990,
+        "lift": 2001234,
+        "transforms": 7364366,
+        "interpolate": 1793836,
+        "verify": 1127079,
+        "other_arithmetic": 149530,
+        "write": 5656972
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 4,
+      "accepted": 1,
+      "ns": {
+        "read": 1759902,
+        "lift": 2249076,
+        "transforms": 7408107,
+        "interpolate": 1929810,
+        "verify": 1162895,
+        "other_arithmetic": 147075,
+        "write": 5891130
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 1842057,
+        "lift": 2022735,
+        "transforms": 7325552,
+        "interpolate": 1734575,
+        "verify": 1136726,
+        "other_arithmetic": 145592,
+        "write": 5965632
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 1947493,
+        "lift": 2291858,
+        "transforms": 7064004,
+        "interpolate": 1838930,
+        "verify": 1089168,
+        "other_arithmetic": 136996,
+        "write": 6249832
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 2446027,
+        "lift": 2193854,
+        "transforms": 7058356,
+        "interpolate": 2141936,
+        "verify": 1118483,
+        "other_arithmetic": 144440,
+        "write": 5517874
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 2687146,
+        "lift": 2128902,
+        "transforms": 7145167,
+        "interpolate": 1723195,
+        "verify": 1078077,
+        "other_arithmetic": 139471,
+        "write": 6120341
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 1803876,
+        "lift": 1944027,
+        "transforms": 6982487,
+        "interpolate": 1703948,
+        "verify": 1087454,
+        "other_arithmetic": 130644,
+        "write": 5495772
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 1742500,
+        "lift": 2180269,
+        "transforms": 7044721,
+        "interpolate": 1830966,
+        "verify": 1081804,
+        "other_arithmetic": 132978,
+        "write": 5377120
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 2373772,
+        "lift": 2201780,
+        "transforms": 6978285,
+        "interpolate": 1826608,
+        "verify": 1028043,
+        "other_arithmetic": 133399,
+        "write": 5538231
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 2285866,
+        "lift": 1966008,
+        "transforms": 6977534,
+        "interpolate": 1703598,
+        "verify": 1039755,
+        "other_arithmetic": 128761,
+        "write": 5443273
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 1820888,
+        "lift": 1931123,
+        "transforms": 6960332,
+        "interpolate": 1702896,
+        "verify": 1033894,
+        "other_arithmetic": 131065,
+        "write": 5454715
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 1696734,
+        "lift": 2181322,
+        "transforms": 6953078,
+        "interpolate": 1833992,
+        "verify": 1095210,
+        "other_arithmetic": 131196,
+        "write": 5419667
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 2387967,
+        "lift": 2219762,
+        "transforms": 6927247,
+        "interpolate": 1808454,
+        "verify": 1113562,
+        "other_arithmetic": 132648,
+        "write": 5515890
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 5,
+      "accepted": 1,
+      "ns": {
+        "read": 2273363,
+        "lift": 1939710,
+        "transforms": 6963738,
+        "interpolate": 1703206,
+        "verify": 1053050,
+        "other_arithmetic": 129201,
+        "write": 5457150
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 2394833,
+        "lift": 2159401,
+        "transforms": 7020811,
+        "interpolate": 1832048,
+        "verify": 1082133,
+        "other_arithmetic": 139030,
+        "write": 5469741
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 2273945,
+        "lift": 1919833,
+        "transforms": 6988243,
+        "interpolate": 1707435,
+        "verify": 1038052,
+        "other_arithmetic": 144671,
+        "write": 5414789
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 1784108,
+        "lift": 1941332,
+        "transforms": 7026311,
+        "interpolate": 1697525,
+        "verify": 1110016,
+        "other_arithmetic": 132437,
+        "write": 5379343
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 1770623,
+        "lift": 2124194,
+        "transforms": 7464005,
+        "interpolate": 1846493,
+        "verify": 1182402,
+        "other_arithmetic": 136847,
+        "write": 5426192
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 2393688,
+        "lift": 2244299,
+        "transforms": 7350926,
+        "interpolate": 1833791,
+        "verify": 1042430,
+        "other_arithmetic": 136175,
+        "write": 5417645
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 2341761,
+        "lift": 1994792,
+        "transforms": 7296179,
+        "interpolate": 1680854,
+        "verify": 1048011,
+        "other_arithmetic": 143950,
+        "write": 5374594
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 1795399,
+        "lift": 1916305,
+        "transforms": 7354959,
+        "interpolate": 1828140,
+        "verify": 1094588,
+        "other_arithmetic": 134502,
+        "write": 5385245
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 1711022,
+        "lift": 2157860,
+        "transforms": 7086407,
+        "interpolate": 2098545,
+        "verify": 1294652,
+        "other_arithmetic": 165789,
+        "write": 6870646
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 1806579,
+        "lift": 2168407,
+        "transforms": 6919533,
+        "interpolate": 1906045,
+        "verify": 1063569,
+        "other_arithmetic": 142297,
+        "write": 5441641
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 1700481,
+        "lift": 1988262,
+        "transforms": 6939134,
+        "interpolate": 1713145,
+        "verify": 1087815,
+        "other_arithmetic": 133299,
+        "write": 5596061
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 2378920,
+        "lift": 1965626,
+        "transforms": 6877328,
+        "interpolate": 1683749,
+        "verify": 1040096,
+        "other_arithmetic": 126977,
+        "write": 5404853
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 6,
+      "accepted": 1,
+      "ns": {
+        "read": 2284814,
+        "lift": 2136357,
+        "transforms": 6994034,
+        "interpolate": 1827179,
+        "verify": 1084287,
+        "other_arithmetic": 139381,
+        "write": 5369404
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 2360306,
+        "lift": 1935452,
+        "transforms": 7062051,
+        "interpolate": 1691605,
+        "verify": 1055155,
+        "other_arithmetic": 136795,
+        "write": 5578597
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "max_random_01",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 2302187,
+        "lift": 2254697,
+        "transforms": 6989004,
+        "interpolate": 1805789,
+        "verify": 1086604,
+        "other_arithmetic": 134151,
+        "write": 5506160
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 1859097,
+        "lift": 2269076,
+        "transforms": 7072542,
+        "interpolate": 1828181,
+        "verify": 1119073,
+        "other_arithmetic": 148769,
+        "write": 5551335
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "fft_killer_09",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 1798415,
+        "lift": 2139906,
+        "transforms": 7796824,
+        "interpolate": 1699038,
+        "verify": 1088766,
+        "other_arithmetic": 142357,
+        "write": 6049956
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 1932546,
+        "lift": 2145713,
+        "transforms": 8228094,
+        "interpolate": 2137379,
+        "verify": 1645929,
+        "other_arithmetic": 194494,
+        "write": 8437783
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_00",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 4197564,
+        "lift": 6249074,
+        "transforms": 22915289,
+        "interpolate": 6930327,
+        "verify": 4028766,
+        "other_arithmetic": 461884,
+        "write": 26346730
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 9904811,
+        "lift": 9782741,
+        "transforms": 32190180,
+        "interpolate": 8712800,
+        "verify": 4742523,
+        "other_arithmetic": 603879,
+        "write": 23742923
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_random_00",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 10622304,
+        "lift": 8525468,
+        "transforms": 30883286,
+        "interpolate": 7432655,
+        "verify": 4330831,
+        "other_arithmetic": 561059,
+        "write": 23658911
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 2635380,
+        "lift": 2606616,
+        "transforms": 9281943,
+        "interpolate": 2111891,
+        "verify": 1151584,
+        "other_arithmetic": 188833,
+        "write": 7109119
+      },
+      "variant": "billion-half-embedding-inverse"
+    },
+    {
+      "case": "fft_killer_07",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 1841555,
+        "lift": 2376707,
+        "transforms": 7573987,
+        "interpolate": 1939588,
+        "verify": 1139331,
+        "other_arithmetic": 151384,
+        "write": 5847903
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 2507589,
+        "lift": 2337301,
+        "transforms": 7483752,
+        "interpolate": 1916145,
+        "verify": 1106008,
+        "other_arithmetic": 137779,
+        "write": 5695824
+      },
+      "variant": "billion-low-words"
+    },
+    {
+      "case": "max_ans_zero_00",
+      "rep": 7,
+      "accepted": 1,
+      "ns": {
+        "read": 2519613,
+        "lift": 2112271,
+        "transforms": 7481825,
+        "interpolate": 1807701,
+        "verify": 1141776,
+        "other_arithmetic": 148508,
+        "write": 5826982
+      },
+      "variant": "billion-half-embedding-inverse"
+    }
+  ],
+  "paired_binaries": {
+    "billion-low-words": "5751bbf46cfff0b2e7c79dad8bc9eefda5573f2b985b8a6963cd9462a6e56ecc",
+    "billion-half-embedding-inverse": "364dec98646fc68628ba0efbe4d99c78cfa515815edf8f16ee938605f1ef6055"
+  }
+}

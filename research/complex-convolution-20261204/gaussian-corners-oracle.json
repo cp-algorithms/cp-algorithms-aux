@@ -1,0 +1,24 @@
+{
+  "prime": 998244353,
+  "residues": 998244353,
+  "thresholds": "all intervals for every residue",
+  "opposite_noise": 51428853,
+  "real": [
+    -32767,
+    32767
+  ],
+  "imag": [
+    -31665,
+    31665
+  ],
+  "compiler": "g++-15 15.3.0",
+  "flags": [
+    "-O2",
+    "-std=c++23",
+    "-march=znver3"
+  ],
+  "harness": "20bc294f55a81f45cc2a344ac2271864654b4f2c4ca0344bb6bd34fbfb5d021c",
+  "kernel": "03f884e551fa4b5f1a2ff5d416db1f276080ac4b1ca7b77e8728ff4c3b6668c3",
+  "binary": "642aec2b4ff2d7390e34b787b495d759c02c4f8d0aded9540e31bcc9cabda654",
+  "stdout": "998244353 residues, every threshold interval, 51428853 reversed, re [-32767,32767], im [-31665,31665]"
+}

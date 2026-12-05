@@ -1,0 +1,12 @@
+{
+  "direct": {
+    "source": "e0a701f677ed8fd35106d41d956aaaa0d6c71cd439d18a260f345001c8818baa",
+    "binary": "6b2be85a67d6222b53f7d308b705bd2bc0f9c40d0d9f92f3830f8e20515c6fc2",
+    "test": "1600000 residues matched signed 128-bit projection; 114286 of 200000 batches inside fast bound"
+  },
+  "signed": {
+    "source": "80038726b9ad3677a8341e125e25ec3dfbe4aaba0e84e192f7dfbaa9fe5b8d74",
+    "binary": "f5fb4ebd34ec74ea40dd82284ecc96c8e8318d60eeb6b47d913850d406cad5c4",
+    "test": "1600000 residues matched signed 128-bit projection; 114286 of 200000 batches inside fast bound"
+  }
+}

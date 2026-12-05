@@ -1,0 +1,96 @@
+{
+  "directory": "lc-fft-cubic-20261204-5380f8f00b0c",
+  "reuse": "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3",
+  "manifest": "5380f8f00b0cd719c472274410110dc986d74dbddb384d0a52a3cbe1a1c1f926",
+  "packet": "d0d40b6b79781b5d73f8a6d0388fef3fe995807f008b5c1821a56c74d4af9493",
+  "files": {
+    "seed.so": "af1def6a61ab2c7df6fbcafd5b338f77dcec454e3613031e776ffd02173b9a74",
+    "lib/libstdc++.so.6": "41cf20f7604940a418d17a336b1ffb579d6d539fddda129618bc3e3bc27929b9",
+    "lib/libm.so.6": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3",
+    "lib/libgcc_s.so.1": "b5084f2d99687e9e63e678f7da3eafa213873c8665c6e61c3980cd35cc2dca00",
+    "lib/libc.so.6": "fa430b8f298f817a266046af84a77533185ad6fc4406c7d3787b5a0a0c207826",
+    "lib/ld-linux-x86-64.so.2": "438c546d8e8cc48496bf3a95f753051afd9db66a629a74e31a9ded71586b56e0",
+    "in/billion/all_same_00.in": "455e20ddf45cafc6f7a4977216025dd55dca6039bddba9b7cfe34cdf59a02169",
+    "in/billion/all_same_01.in": "93c5ad2cca7967fc698d291a62ce3c7432655b7a47a64c56984841aa024391e8",
+    "in/billion/all_same_02.in": "1d5427b363155029e57fee5703211bb451b647fc79700e3ca27b9b20ae03628e",
+    "in/billion/all_same_03.in": "6dad9a6c9f0a9442f1f73fe9f7b0f4dcbc846caa807a6e8f983f0f637b9fa570",
+    "in/billion/fft_killer_00.in": "4eb0e6bebc4663b2aa6aa21cd030eb07dca3cf054d4627e7cf2e0026191285cd",
+    "in/billion/fft_killer_01.in": "ad873a6f5d5657d270160f8ffe65d9abd56f41adf4cffdc86202136430e42f35",
+    "in/billion/fft_killer_02.in": "ed69754b2aaa86d30751c6bbc6a7659438d198c9883f998c401ca8fbff17f8f9",
+    "in/billion/fft_killer_03.in": "73eee0e31b39281547c725199a0dbc4fbd4ac251723f87b8100aa46462fc3811",
+    "in/billion/fft_killer_04.in": "96a0ae0d0f1222c2b3867a73adc1f4d34c5ca77164081f07fb6af19c55750585",
+    "in/billion/fft_killer_05.in": "a1de858bc2f8c6fe267eff8473579f790995b7fa3afdc2d89978605957d47678",
+    "in/billion/fft_killer_06.in": "c50813eab9885a4e8773a53e847a1f7a637ee1e755c32b92435615766f4dafb4",
+    "in/billion/fft_killer_07.in": "3d7e4951eb28702d725f3b75ca22e3539ea7e8b08bfb00d5c7d950141f921a44",
+    "in/billion/fft_killer_08.in": "adab0aff4e385d7255e3fbc0e4e030722853ce7d035597727a21b6d5c5f3d144",
+    "in/billion/fft_killer_09.in": "abd9375269602d4693f8a6d26789b629c596ce4e7d4d5084483448e53f317a69",
+    "in/billion/max_ans_zero_00.in": "fdf42aae02c3335ed46b91a0c98bb6ebf4e468110ce13deebc06fb3eede67bf9",
+    "in/billion/max_random_00.in": "7c7a885e1d1534bbf7ae71c1f26a92ffda9369b6800a9dc02d43b61934432e70",
+    "in/billion/max_random_01.in": "951159f1eec46819d202948c359729a056194482dd13cf6df978084d9065d23b",
+    "bin/billion-packed-cubic": "96d76174197dc233fb6d0ea8179544029027bae035e7076cea8189e9333c69e1",
+    "bin/billion-packed-one-pass": "8d8ab0085db6075d870fa3a87403cdcb937ce753fc87b3c3c3cd8dccb82af2fe",
+    "bin/billion-packed-left-once": "43f3fa1df1b5d3461f428b0001dc4aed660be0779807005771f7385d18c7b5dc",
+    "bin/billion-packed-both-signs": "15d979d16bb15a54d2a943534e60e2b3e9edb74718021d5493bc786d1ca90254",
+    "milan.py": "9f50531197ee61c2790f861638c2993e839059b6c66dd5467762e276fc34cf83",
+    "milan.sbatch": "ca924550bfec9cddb3917d53b1e3bb0d5ac11c2b87990a863d613e9fc38788c5",
+    "run.json": "a9af55f32035413104ea890102b757dd937c67c48f36dec0429bb59fb2e08aa9"
+  },
+  "build": [
+    {
+      "name": "billion-packed-cubic",
+      "arch": "znver3",
+      "cpus": [
+        6
+      ],
+      "wall_s": 17.79209230500055,
+      "cpu_s": 17.717579,
+      "rss_kib": 805748,
+      "returncode": 0,
+      "stderr": "",
+      "source": "01e5f1a1992307654ce16ffbcfe307b6b01bf1d1752aaba3d069b53abdbb4644",
+      "binary": "96d76174197dc233fb6d0ea8179544029027bae035e7076cea8189e9333c69e1"
+    },
+    {
+      "name": "billion-packed-one-pass",
+      "arch": "znver3",
+      "cpus": [
+        7
+      ],
+      "wall_s": 21.753387773002032,
+      "cpu_s": 19.625315,
+      "rss_kib": 809216,
+      "returncode": 0,
+      "stderr": "",
+      "source": "07b3373f256aaf9810e716b182df6fcff4447c38a062697789dd456a079571cc",
+      "binary": "8d8ab0085db6075d870fa3a87403cdcb937ce753fc87b3c3c3cd8dccb82af2fe"
+    },
+    {
+      "name": "billion-packed-left-once",
+      "arch": "znver3",
+      "cpus": [
+        8
+      ],
+      "wall_s": 18.67972497200026,
+      "cpu_s": 18.561885,
+      "rss_kib": 808508,
+      "returncode": 0,
+      "stderr": "",
+      "source": "f0eb5c6f02e9d076c93953f02dcb46b90a30fa1b1f1ef0f60b2c0486948f6f29",
+      "binary": "43f3fa1df1b5d3461f428b0001dc4aed660be0779807005771f7385d18c7b5dc"
+    },
+    {
+      "name": "billion-packed-both-signs",
+      "arch": "znver3",
+      "cpus": [
+        9
+      ],
+      "wall_s": 20.36054592900109,
+      "cpu_s": 18.412069,
+      "rss_kib": 806528,
+      "returncode": 0,
+      "stderr": "",
+      "source": "4073f3a41a44065a00b4300fd6305314377bf30bf942cbf0a243a27de5fb7c6a",
+      "binary": "15d979d16bb15a54d2a943534e60e2b3e9edb74718021d5493bc786d1ca90254"
+    }
+  ]
+}

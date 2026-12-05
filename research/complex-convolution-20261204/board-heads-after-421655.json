@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-04T21:57:25.662549+00:00",
+  "problems": {
+    "convolution_mod": {
+      "count": 9146,
+      "latest": 421627,
+      "snapshot_count": 9146,
+      "snapshot_latest": 421627
+    },
+    "convolution_mod_large": {
+      "count": 688,
+      "latest": 421615,
+      "snapshot_count": 688,
+      "snapshot_latest": 421615
+    },
+    "convolution_mod_1000000007": {
+      "count": 3394,
+      "latest": 421655,
+      "snapshot_count": 3394,
+      "snapshot_latest": 421655
+    }
+  }
+}

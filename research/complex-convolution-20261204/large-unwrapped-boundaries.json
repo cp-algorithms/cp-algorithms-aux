@@ -1,0 +1,71 @@
+{
+  "source": "0c7ed3078f8d1774956828a2a804b5ab445ab9b9476ace92491464cd47af2422",
+  "binary": "5c161792c9fd4891178f1050d533c19a38b4f9e20b1aeb69427b8e107baf1d08",
+  "reference": "6ccf925b62d50ef9390a6c7d97435e6a7ace7eef8477b9a391e9ee6be29ebcec",
+  "checker": "c3a985ba8acdb72a82cba715facd581f0c7e9e5d3b46ba56422a9a1b4e4786b4",
+  "cases": [
+    {
+      "n": 4194304,
+      "m": 4194305,
+      "seed": 10101,
+      "answer": "ccfb267cd252a1f926feebf6fd105e34bf2127cabba34acbaaddd98b8d4c4a31",
+      "output": "e9db753fd9b8d0659ddd90306c780d156a2321ff775578951df12650cb72f651"
+    },
+    {
+      "n": 4194305,
+      "m": 4194336,
+      "seed": 10101,
+      "answer": "edce7cc9525b9900e7efd5ba7c9ed7a958eec8caf5acadf1ebc6275d9ae85e7c",
+      "output": "9658e94c1c164a5db014ccb2e4cb029dc86e9e999e66376917213143d6d35cd6"
+    },
+    {
+      "n": 4194313,
+      "m": 4194329,
+      "seed": 10101,
+      "answer": "376c2fd52d736a2b213956e62a68b78a8d7b9709c1e12702beeff584949986a3",
+      "output": "2bb6f3d7817f91b4cf9787a7310ddcbc87ea3f34e9218c0ca99d8862d7c71761"
+    },
+    {
+      "n": 4194313,
+      "m": 4194329,
+      "seed": 483719,
+      "answer": "376c2fd52d736a2b213956e62a68b78a8d7b9709c1e12702beeff584949986a3",
+      "output": "2bb6f3d7817f91b4cf9787a7310ddcbc87ea3f34e9218c0ca99d8862d7c71761"
+    },
+    {
+      "n": 8388607,
+      "m": 8388607,
+      "seed": 10101,
+      "answer": "4a777aadc2c87f32acc84518fa5deddbaa002b183589bb919153aaaee935c0b0",
+      "output": "e6ced14cbddc92e995f06ca89a4af6f62a0fef52a6043a09e02ed4bd5114b5b1"
+    },
+    {
+      "n": 8388607,
+      "m": 8388607,
+      "seed": 483719,
+      "answer": "4a777aadc2c87f32acc84518fa5deddbaa002b183589bb919153aaaee935c0b0",
+      "output": "e6ced14cbddc92e995f06ca89a4af6f62a0fef52a6043a09e02ed4bd5114b5b1"
+    },
+    {
+      "n": 786431,
+      "m": 15990786,
+      "seed": 10101,
+      "answer": "5db79dfe6b72ed5c813a4b357828533dc8db3b34d1a63ff813b16dab38f5f5d3",
+      "output": "cde0daf452e5c5857787547e68c92ee66e330cc1d7eb658c5c3af56bc4930e95"
+    },
+    {
+      "n": 786431,
+      "m": 15990786,
+      "seed": 483719,
+      "answer": "5db79dfe6b72ed5c813a4b357828533dc8db3b34d1a63ff813b16dab38f5f5d3",
+      "output": "cde0daf452e5c5857787547e68c92ee66e330cc1d7eb658c5c3af56bc4930e95"
+    },
+    {
+      "n": 8388609,
+      "m": 8388609,
+      "seed": 10101,
+      "answer": "d3ee0438b35097eaed2f9517ba194085c0d0f53c49997c40443ebb3b6748436d",
+      "output": "5147c82370a071dfb52ca8fbd23a10e8beed64199fd807379c8b1fb7a428e831"
+    }
+  ]
+}

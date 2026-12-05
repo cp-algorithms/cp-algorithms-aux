@@ -1,0 +1,58 @@
+{
+  "first": {
+    "median_saved_ms": {
+      "billion-low-fixed-size": {
+        "fft_killer_00": 0.17594700000000074,
+        "fft_killer_05": -2.131517500000001,
+        "fft_killer_07": 0.4888224999999977,
+        "max_ans_zero_00": 0.9479990000000011,
+        "max_random_00": -2.7945934999999995,
+        "max_random_01": 1.9291754999999995
+      },
+      "billion-low-fixed-roots": {
+        "fft_killer_00": -1.7907440000000001,
+        "fft_killer_05": 3.0203295000000008,
+        "fft_killer_07": -1.7479895000000027,
+        "max_ans_zero_00": 4.153423000000002,
+        "max_random_00": 0.1040669999999988,
+        "max_random_01": 0.20344949999999962
+      }
+    },
+    "samples": 180,
+    "sources": {
+      "billion-low-words": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a",
+      "billion-low-fixed-size": "f3a570ad18b864944079466ba2438c605ad89c9e0e256b5d9dd570a1cebe7a2c",
+      "billion-low-fixed-roots": "324469bc04bbf2a823fc9a014ed7673890eb01d5128c8179b6ed9d3560c418b6"
+    },
+    "max_wall_ms": 102.230217,
+    "min_wall_ms": 17.642274
+  },
+  "reverse": {
+    "median_saved_ms": {
+      "billion-low-fixed-size": {
+        "fft_killer_00": 11.356590500000001,
+        "fft_killer_05": -1.3637435000000018,
+        "fft_killer_07": 12.345868500000002,
+        "max_ans_zero_00": 1.7031185000000022,
+        "max_random_00": -2.143464999999999,
+        "max_random_01": -3.439846499999998
+      },
+      "billion-low-fixed-roots": {
+        "fft_killer_00": 3.0200285000000004,
+        "fft_killer_05": 0.4243009999999998,
+        "fft_killer_07": -0.2075174999999998,
+        "max_ans_zero_00": 1.7360760000000042,
+        "max_random_00": -4.851370000000001,
+        "max_random_01": -0.12926399999999916
+      }
+    },
+    "samples": 180,
+    "sources": {
+      "billion-low-words": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a",
+      "billion-low-fixed-size": "f3a570ad18b864944079466ba2438c605ad89c9e0e256b5d9dd570a1cebe7a2c",
+      "billion-low-fixed-roots": "324469bc04bbf2a823fc9a014ed7673890eb01d5128c8179b6ed9d3560c418b6"
+    },
+    "max_wall_ms": 140.542672,
+    "min_wall_ms": 22.048989
+  }
+}

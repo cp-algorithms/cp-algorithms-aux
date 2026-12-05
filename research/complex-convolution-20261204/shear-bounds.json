@@ -1,0 +1,34 @@
+[
+  {
+    "name": "regular-bounded-packed",
+    "source": "804670cfdcc9b7e9eb816efc4f46ac551bfe41157de2481943fa7b8a891f467d",
+    "prime": 998244353,
+    "root": 911660635,
+    "bounds": [
+      31866,
+      31348
+    ],
+    "sampled": 2097152,
+    "observed": [
+      31811,
+      31133
+    ],
+    "probe": "ba3699582b405d7a46305878d251a7a5652e12aa6e039b518c4b47898a793d7c"
+  },
+  {
+    "name": "billion-packed",
+    "source": "8cf05de3d66ac2790e01155b857bf1afd0eefcb242dd048209464e8a9295e1a5",
+    "prime": 1000000007,
+    "root": 525151758,
+    "bounds": [
+      31852,
+      31713
+    ],
+    "sampled": 2097152,
+    "observed": [
+      31744,
+      31454
+    ],
+    "probe": "da4212cbda099c53fb77d7f276feb39e4dea72d09cad691b62113f7166070a7a"
+  }
+]

@@ -1,0 +1,65 @@
+{
+ "job": "23760619",
+ "directory": "/cluster/scratch/okulkov/lc-fft-kernel-20261205-9322626e3355",
+ "manifest": "9322626e3355f80b4bb2f8a904b21877bd4716b75263d6fcfad9f614e7c3863c",
+ "plan": {
+  "programs": {
+   "billion": [
+    "billion-stacked-reuse-padded",
+    "billion-padded-centered-butterfly-1",
+    "billion-padded-centered-butterfly-2",
+    "billion-low-words"
+   ]
+  },
+  "cases": [
+   [
+    "billion",
+    "fft_killer_07"
+   ],
+   [
+    "billion",
+    "max_ans_zero_00"
+   ],
+   [
+    "billion",
+    "max_random_00"
+   ],
+   [
+    "billion",
+    "max_random_01"
+   ]
+  ],
+  "outputs": {
+   "billion": {
+    "fft_killer_07": "fba231d75892dac5b3d2f5bce7a58a5d9bb0fd8f1e2b4de0ba4cc321d050cd2f",
+    "max_ans_zero_00": "605f703cd88ab410ea854d8408638822c983770bbf36d815f05a605abc0d347d",
+    "max_random_00": "a8d691e99a22214221c4a5c03055144f455720bfc7c2de0c86c1b4d48b88f79a",
+    "max_random_01": "a2687e62030528d8af278fa4fbd60a681a0284685aa5feec6e95cd5a5f1c2e09"
+   }
+  },
+  "input_hashes": {
+   "billion": {
+    "fft_killer_07": "3d7e4951eb28702d725f3b75ca22e3539ea7e8b08bfb00d5c7d950141f921a44",
+    "max_ans_zero_00": "fdf42aae02c3335ed46b91a0c98bb6ebf4e468110ce13deebc06fb3eede67bf9",
+    "max_random_00": "7c7a885e1d1534bbf7ae71c1f26a92ffda9369b6800a9dc02d43b61934432e70",
+    "max_random_01": "951159f1eec46819d202948c359729a056194482dd13cf6df978084d9065d23b"
+   }
+  },
+  "rounds": 40,
+  "inputs": {
+   "billion": "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3/in/billion"
+  },
+  "binaries": {
+   "bin/billion-stacked-reuse-padded": "08256986823c4654f4b571a45f31600aefc2cdef2e7cbd4037d4c64e49230584",
+   "bin/billion-padded-centered-butterfly-1": "90ea3312833a98cc033a5dc60fef5c64e811b57b5d8e3417cae2362810cdfaf6",
+   "bin/billion-padded-centered-butterfly-2": "fd4f29409ba134477c229c29d191f3a75094fb3afa5299248f91dac9bfec3a67",
+   "bin/billion-low-words": "21223221cd163546a134aa3056c77f504abe6b321c76444224761b9fe57c3b3d"
+  },
+  "sources": {
+   "bin/billion-stacked-reuse-padded": "6addbf4c8ae72e04e6ddbb3da0b4fd0b9466e85d7d77784efe77e677f76e77c8",
+   "bin/billion-padded-centered-butterfly-1": "7a3cbef9a5c7975419d9a728a1cf42e00660a066f3c2be300553e5830a0441a5",
+   "bin/billion-padded-centered-butterfly-2": "455d4c180538ebb37f637f471a73f24fd76a46b3a1e710eafad95f189b723f99",
+   "bin/billion-low-words": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a"
+  }
+ }
+}

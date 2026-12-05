@@ -1,0 +1,54 @@
+{
+  "left": [
+    22154828,
+    475581004,
+    826724300
+  ],
+  "right": [
+    69252172,
+    420395468,
+    899137228
+  ],
+  "cases": [
+    {
+      "name": "regular-bounded-packed",
+      "binary": "d9982d67f6c981fffb1043b4f6f5d86ddf4e7cf73060d7495eca1f8d14f3ab98",
+      "source": "804670cfdcc9b7e9eb816efc4f46ac551bfe41157de2481943fa7b8a891f467d",
+      "n": 524288,
+      "coefficients": 1048575,
+      "wrong": 0,
+      "first_error": null,
+      "input": "45058c8b885d2794fbb9144cd7118cbde8310c17fd080923b8b599aca8cbf1c5"
+    },
+    {
+      "name": "regular-gaussian-carry",
+      "binary": "d0d5f9cee79f5daaab2a004b25d0a1edac132f5f36c95108bd8f7a22d7cf1f18",
+      "source": "991406b4b4854d591cf5e2b79510b55557341f37b76db92e21c771463d83888a",
+      "n": 524288,
+      "coefficients": 1048575,
+      "wrong": 0,
+      "first_error": null,
+      "input": "45058c8b885d2794fbb9144cd7118cbde8310c17fd080923b8b599aca8cbf1c5"
+    },
+    {
+      "name": "large-centered-short",
+      "binary": "dca21ed34315bb0600089599d651cc976a5984c73a04f922587d1ceb89c3e8db",
+      "source": "0ffff68da41fb84ab8d243743fb6baf617826cefe0b90d40d7db5cae1c0ab78d",
+      "n": 16777216,
+      "coefficients": 33554431,
+      "wrong": 0,
+      "first_error": null,
+      "input": "14bb2e905289c80f52ec180bcde1463a884de442fec0f2b76c97dd45b73e47a1"
+    },
+    {
+      "name": "large-gaussian-carry",
+      "binary": "c5fff86ef1258cb3d05d3b5f92a0d0c14d623ac106606842dd988a15d365d7f3",
+      "source": "4f41a5bd922ec804e81d399600806a15c78e59f36d2ef2727955a0f3eae7aff9",
+      "n": 16777216,
+      "coefficients": 33554431,
+      "wrong": 0,
+      "first_error": null,
+      "input": "14bb2e905289c80f52ec180bcde1463a884de442fec0f2b76c97dd45b73e47a1"
+    }
+  ]
+}

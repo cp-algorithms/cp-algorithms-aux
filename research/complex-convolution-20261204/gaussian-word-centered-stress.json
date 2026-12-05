@@ -1,0 +1,68 @@
+{
+  "left": [
+    22154828,
+    475581004,
+    826724300
+  ],
+  "right": [
+    69252172,
+    420395468,
+    899137228
+  ],
+  "cases": [
+    {
+      "name": "regular-bounded-packed",
+      "binary": "d9982d67f6c981fffb1043b4f6f5d86ddf4e7cf73060d7495eca1f8d14f3ab98",
+      "source": "804670cfdcc9b7e9eb816efc4f46ac551bfe41157de2481943fa7b8a891f467d",
+      "n": 524288,
+      "coefficients": 1048575,
+      "wrong": 0,
+      "first_error": null,
+      "input": "45058c8b885d2794fbb9144cd7118cbde8310c17fd080923b8b599aca8cbf1c5"
+    },
+    {
+      "name": "regular-gaussian-words-centered",
+      "binary": "118e75383b4ef855a5465900a9e70bf71f7ad83352ffcc9dbe02e692cd557330",
+      "source": "101283c8d65d74c18a431d025de4a7971e997fa06a3904cf0ea381e241eed54b",
+      "n": 524288,
+      "coefficients": 1048575,
+      "wrong": 0,
+      "first_error": null,
+      "input": "45058c8b885d2794fbb9144cd7118cbde8310c17fd080923b8b599aca8cbf1c5"
+    },
+    {
+      "name": "large-centered-short",
+      "binary": "dca21ed34315bb0600089599d651cc976a5984c73a04f922587d1ceb89c3e8db",
+      "source": "0ffff68da41fb84ab8d243743fb6baf617826cefe0b90d40d7db5cae1c0ab78d",
+      "n": 16777216,
+      "coefficients": 33554431,
+      "wrong": 0,
+      "first_error": null,
+      "input": "14bb2e905289c80f52ec180bcde1463a884de442fec0f2b76c97dd45b73e47a1"
+    },
+    {
+      "name": "large-gaussian-words-oriented",
+      "binary": "4e3be6bdaa94d77f604c6a06d94ce16ebb85d7ddba9e2d618150e62774f20674",
+      "source": "4c9de298a2e9eafd3f36e9a31801aeaf0138c6d6d252fa08aa0c9bfd329cec47",
+      "n": 16777216,
+      "coefficients": 33554431,
+      "wrong": 33269667,
+      "first_error": [
+        0,
+        332544712,
+        505712151
+      ],
+      "input": "14bb2e905289c80f52ec180bcde1463a884de442fec0f2b76c97dd45b73e47a1"
+    },
+    {
+      "name": "large-gaussian-words-centered",
+      "binary": "c8c786828f83077085ccfbee2799f256d83131a2c89adaca369270f165345a7b",
+      "source": "40bb2432080547cf476f40b0ab6c76d8212b0cd6532fcf93652354e0a7553061",
+      "n": 16777216,
+      "coefficients": 33554431,
+      "wrong": 0,
+      "first_error": null,
+      "input": "14bb2e905289c80f52ec180bcde1463a884de442fec0f2b76c97dd45b73e47a1"
+    }
+  ]
+}

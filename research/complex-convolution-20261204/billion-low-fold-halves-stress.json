@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "case": "uniform",
+      "n": 524288,
+      "input": "3ab1e1eeaf58c214d656dd183d81d7dc5838d90002e62fc1eb60e9f4eefc9498",
+      "reference": "10f1c2da21236add1b63e027cce5a94a2f2ba970f32933a2dd33ddeb3d258f70",
+      "raw_wrong": 0,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "autocorrelation",
+      "n": 524288,
+      "input": "bb056525b3e0e6b54b2cf135b4e28dc0fac45e1fadd16c912bd8e82ca4f802ae",
+      "reference": "db6c9b887883b67f5169fb32b859ffb2c9218167e3a44310dcc2753dd592402e",
+      "raw_wrong": 849,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "one-outlier",
+      "n": 524288,
+      "input": "0232fa2c3afa05ba8a02001542cf5dee370be7e9a5f834450f44e7000f18812a",
+      "reference": "3408b379fb262ff621a41383e2a2d4f6928fb072f3373abc2eae5ef930fc642f",
+      "raw_wrong": 1048390,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "alternating",
+      "n": 524288,
+      "input": "12c93832643b7fb45005acb1afaa5a2461326d4808bf7e93cf24f219b16d357a",
+      "reference": "43eb7208b89fb51f79c258975d560a590ab3ba47151d2a1a28349f52a35247e3",
+      "raw_wrong": 1048287,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "ramp",
+      "n": 524288,
+      "input": "0e393ceff24a58bfc3f82dffc62fd900f2b7f30070299a760d655e5983d36d7b",
+      "reference": "5d13860716404d8fbdc7466c70432a1e40234e5fd65df98933f95606bc48a2fc",
+      "raw_wrong": 1048543,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "narrow-bands",
+      "n": 524288,
+      "input": "22cef21176848d4acef25803ae8c1e1cd4eec207e1c6b05fcd42b27bd7cc3683",
+      "reference": "6af22266e6793cdc53fc40fe31b992499b21d43e84e18b43d4337ba11521b3a9",
+      "raw_wrong": 0,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    }
+  ],
+  "binaries": {
+    "billion-low-words-raw": "22baf0f4eb718272291104d1d3d9df62e3488be241223176547d876af05a4705",
+    "billion-low-fold-halves": "ea925d68cf6ececdf2db513ef7773beba9931b0bed3a2f914ec05085f48f61ba",
+    "correct": "e174d985bce4a146c9d52dbd67e0bd148e268f3e8f96ccb25e61f974dba164c0",
+    "certificate-seed.so": "cff5731f220fbd01c092e8cd31e4895b67ac16bcc67f4aa553ca8d800bd97998"
+  },
+  "sources": {
+    "billion-low-words-raw": "a8a98c45634d648e3c9124ce85addb432abee1172b8e97f7931ef9c0f5ad782d",
+    "billion-low-fold-halves": "22ffc3f6db0a8c989ea04cab68892d6d5188af6d4d831dbbeb5690fb8380e371"
+  }
+}

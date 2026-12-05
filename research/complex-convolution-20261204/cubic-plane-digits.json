@@ -1,0 +1,14 @@
+{
+  "billion": {
+    "source": "144fc7a95954c2c41411a1265aa9561fd6c097a20e6f4214666ada4cf8812801",
+    "binary": "e1240471ee0414fa8c25d0f53b02efd034245c176f9380d6c5a972112aaf62e4",
+    "test": "d37b6bf788a74bbc3df47336d8e5a859a13ef76de2cf6acf6916c2d1975b5208",
+    "result": "p=1000000007: 2164432 pairs matched signed integer division and round-tripped through 32 bits"
+  },
+  "regular": {
+    "source": "c31c079f270c434d9efaa70a3d2306d5f4d8aca2ef1366ce599f0888921d911c",
+    "binary": "20555d01a225afc29d76b8b13187aa1fd00d15db4be2b100319a89d95cbc136b",
+    "test": "d37b6bf788a74bbc3df47336d8e5a859a13ef76de2cf6acf6916c2d1975b5208",
+    "result": "p=998244353: 2326464 pairs matched signed integer division and round-tripped through 32 bits"
+  }
+}

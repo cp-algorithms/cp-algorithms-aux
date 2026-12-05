@@ -1,0 +1,330 @@
+{
+  "ids": [
+    421615,
+    421657,
+    409657
+  ],
+  "headline": [
+    701,
+    701,
+    418
+  ],
+  "sha256": [
+    "0fbc8648fba114cbe26bc75d152eaadb85582e671c772a18cd0892a7e74578a1",
+    "0ffff68da41fb84ab8d243743fb6baf617826cefe0b90d40d7db5cae1c0ab78d",
+    "a0cbd1376adfa5744770e50c10321341573462046545bc22eed50b3d0bf4185b"
+  ],
+  "checked": 162,
+  "groups": {
+    "centered": {
+      "rows": {
+        "fft_killer_02": [
+          689,
+          552,
+          405
+        ],
+        "fft_killer_04": [
+          697,
+          543,
+          404
+        ],
+        "fft_killer_06": [
+          683,
+          546,
+          405
+        ],
+        "fft_killer_08": [
+          685,
+          547,
+          404
+        ]
+      },
+      "median_saved": 137.5,
+      "min_saved": 137,
+      "max_saved": 154,
+      "faster": 4,
+      "tied": 0,
+      "slower": 0
+    },
+    "short": {
+      "rows": {
+        "small_and_large_00": [
+          368,
+          213,
+          312
+        ],
+        "small_and_large_01": [
+          373,
+          226,
+          315
+        ],
+        "small_and_large_02": [
+          369,
+          209,
+          312
+        ],
+        "small_and_large_03": [
+          373,
+          220,
+          314
+        ]
+      },
+      "median_saved": 154.0,
+      "min_saved": 147,
+      "max_saved": 160,
+      "faster": 4,
+      "tied": 0,
+      "slower": 0
+    },
+    "broad": {
+      "rows": {
+        "max_random_00": [
+          700,
+          701,
+          416
+        ],
+        "max_random_01": [
+          701,
+          700,
+          418
+        ],
+        "max_ans_zero_00": [
+          699,
+          697,
+          416
+        ]
+      },
+      "median_saved": 1,
+      "min_saved": -1,
+      "max_saved": 2,
+      "faster": 2,
+      "tied": 0,
+      "slower": 1
+    },
+    "other": {
+      "rows": {
+        "all_same_00": [
+          245,
+          251,
+          364
+        ],
+        "all_same_01": [
+          284,
+          292,
+          403
+        ],
+        "all_same_02": [
+          293,
+          293,
+          412
+        ],
+        "example_00": [
+          7,
+          0,
+          0
+        ],
+        "example_01": [
+          0,
+          0,
+          1
+        ],
+        "fft_killer_00": [
+          690,
+          689,
+          405
+        ],
+        "fft_killer_01": [
+          688,
+          683,
+          402
+        ],
+        "fft_killer_03": [
+          687,
+          685,
+          404
+        ],
+        "fft_killer_05": [
+          687,
+          686,
+          402
+        ],
+        "fft_killer_07": [
+          685,
+          684,
+          403
+        ],
+        "fft_killer_09": [
+          683,
+          685,
+          404
+        ],
+        "medium_00": [
+          1,
+          1,
+          1
+        ],
+        "medium_01": [
+          1,
+          9,
+          1
+        ],
+        "medium_02": [
+          2,
+          1,
+          0
+        ],
+        "medium_all_zero_00": [
+          1,
+          1,
+          1
+        ],
+        "medium_all_zero_01": [
+          1,
+          0,
+          1
+        ],
+        "medium_all_zero_02": [
+          0,
+          1,
+          1
+        ],
+        "medium_pre_suf_zero_00": [
+          1,
+          1,
+          9
+        ],
+        "medium_pre_suf_zero_01": [
+          0,
+          1,
+          1
+        ],
+        "medium_pre_suf_zero_02": [
+          1,
+          1,
+          1
+        ],
+        "medium_pre_suf_zero_03": [
+          1,
+          0,
+          0
+        ],
+        "medium_pre_suf_zero_04": [
+          1,
+          0,
+          0
+        ],
+        "random_00": [
+          373,
+          372,
+          180
+        ],
+        "random_01": [
+          405,
+          402,
+          209
+        ],
+        "random_02": [
+          659,
+          654,
+          374
+        ],
+        "signed_overflow_00": [
+          0,
+          1,
+          0
+        ],
+        "small_00": [
+          1,
+          1,
+          1
+        ],
+        "small_01": [
+          9,
+          1,
+          1
+        ],
+        "small_02": [
+          11,
+          1,
+          1
+        ],
+        "small_03": [
+          0,
+          1,
+          0
+        ],
+        "small_04": [
+          1,
+          1,
+          1
+        ],
+        "small_05": [
+          0,
+          0,
+          0
+        ],
+        "small_06": [
+          1,
+          0,
+          1
+        ],
+        "small_07": [
+          0,
+          1,
+          1
+        ],
+        "small_08": [
+          0,
+          0,
+          0
+        ],
+        "small_09": [
+          1,
+          0,
+          1
+        ],
+        "small_10": [
+          0,
+          1,
+          1
+        ],
+        "small_11": [
+          9,
+          1,
+          0
+        ],
+        "small_12": [
+          1,
+          1,
+          1
+        ],
+        "small_13": [
+          0,
+          1,
+          0
+        ],
+        "small_14": [
+          1,
+          1,
+          1
+        ],
+        "small_15": [
+          1,
+          0,
+          0
+        ],
+        "unsigned_overflow_00": [
+          0,
+          0,
+          1
+        ]
+      },
+      "median_saved": 0,
+      "min_saved": -8,
+      "max_saved": 10,
+      "faster": 19,
+      "tied": 13,
+      "slower": 11
+    }
+  }
+}

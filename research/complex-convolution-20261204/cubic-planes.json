@@ -1,0 +1,152 @@
+[
+  {
+    "case": "max_random_00",
+    "D": 2,
+    "wrong": 238,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_00",
+    "D": 3,
+    "wrong": 116,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_00",
+    "D": 4,
+    "wrong": 506,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_00",
+    "D": 6,
+    "wrong": 2064,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_00",
+    "D": 5,
+    "wrong": 5052,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_01",
+    "D": 2,
+    "wrong": 224,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_01",
+    "D": 3,
+    "wrong": 98,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_01",
+    "D": 4,
+    "wrong": 508,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_01",
+    "D": 6,
+    "wrong": 2062,
+    "count": 1048576
+  },
+  {
+    "case": "max_random_01",
+    "D": 5,
+    "wrong": 4962,
+    "count": 1048576
+  },
+  {
+    "case": "max_ans_zero_00",
+    "D": 2,
+    "wrong": 236,
+    "count": 1048576
+  },
+  {
+    "case": "max_ans_zero_00",
+    "D": 3,
+    "wrong": 128,
+    "count": 1048576
+  },
+  {
+    "case": "max_ans_zero_00",
+    "D": 4,
+    "wrong": 496,
+    "count": 1048576
+  },
+  {
+    "case": "max_ans_zero_00",
+    "D": 6,
+    "wrong": 2068,
+    "count": 1048576
+  },
+  {
+    "case": "max_ans_zero_00",
+    "D": 5,
+    "wrong": 5094,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_00",
+    "D": 2,
+    "wrong": 236,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_00",
+    "D": 3,
+    "wrong": 112,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_00",
+    "D": 4,
+    "wrong": 760,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_00",
+    "D": 6,
+    "wrong": 2136,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_00",
+    "D": 5,
+    "wrong": 5476,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_01",
+    "D": 2,
+    "wrong": 224,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_01",
+    "D": 3,
+    "wrong": 88,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_01",
+    "D": 4,
+    "wrong": 730,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_01",
+    "D": 6,
+    "wrong": 2104,
+    "count": 1048576
+  },
+  {
+    "case": "fft_killer_01",
+    "D": 5,
+    "wrong": 5150,
+    "count": 1048576
+  }
+]

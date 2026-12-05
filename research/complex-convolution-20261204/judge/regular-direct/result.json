@@ -1,0 +1,328 @@
+{
+  "id": 421622,
+  "status": "CE",
+  "ms": -1,
+  "tests_current": true,
+  "memory": -1,
+  "source": "0f3fa82860b6e306697b49943a344426c9ba3259bda1a2fa4893442f83267a82",
+  "cases": {
+    "example_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "example_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "small_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "small_03": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "small_04": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_05": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_06": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_07": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_08": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_09": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "small_10": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_11": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_12": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_13": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "small_14": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_15": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "random_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 23,
+      "lc_opt_ms": 11
+    },
+    "random_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 23,
+      "lc_opt_ms": 11
+    },
+    "random_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 12,
+      "lc_opt_ms": 5
+    },
+    "max_random_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "max_random_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 25,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 23,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 25,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_03": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_04": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_05": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_06": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_07": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "fft_killer_08": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 25,
+      "lc_opt_ms": 11
+    },
+    "fft_killer_09": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 11
+    },
+    "medium_all_zero_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "medium_pre_suf_zero_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_03": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_04": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "max_ans_zero_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 25,
+      "lc_opt_ms": 12
+    },
+    "signed_overflow_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "unsigned_overflow_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_and_large_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 14,
+      "lc_opt_ms": 8
+    },
+    "small_and_large_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 14,
+      "lc_opt_ms": 8
+    },
+    "small_and_large_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 13,
+      "lc_opt_ms": 7
+    },
+    "small_and_large_03": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 14,
+      "lc_opt_ms": 9
+    },
+    "all_same_00": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 21,
+      "lc_opt_ms": 9
+    },
+    "all_same_01": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "all_same_02": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 12
+    },
+    "all_same_03": {
+      "status": "-",
+      "ms": 0,
+      "baseline_ms": 24,
+      "lc_opt_ms": 11
+    }
+  }
+}

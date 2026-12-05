@@ -1,0 +1,290 @@
+[
+  {
+    "tag": "billion",
+    "mode": "one",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "one",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_00",
+    "wrong": 1830,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "two",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "two",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_00",
+    "wrong": 4262,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "one",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_01",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "one",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_01",
+    "wrong": 1820,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "two",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_01",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "two",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_01",
+    "wrong": 4272,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "one",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "one",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 1788,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "two",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "billion",
+    "mode": "two",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 4182,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "one",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "one",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_00",
+    "wrong": 658,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "two",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "two",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_00",
+    "wrong": 862,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "one",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_01",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "one",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_01",
+    "wrong": 618,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "two",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_01",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "two",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_random_01",
+    "wrong": 936,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "one",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "one",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 636,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "two",
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 0,
+    "count": 1048576
+  },
+  {
+    "tag": "regular",
+    "mode": "two",
+    "poly": [
+      0,
+      1,
+      -1
+    ],
+    "case": "max_ans_zero_00",
+    "wrong": 888,
+    "count": 1048576
+  }
+]

@@ -1,0 +1,105 @@
+{
+ "job": "23760373",
+ "node": "eu-a2p-528",
+ "thp": "[always] madvise never",
+ "samples": 144,
+ "archive": "e76ff86ddd6544eaa4242810ae2eb1fe9b001315c63cce971c0f53c913a59b56",
+ "cases": {
+  "large/max_random_00": {
+   "large-centered-short": {
+    "median_wall": 882.207,
+    "min_wall": 820.434,
+    "median_user": 595.178,
+    "median_sys": 267.515
+   },
+   "large-park-right": {
+    "paired_median_saved": 8.168,
+    "faster": 7,
+    "median_wall": 858.852,
+    "min_wall": 811.464,
+    "median_user": 608.677,
+    "median_sys": 257.577
+   },
+   "large-park-right-populate": {
+    "paired_median_saved": -0.016,
+    "faster": 6,
+    "median_wall": 875.477,
+    "min_wall": 815.725,
+    "median_user": 604.574,
+    "median_sys": 265.518
+   },
+   "large-populate": {
+    "paired_median_saved": -5.493,
+    "faster": 5,
+    "median_wall": 864.11,
+    "min_wall": 827.665,
+    "median_user": 586.721,
+    "median_sys": 267.077
+   }
+  },
+  "large/max_random_01": {
+   "large-centered-short": {
+    "median_wall": 877.025,
+    "min_wall": 817.936,
+    "median_user": 607.974,
+    "median_sys": 257.9
+   },
+   "large-park-right": {
+    "paired_median_saved": 2.119,
+    "faster": 7,
+    "median_wall": 856.966,
+    "min_wall": 810.347,
+    "median_user": 609.049,
+    "median_sys": 247.957
+   },
+   "large-park-right-populate": {
+    "paired_median_saved": -1.396,
+    "faster": 5,
+    "median_wall": 862.441,
+    "min_wall": 817.672,
+    "median_user": 580.158,
+    "median_sys": 267.66
+   },
+   "large-populate": {
+    "paired_median_saved": -1.514,
+    "faster": 5,
+    "median_wall": 876.497,
+    "min_wall": 817.797,
+    "median_user": 598.777,
+    "median_sys": 274.178
+   }
+  },
+  "large/max_ans_zero_00": {
+   "large-centered-short": {
+    "median_wall": 869.666,
+    "min_wall": 818.903,
+    "median_user": 587.989,
+    "median_sys": 276.257
+   },
+   "large-park-right": {
+    "paired_median_saved": 10.008,
+    "faster": 7,
+    "median_wall": 844.538,
+    "min_wall": 808.428,
+    "median_user": 602.535,
+    "median_sys": 259.88
+   },
+   "large-park-right-populate": {
+    "paired_median_saved": 6.241,
+    "faster": 8,
+    "median_wall": 852.003,
+    "min_wall": 815.226,
+    "median_user": 588.684,
+    "median_sys": 257.842
+   },
+   "large-populate": {
+    "paired_median_saved": -1.412,
+    "faster": 5,
+    "median_wall": 853.242,
+    "min_wall": 821.669,
+    "median_user": 602.96,
+    "median_sys": 258.261
+   }
+  }
+ }
+}

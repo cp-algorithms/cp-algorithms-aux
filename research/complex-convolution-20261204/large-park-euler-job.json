@@ -1,0 +1,62 @@
+{
+ "job": "23760373",
+ "directory": "/cluster/scratch/okulkov/lc-fft-kernel-20261205-7207a911c3f0",
+ "manifest": "7207a911c3f03bea26ad30f2c4754cce9b69c6e50a4ce55c7e6337216326f505",
+ "plan": {
+  "programs": {
+   "large": [
+    "large-centered-short",
+    "large-park-right",
+    "large-park-right-populate",
+    "large-populate"
+   ]
+  },
+  "cases": [
+   [
+    "large",
+    "max_random_00"
+   ],
+   [
+    "large",
+    "max_random_01"
+   ],
+   [
+    "large",
+    "max_ans_zero_00"
+   ]
+  ],
+  "outputs": {
+   "large": {
+    "max_random_00": "c7a58b8868f55cd875ca822e3b81a93588ddc86f2b2d1a36bb99a504f476669f",
+    "max_random_01": "71202d11cd8e42b0b1810e045ed018513b8f34932fc4e2e200a5d96126214411",
+    "max_ans_zero_00": "95c530cad5c4efe9079d97c9115b2fa4a3283c75c16863a75dc37ded1b1f00c8"
+   }
+  },
+  "input_hashes": {
+   "large": {
+    "max_random_00": "a90a1d4737effb3caaf72184a18cb3e76d28f86e91cb0a0a76dee43a54aa6092",
+    "max_random_01": "1c41b77898e1f9bf909996f2eb722d971196b8bd446f9d735dde60efea611755",
+    "max_ans_zero_00": "19a7e956c3fa1f281098e0f5af73cd48528c967dc05654a6944bc5d7a946e582"
+   }
+  },
+  "rounds": 12,
+  "inputs": {
+   "large": "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3/in/large"
+  },
+  "binaries": {
+   "extra/large/max_random_00.in": "a90a1d4737effb3caaf72184a18cb3e76d28f86e91cb0a0a76dee43a54aa6092",
+   "extra/large/max_random_01.in": "1c41b77898e1f9bf909996f2eb722d971196b8bd446f9d735dde60efea611755",
+   "extra/large/max_ans_zero_00.in": "19a7e956c3fa1f281098e0f5af73cd48528c967dc05654a6944bc5d7a946e582",
+   "bin/large-centered-short": "78d122338751dbcc1372c4484046b084298bae3243c3817879e1f6d2b011c348",
+   "bin/large-park-right": "cf3122e25434501833cdb168bc4afc37aff3982d46d3ceaad5d9bccebc9f5a35",
+   "bin/large-park-right-populate": "9e848f1f696645029a6a436b9512d901837c4e653895817f38c71c2ff43acc1e",
+   "bin/large-populate": "abd9d29b43f4c8b7e51ce7f335b05d5a51cfdec3fc9195b139dea4da8631f1f9"
+  },
+  "sources": {
+   "bin/large-centered-short": "0ffff68da41fb84ab8d243743fb6baf617826cefe0b90d40d7db5cae1c0ab78d",
+   "bin/large-park-right": "9ce9ad814152b2041b00dd0d5d3dcb60e28f2a3d96b8ec51185e7a7ac3218b3d",
+   "bin/large-park-right-populate": "0300ea9dce8a620a6ce6a3aeaf0bb45b836832ac74e415ce1605053f507b206a",
+   "bin/large-populate": "c10d5d812a87829ca2439a8202a7c54c7e2c7ad4adde371bacec1cd1c7b78f6b"
+  }
+ }
+}

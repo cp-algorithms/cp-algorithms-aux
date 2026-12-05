@@ -1,0 +1,8 @@
+{
+  "result": "25165824 stochastic Gaussian quotients matched scalar 64-bit division",
+  "kernel": "c16a2f02ebf3423b1d285b70abd9e46eca38d823319721cc208744a35a63ec15",
+  "test": "330e2b05fcce1fa4cadd4a30183320a0c5bb1d5e90428849b5645412a0f73921",
+  "binary": "5ca77cfa4e4d05a923513bae22215fc6c2fa63974886f02e869ca2958da57d42",
+  "full_source": "37c9421f7c34349ecbc78cd54e371450f8d0489ffac0f5ec272c0f5596de6040",
+  "grid_source": "d63060cc6ade8a308f02f7df6d3bf7bf5b6a185d58d29b557cd5a7606224c278"
+}

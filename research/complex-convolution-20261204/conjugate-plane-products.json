@@ -1,0 +1,86 @@
+[
+  {
+    "prime": 1000000007,
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_00",
+    "outputs": 1048576,
+    "uncoupled_wrong": 0,
+    "conjugate_wrong": 107547,
+    "input": "7c7a885e1d1534bbf7ae71c1f26a92ffda9369b6800a9dc02d43b61934432e70",
+    "answer": "2751d45dc85a239b487fa55abaafc490c50be6242611c25495a5c0d2c84ff1b7"
+  },
+  {
+    "prime": 1000000007,
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_random_01",
+    "outputs": 1048576,
+    "uncoupled_wrong": 0,
+    "conjugate_wrong": 108126,
+    "input": "951159f1eec46819d202948c359729a056194482dd13cf6df978084d9065d23b",
+    "answer": "31ab109c97dd95c37aebe7e4d4dc28c1e20aad4e55965ab01ca618071f822a0b"
+  },
+  {
+    "prime": 1000000007,
+    "poly": [
+      1,
+      0,
+      1
+    ],
+    "case": "max_ans_zero_00",
+    "outputs": 1048576,
+    "uncoupled_wrong": 0,
+    "conjugate_wrong": 107573,
+    "input": "fdf42aae02c3335ed46b91a0c98bb6ebf4e468110ce13deebc06fb3eede67bf9",
+    "answer": "cca48cb670a6b7b1d2d7606ce4f0eec1c160a63e34da0b8dc8532166e18ca652"
+  },
+  {
+    "prime": 998244353,
+    "poly": [
+      1,
+      -1,
+      1
+    ],
+    "case": "max_random_00",
+    "outputs": 1048576,
+    "uncoupled_wrong": 0,
+    "conjugate_wrong": 461369,
+    "input": "3bbe45c5ce2820f3961db9f5746dfad939c09cb78d62bb1f9729ff3ac83e4208",
+    "answer": "cc9c24649d26118ce95b106548050963fe7f029c8b4d9f2cdb567030c6f8be8a"
+  },
+  {
+    "prime": 998244353,
+    "poly": [
+      1,
+      -1,
+      1
+    ],
+    "case": "max_random_01",
+    "outputs": 1048576,
+    "uncoupled_wrong": 0,
+    "conjugate_wrong": 461451,
+    "input": "9662f2e421cb15a04decf66ad413a6d24a46698488875ebe6c7f65876d168a03",
+    "answer": "870b4e4176dba152651d7e71c3da5801c0e5e7bc456d5805426a0258ca43b94c"
+  },
+  {
+    "prime": 998244353,
+    "poly": [
+      1,
+      -1,
+      1
+    ],
+    "case": "max_ans_zero_00",
+    "outputs": 1048576,
+    "uncoupled_wrong": 0,
+    "conjugate_wrong": 462706,
+    "input": "45932122a32f92e6a87b35cd980553a17082807a7f54c5594c92de911f88e181",
+    "answer": "cf578ce195922f9426f41d7c7f4fbb67673d66b58d900b42ec18808b53c79dea"
+  }
+]

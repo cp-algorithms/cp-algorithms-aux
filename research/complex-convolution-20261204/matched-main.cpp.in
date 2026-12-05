@@ -1,0 +1,38 @@
+using base = cp_algo::math::modint<PRIME>;
+
+int main() {
+    io::Reader in;
+    io::Writer out;
+    size_t n = in.read<uint32_t>(), m = in.read<uint32_t>();
+    POLYNOMIAL a, b;
+    if (n && m) a.reserve(std::bit_ceil(n + m - 1));
+    a.resize(n);
+    b.resize(m);
+    constexpr size_t block = fields10::kBlock;
+    alignas(64) std::array<uint32_t, block> words;
+    auto read = [&](auto& xs) {
+        for (size_t i = 0; i < xs.size(); i += block) {
+            size_t k = std::min(block, xs.size() - i);
+            // A failed 9-digit probe can look 82 bytes ahead. Keep two tokens
+            // for the generic reader so its 64-byte end padding suffices.
+            size_t fixed = k > 2 ? k - 2 : 0;
+            if (fixed) io::read_fixed(in, words.data(), fixed);
+            io::read_bulk(in, words.data() + fixed, k - fixed);
+            for (size_t j = 0; j < k; ++j) xs[i + j].setr(words[j]);
+        }
+    };
+    read(a);
+    read(b);
+    if (!n || !m) {
+        out.write('\n');
+        return 0;
+    }
+    cp_algo::math::fft::mul(a, b);
+    alignas(64) std::array<char, TEXT_BYTES> text;
+    for (size_t i = 0; i < a.size(); i += block) {
+        size_t k = std::min(block, a.size() - i);
+        for (size_t j = 0; j < k; ++j) words[j] = a[i + j].getr();
+        bool last = i + k == a.size();
+        WRITE_BLOCK
+    }
+}

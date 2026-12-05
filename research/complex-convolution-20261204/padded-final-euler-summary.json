@@ -1,0 +1,169 @@
+{
+ "job": "23761255",
+ "node": "eu-a2p-534",
+ "thp": "[always] madvise never",
+ "samples": 800,
+ "archive": "e8c205e948590445a5fccf220d3958a67cb7247c5b61a3a87fa1c564527b50f8",
+ "cases": {
+  "billion/fft_killer_07": {
+   "billion-stacked-reuse-padded": {
+    "median_wall": 26.503,
+    "min_wall": 25.284,
+    "median_user": 15.128,
+    "median_sys": 11.159
+   },
+   "billion-narrow-stacked-reuse-padded": {
+    "paired_median_saved": 0.388,
+    "faster": 27,
+    "median_wall": 26.159,
+    "min_wall": 25.174,
+    "median_user": 12.41,
+    "median_sys": 11.999
+   },
+   "billion-narrow-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.37,
+    "faster": 25,
+    "median_wall": 26.169,
+    "min_wall": 24.943,
+    "median_user": 12.813,
+    "median_sys": 11.735
+   },
+   "billion-narrow-padded-centered-butterfly-2": {
+    "paired_median_saved": 0.159,
+    "faster": 22,
+    "median_wall": 26.32,
+    "min_wall": 25.178,
+    "median_user": 13.269,
+    "median_sys": 11.847
+   },
+   "billion-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.324,
+    "faster": 25,
+    "median_wall": 26.253,
+    "min_wall": 25.176,
+    "median_user": 12.402,
+    "median_sys": 11.912
+   }
+  },
+  "billion/max_ans_zero_00": {
+   "billion-stacked-reuse-padded": {
+    "median_wall": 27.003,
+    "min_wall": 25.888,
+    "median_user": 16.021,
+    "median_sys": 10.855
+   },
+   "billion-narrow-stacked-reuse-padded": {
+    "paired_median_saved": -0.04,
+    "faster": 19,
+    "median_wall": 27.18,
+    "min_wall": 25.81,
+    "median_user": 15.026,
+    "median_sys": 11.147
+   },
+   "billion-narrow-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.117,
+    "faster": 25,
+    "median_wall": 27.155,
+    "min_wall": 25.76,
+    "median_user": 14.629,
+    "median_sys": 11.435
+   },
+   "billion-narrow-padded-centered-butterfly-2": {
+    "paired_median_saved": 0.139,
+    "faster": 21,
+    "median_wall": 26.763,
+    "min_wall": 25.526,
+    "median_user": 16.4,
+    "median_sys": 9.016
+   },
+   "billion-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.06,
+    "faster": 21,
+    "median_wall": 27.147,
+    "min_wall": 25.769,
+    "median_user": 14.74,
+    "median_sys": 11.056
+   }
+  },
+  "billion/max_random_00": {
+   "billion-stacked-reuse-padded": {
+    "median_wall": 26.923,
+    "min_wall": 25.974,
+    "median_user": 13.499,
+    "median_sys": 12.379
+   },
+   "billion-narrow-stacked-reuse-padded": {
+    "paired_median_saved": -0.057,
+    "faster": 19,
+    "median_wall": 26.863,
+    "min_wall": 25.978,
+    "median_user": 14.383,
+    "median_sys": 11.008
+   },
+   "billion-narrow-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.019,
+    "faster": 21,
+    "median_wall": 26.879,
+    "min_wall": 25.679,
+    "median_user": 14.683,
+    "median_sys": 12.173
+   },
+   "billion-narrow-padded-centered-butterfly-2": {
+    "paired_median_saved": 0.075,
+    "faster": 22,
+    "median_wall": 26.703,
+    "min_wall": 25.743,
+    "median_user": 15.754,
+    "median_sys": 11.612
+   },
+   "billion-padded-centered-butterfly-1": {
+    "paired_median_saved": -0.055,
+    "faster": 19,
+    "median_wall": 26.953,
+    "min_wall": 25.607,
+    "median_user": 14.798,
+    "median_sys": 11.356
+   }
+  },
+  "billion/max_random_01": {
+   "billion-stacked-reuse-padded": {
+    "median_wall": 26.957,
+    "min_wall": 25.941,
+    "median_user": 14.978,
+    "median_sys": 11.234
+   },
+   "billion-narrow-stacked-reuse-padded": {
+    "paired_median_saved": -0.087,
+    "faster": 17,
+    "median_wall": 26.905,
+    "min_wall": 25.813,
+    "median_user": 14.573,
+    "median_sys": 11.155
+   },
+   "billion-narrow-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.259,
+    "faster": 24,
+    "median_wall": 26.865,
+    "min_wall": 25.77,
+    "median_user": 15.819,
+    "median_sys": 10.695
+   },
+   "billion-narrow-padded-centered-butterfly-2": {
+    "paired_median_saved": 0.304,
+    "faster": 27,
+    "median_wall": 26.614,
+    "min_wall": 26.019,
+    "median_user": 14.95,
+    "median_sys": 12.034
+   },
+   "billion-padded-centered-butterfly-1": {
+    "paired_median_saved": 0.305,
+    "faster": 22,
+    "median_wall": 26.789,
+    "min_wall": 25.589,
+    "median_user": 13.019,
+    "median_sys": 12.197
+   }
+  }
+ }
+}

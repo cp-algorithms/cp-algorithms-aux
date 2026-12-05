@@ -1,0 +1,9 @@
+{
+  "result": "1000000007 residues, 2000000014 exact centered multiples matched",
+  "exit": 0,
+  "checks": 2000000014,
+  "test": "4ecab01ce86a8d66283e97cc30a56c6b4f847b1c195ce9c59943f017a8ca87d0",
+  "kernel": "44b552024c72c9464aa027864a2079c36f2db9845af43ac04f6d9834e308dd79",
+  "candidate": "d379b655261b538d645966ca30728a0f6eecbf3b2b0ac96eb01177c1357a8a02",
+  "exe": "405175fffc09a00747cb7d6bafe5c3fa0c1d1ec7e49fce8aa6d25af28f625dc7"
+}

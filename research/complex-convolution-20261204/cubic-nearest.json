@@ -1,0 +1,192 @@
+[
+  {
+    "label": "cubic",
+    "case": "max_random_00",
+    "metric": "embedding",
+    "wrong": 4,
+    "eligible": 3455,
+    "changed": 11,
+    "moves": [
+      26
+    ],
+    "bound": 0.3304774595289018
+  },
+  {
+    "label": "cubic",
+    "case": "max_random_01",
+    "metric": "embedding",
+    "wrong": 8,
+    "eligible": 3672,
+    "changed": 9,
+    "moves": [
+      26
+    ],
+    "bound": 0.3304774595289018
+  },
+  {
+    "label": "cubic",
+    "case": "max_ans_zero_00",
+    "metric": "embedding",
+    "wrong": 18,
+    "eligible": 3501,
+    "changed": 15,
+    "moves": [
+      26
+    ],
+    "bound": 0.3304774595289018
+  },
+  {
+    "label": "cubic",
+    "case": "fft_killer_00",
+    "metric": "embedding",
+    "wrong": 8,
+    "eligible": 3751,
+    "changed": 12,
+    "moves": [
+      26
+    ],
+    "bound": 0.3304774595289018
+  },
+  {
+    "label": "cubic",
+    "case": "fft_killer_01",
+    "metric": "embedding",
+    "wrong": 8,
+    "eligible": 3795,
+    "changed": 14,
+    "moves": [
+      26
+    ],
+    "bound": 0.3304774595289018
+  },
+  {
+    "label": "parity",
+    "case": "max_random_00",
+    "metric": "embedding",
+    "wrong": 94,
+    "eligible": 12865,
+    "changed": 2281,
+    "moves": [
+      12,
+      18
+    ],
+    "bound": 0.40172855438208915
+  },
+  {
+    "label": "parity",
+    "case": "max_random_00",
+    "metric": "equal",
+    "wrong": 558,
+    "eligible": 2699,
+    "changed": 2238,
+    "moves": [
+      12,
+      14
+    ],
+    "bound": 0.5
+  },
+  {
+    "label": "parity",
+    "case": "max_random_01",
+    "metric": "embedding",
+    "wrong": 80,
+    "eligible": 12944,
+    "changed": 2322,
+    "moves": [
+      12,
+      18
+    ],
+    "bound": 0.40172855438208915
+  },
+  {
+    "label": "parity",
+    "case": "max_random_01",
+    "metric": "equal",
+    "wrong": 526,
+    "eligible": 2706,
+    "changed": 2290,
+    "moves": [
+      12,
+      14
+    ],
+    "bound": 0.5
+  },
+  {
+    "label": "parity",
+    "case": "max_ans_zero_00",
+    "metric": "embedding",
+    "wrong": 112,
+    "eligible": 12822,
+    "changed": 2265,
+    "moves": [
+      12,
+      18
+    ],
+    "bound": 0.40172855438208915
+  },
+  {
+    "label": "parity",
+    "case": "max_ans_zero_00",
+    "metric": "equal",
+    "wrong": 560,
+    "eligible": 2668,
+    "changed": 2227,
+    "moves": [
+      12,
+      14
+    ],
+    "bound": 0.5
+  },
+  {
+    "label": "parity",
+    "case": "fft_killer_00",
+    "metric": "embedding",
+    "wrong": 96,
+    "eligible": 12988,
+    "changed": 2312,
+    "moves": [
+      12,
+      18
+    ],
+    "bound": 0.40172855438208915
+  },
+  {
+    "label": "parity",
+    "case": "fft_killer_00",
+    "metric": "equal",
+    "wrong": 540,
+    "eligible": 2732,
+    "changed": 2284,
+    "moves": [
+      12,
+      14
+    ],
+    "bound": 0.5
+  },
+  {
+    "label": "parity",
+    "case": "fft_killer_01",
+    "metric": "embedding",
+    "wrong": 128,
+    "eligible": 13277,
+    "changed": 2330,
+    "moves": [
+      12,
+      18
+    ],
+    "bound": 0.40172855438208915
+  },
+  {
+    "label": "parity",
+    "case": "fft_killer_01",
+    "metric": "equal",
+    "wrong": 606,
+    "eligible": 2736,
+    "changed": 2293,
+    "moves": [
+      12,
+      14
+    ],
+    "bound": 0.5
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "unit": "process CPU milliseconds",
+  "samples": 48,
+  "original": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a",
+  "cases": {
+    "max_random_00": {
+      "read": 3.1328515,
+      "lift": 3.1871425,
+      "transforms": 10.5375155,
+      "interpolate": 2.287033,
+      "verify": 1.261716,
+      "other_arithmetic": 0.1564635,
+      "write": 5.8793335
+    },
+    "max_random_01": {
+      "read": 2.6401545,
+      "lift": 3.066752,
+      "transforms": 9.337528,
+      "interpolate": 2.11498,
+      "verify": 1.202745,
+      "other_arithmetic": 0.1622535,
+      "write": 6.77808
+    },
+    "max_ans_zero_00": {
+      "read": 2.744389,
+      "lift": 2.496957,
+      "transforms": 7.4436665,
+      "interpolate": 2.0459785,
+      "verify": 1.379681,
+      "other_arithmetic": 0.163461,
+      "write": 7.3754285
+    },
+    "fft_killer_00": {
+      "read": 1.911725,
+      "lift": 2.3699125,
+      "transforms": 7.599398,
+      "interpolate": 2.0519445,
+      "verify": 1.276468,
+      "other_arithmetic": 0.156728,
+      "write": 6.240229
+    },
+    "fft_killer_07": {
+      "read": 2.2822495,
+      "lift": 2.9512265,
+      "transforms": 8.274725,
+      "interpolate": 2.018742,
+      "verify": 1.314068,
+      "other_arithmetic": 0.179606,
+      "write": 8.368797
+    },
+    "fft_killer_09": {
+      "read": 1.953359,
+      "lift": 2.4219925,
+      "transforms": 7.317802,
+      "interpolate": 1.9417975,
+      "verify": 1.2363615,
+      "other_arithmetic": 0.150993,
+      "write": 6.1733585
+    }
+  }
+}

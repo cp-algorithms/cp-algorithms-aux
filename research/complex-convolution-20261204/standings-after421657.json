@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-05T03:20:05.679040+00:00",
+  "total": 13232,
+  "problems": {
+    "convolution_mod": {
+      "accepted": 9146,
+      "newest": 421627,
+      "current": 2762,
+      "best": {
+        "adamant": {
+          "id": 421627,
+          "ms": 21,
+          "accepted": 85,
+          "current": 55
+        },
+        "Aiyiyi": {
+          "id": 409465,
+          "ms": 12,
+          "accepted": 45,
+          "current": 45
+        }
+      },
+      "fastest_ms": 12,
+      "other_faster": 21,
+      "other_tied": 7,
+      "fastest_entries": [
+        409465
+      ]
+    },
+    "convolution_mod_large": {
+      "accepted": 689,
+      "newest": 421657,
+      "current": 434,
+      "best": {
+        "adamant": {
+          "id": 421615,
+          "ms": 701,
+          "accepted": 284,
+          "current": 272
+        },
+        "Aiyiyi": {
+          "id": 409657,
+          "ms": 418,
+          "accepted": 16,
+          "current": 16
+        }
+      },
+      "fastest_ms": 418,
+      "other_faster": 18,
+      "other_tied": 0,
+      "fastest_entries": [
+        409657
+      ]
+    },
+    "convolution_mod_1000000007": {
+      "accepted": 3397,
+      "newest": 421679,
+      "current": 825,
+      "best": {
+        "adamant": {
+          "id": 421655,
+          "ms": 21,
+          "accepted": 346,
+          "current": 161
+        },
+        "Aiyiyi": {
+          "id": 409640,
+          "ms": 22,
+          "accepted": 19,
+          "current": 19
+        }
+      },
+      "fastest_ms": 21,
+      "other_faster": 0,
+      "other_tied": 0,
+      "fastest_entries": [
+        421655
+      ]
+    }
+  }
+}

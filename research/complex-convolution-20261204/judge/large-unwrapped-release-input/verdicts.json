@@ -1,0 +1,1 @@
+{"convolution_mod_large": {"id": 421808, "status": "AC", "ms": 710, "tests_current": true, "user": "adamant", "sha256": "202c47ecdcf345f4e6011d108835a8a20b1ee35197890c9175020da78d68fff9", "memory_bytes": 770887680, "tested_cases": 54, "non_ac": [], "slowest_cases": [["max_random_01", 710], ["fft_killer_03", 709], ["max_ans_zero_00", 704]]}}

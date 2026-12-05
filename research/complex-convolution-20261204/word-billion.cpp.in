@@ -1,0 +1,31 @@
+bool dense_words(io::Reader& in, io::Writer& out, size_t n, size_t m) {
+    if (std::min(n,m) < 64) return false;
+    const size_t need = n+m-1, length = std::bit_ceil(need), half = length/2;
+    if (length < (1u<<14) || length > (1u<<20) || (std::countr_zero(length)&1) ||
+        std::max(n,m) > half || need <= half+half/2) return false;
+    using polynomial = std::vector<uint32_t, raw_alloc<uint32_t>>;
+    polynomial a,b;
+    a.reserve(length);
+    a.resize(n);
+    b.resize(m);
+    auto read = [&](auto& xs) {
+        READ_DENSE
+    };
+    read(a);
+    read(b);
+    if (!centered::multiply(a,b)) {
+        cp_algo::math::fft::quadratic<cp_algo::math::modint<1000000007u>>::init();
+        shallow::three_left_buffers<1000000007>(a,b,length);
+        a.resize(need);
+    }
+    constexpr size_t block = fields10::kBlock;
+    alignas(64) std::array<char,fields11::kTextBytes> text;
+    for (size_t i=0; i<need; i+=block) {
+        size_t k = std::min(block,need-i);
+        uint32_t largest = 0;
+        for (size_t j=0; j<k; ++j) largest = std::max(largest,a[i+j]);
+        if (largest >= 1000000000) fields11::write(out,a.data()+i,k,text.data(),i+k==need);
+        else fields10::write(out,a.data()+i,k,text.data(),i+k==need);
+    }
+    return true;
+}

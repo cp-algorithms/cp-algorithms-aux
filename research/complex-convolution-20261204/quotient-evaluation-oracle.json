@@ -1,0 +1,20 @@
+{
+  "billion-packed-cubic-quotient-4096": {
+    "source": "fd163a70c96c9cc00b7759ef870fa243bc3ebec2c7515a70b44b9c680964bf77",
+    "exe": "53ebd5bf2efdebae89bb654c8d3089ebcf49daaa88b05daa0a5a6d3a3504e7d8",
+    "test": "670967b42931968976382d13c89b546cad74e00b76f38fa770d0c4e7fec4a445",
+    "result": "98304 folded coordinates, 36 quotient products, 72 corrupted checks passed"
+  },
+  "billion-packed-cubic-quotient-8192": {
+    "source": "910a44ee342cfc71d55f8767717584b5aea1d30e1cf61c22a97f229f552c37ca",
+    "exe": "c666cc6045f36930229e63d2b2f191309cf79c5538d6e743b350aa5b36e29dd8",
+    "test": "670967b42931968976382d13c89b546cad74e00b76f38fa770d0c4e7fec4a445",
+    "result": "196608 folded coordinates, 36 quotient products, 72 corrupted checks passed"
+  },
+  "regular-cubic-plane-four-batched-quotient-4096": {
+    "source": "2c059c320b810557bf207384352ea5b9eb3aad5ab6a141fcccff035c52139a7d",
+    "exe": "8ab9210026521bdf96e28c8c5b61c20d43d66d47a79f8fcbcac299d6762eeb81",
+    "test": "670967b42931968976382d13c89b546cad74e00b76f38fa770d0c4e7fec4a445",
+    "result": "98304 folded coordinates, 36 quotient products, 72 corrupted checks passed"
+  }
+}

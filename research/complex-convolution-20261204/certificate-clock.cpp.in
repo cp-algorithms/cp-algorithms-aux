@@ -1,0 +1,45 @@
+#include <algorithm>
+#include <fstream>
+#include <numeric>
+#include <random>
+#include <time.h>
+
+using words = std::vector<uint32_t>;
+using verifier = bool (*)(words const&, words const&, words const&);
+
+uint64_t cpu_ns() {
+    timespec t;
+    if(clock_gettime(CLOCK_PROCESS_CPUTIME_ID,&t)) std::abort();
+    return t.tv_sec * 1'000'000'000ull + t.tv_nsec;
+}
+
+int main(int argc, char** argv) {
+    if(argc != 3) return 2;
+    std::ifstream input(argv[1]), answer(argv[2]);
+    size_t n,m;
+    if(!(input >> n >> m) || !n || !m) return 2;
+    words a(n),b(m),c(n+m-1);
+    for(auto& x:a) if(!(input >> x)) return 2;
+    for(auto& x:b) if(!(input >> x)) return 2;
+    for(auto& x:c) if(!(answer >> x)) return 2;
+    std::array<verifier,NUM_VARIANTS> methods{METHODS};
+    std::array<size_t,NUM_VARIANTS> order;
+    std::iota(order.begin(),order.end(),0);
+    for(int rep=0;rep<24;++rep) {
+        if(rep%2==0) { std::mt19937 gen(80153+rep/2); std::shuffle(order.begin(),order.end(),gen); }
+        else std::reverse(order.begin(),order.end());
+        for(auto i:order) {
+            auto start=cpu_ns();
+            bool ok=methods[i](a,b,c);
+            auto end=cpu_ns();
+            if(!ok) return 3;
+            std::printf("%d %zu %llu\n",rep,i,(unsigned long long)(end-start));
+        }
+    }
+    for(auto index: {size_t(0), n-1, c.size()-1}) {
+        auto was=c[index];
+        c[index]=(was+1)%product_check::prime;
+        for(auto check:methods) if(check(a,b,c)) return 4;
+        c[index]=was;
+    }
+}

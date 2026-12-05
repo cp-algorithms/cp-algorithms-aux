@@ -1,0 +1,81 @@
+{
+  "directory": "lc-fft-cubic-20261204-969b53796f84",
+  "reuse": "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3",
+  "manifest": "969b53796f84b3760ec84cf80dbce58826663058dcc7ea9f7f07fca1fa6feb21",
+  "packet": "8b6ceb02dce64d4b48cd3ba8d77de3d88f920a9bc3989e17b70ad96297204126",
+  "files": {
+    "seed.so": "af1def6a61ab2c7df6fbcafd5b338f77dcec454e3613031e776ffd02173b9a74",
+    "lib/libstdc++.so.6": "41cf20f7604940a418d17a336b1ffb579d6d539fddda129618bc3e3bc27929b9",
+    "lib/libm.so.6": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3",
+    "lib/libgcc_s.so.1": "b5084f2d99687e9e63e678f7da3eafa213873c8665c6e61c3980cd35cc2dca00",
+    "lib/libc.so.6": "fa430b8f298f817a266046af84a77533185ad6fc4406c7d3787b5a0a0c207826",
+    "lib/ld-linux-x86-64.so.2": "438c546d8e8cc48496bf3a95f753051afd9db66a629a74e31a9ded71586b56e0",
+    "in/billion/all_same_00.in": "455e20ddf45cafc6f7a4977216025dd55dca6039bddba9b7cfe34cdf59a02169",
+    "in/billion/all_same_01.in": "93c5ad2cca7967fc698d291a62ce3c7432655b7a47a64c56984841aa024391e8",
+    "in/billion/all_same_02.in": "1d5427b363155029e57fee5703211bb451b647fc79700e3ca27b9b20ae03628e",
+    "in/billion/all_same_03.in": "6dad9a6c9f0a9442f1f73fe9f7b0f4dcbc846caa807a6e8f983f0f637b9fa570",
+    "in/billion/fft_killer_00.in": "4eb0e6bebc4663b2aa6aa21cd030eb07dca3cf054d4627e7cf2e0026191285cd",
+    "in/billion/fft_killer_01.in": "ad873a6f5d5657d270160f8ffe65d9abd56f41adf4cffdc86202136430e42f35",
+    "in/billion/fft_killer_02.in": "ed69754b2aaa86d30751c6bbc6a7659438d198c9883f998c401ca8fbff17f8f9",
+    "in/billion/fft_killer_03.in": "73eee0e31b39281547c725199a0dbc4fbd4ac251723f87b8100aa46462fc3811",
+    "in/billion/fft_killer_04.in": "96a0ae0d0f1222c2b3867a73adc1f4d34c5ca77164081f07fb6af19c55750585",
+    "in/billion/fft_killer_05.in": "a1de858bc2f8c6fe267eff8473579f790995b7fa3afdc2d89978605957d47678",
+    "in/billion/fft_killer_06.in": "c50813eab9885a4e8773a53e847a1f7a637ee1e755c32b92435615766f4dafb4",
+    "in/billion/fft_killer_07.in": "3d7e4951eb28702d725f3b75ca22e3539ea7e8b08bfb00d5c7d950141f921a44",
+    "in/billion/fft_killer_08.in": "adab0aff4e385d7255e3fbc0e4e030722853ce7d035597727a21b6d5c5f3d144",
+    "in/billion/fft_killer_09.in": "abd9375269602d4693f8a6d26789b629c596ce4e7d4d5084483448e53f317a69",
+    "in/billion/max_ans_zero_00.in": "fdf42aae02c3335ed46b91a0c98bb6ebf4e468110ce13deebc06fb3eede67bf9",
+    "in/billion/max_random_00.in": "7c7a885e1d1534bbf7ae71c1f26a92ffda9369b6800a9dc02d43b61934432e70",
+    "in/billion/max_random_01.in": "951159f1eec46819d202948c359729a056194482dd13cf6df978084d9065d23b",
+    "bin/billion-packed-cubic": "96d76174197dc233fb6d0ea8179544029027bae035e7076cea8189e9333c69e1",
+    "bin/billion-low-words": "21223221cd163546a134aa3056c77f504abe6b321c76444224761b9fe57c3b3d",
+    "bin/billion-low-words-sequential": "3f42ffb62e876a8666cf6d61e0d1b93b897439b78226c17dafd20ce6ee7efb11",
+    "milan.py": "8a166e78434711f094945776417bb61e4bf1f6881cf3493a227323f929e0299c",
+    "milan.sbatch": "ca924550bfec9cddb3917d53b1e3bb0d5ac11c2b87990a863d613e9fc38788c5",
+    "run.json": "6413998b5d7cc79b510583867af23201d515a528642fc9753558daa99822913f"
+  },
+  "build": [
+    {
+      "name": "billion-packed-cubic",
+      "arch": "znver3",
+      "cpus": [
+        6
+      ],
+      "wall_s": 17.79209230500055,
+      "cpu_s": 17.717579,
+      "rss_kib": 805748,
+      "returncode": 0,
+      "stderr": "",
+      "source": "01e5f1a1992307654ce16ffbcfe307b6b01bf1d1752aaba3d069b53abdbb4644",
+      "binary": "96d76174197dc233fb6d0ea8179544029027bae035e7076cea8189e9333c69e1"
+    },
+    {
+      "name": "billion-low-words",
+      "arch": "znver3",
+      "cpus": [
+        8
+      ],
+      "wall_s": 13.382509317999848,
+      "cpu_s": 13.295084000000001,
+      "rss_kib": 808440,
+      "returncode": 0,
+      "stderr": "",
+      "source": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a",
+      "binary": "21223221cd163546a134aa3056c77f504abe6b321c76444224761b9fe57c3b3d"
+    },
+    {
+      "name": "billion-low-words-sequential",
+      "arch": "znver3",
+      "cpus": [
+        8
+      ],
+      "wall_s": 13.719719006000105,
+      "cpu_s": 13.635753,
+      "rss_kib": 807976,
+      "returncode": 0,
+      "stderr": "",
+      "source": "943635eb1f86a1e3d65dd7bc5ebc1fd39a370416ba104a9594401c198539e170",
+      "binary": "3f42ffb62e876a8666cf6d61e0d1b93b897439b78226c17dafd20ce6ee7efb11"
+    }
+  ]
+}

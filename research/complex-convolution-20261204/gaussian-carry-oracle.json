@@ -1,0 +1,8 @@
+{
+  "source": "0e11a5efcda833fe25d8a3ba3f8561943b8575fbce64cd039dc782aca4d34100",
+  "oracle": "69a007f96e5bab4e847ba20b9ac62c52a7981720e0185dbc40d3fa8d8b3e7caf",
+  "binary": "86845cf2e26baf85ae41d7719ead8f334cb68f866495b07f38296b8c0b42fcef",
+  "options": "-DCHECK_SINGLE_CARRY",
+  "checked": 998244353,
+  "output": "998244353 residues, all conditional rounding intervals match exact division and the signed-word encoding"
+}

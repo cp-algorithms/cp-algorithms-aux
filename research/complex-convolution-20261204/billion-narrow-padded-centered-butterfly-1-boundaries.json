@@ -1,0 +1,70 @@
+{
+ "cases": [
+  {
+   "n": 524288,
+   "m": 262146,
+   "kind": "uniform",
+   "input": "764fa39a6c36daf84bf2e4dfb5dfc260519610082f5e2dd9d02ae5618d67a062",
+   "reference": "b92cb84ba26043f0ec384afbf26d1f3cb8ab5e7978af91564eda5018c22da6ff"
+  },
+  {
+   "n": 262146,
+   "m": 524288,
+   "kind": "top",
+   "input": "82a7711c46313161314ff7fd30915b30c4d7c3bf20184dfbbb7fd9caf0182e38",
+   "reference": "1195f0cb52c720033d3668888397b69ba02d86e0c269d3f7faccad69f29db3cf"
+  },
+  {
+   "n": 393217,
+   "m": 393217,
+   "kind": "outlier",
+   "input": "38a3bcfc42f27876a52d9883019d49c24a2cecc45bd20321c18c4bd60d16c8cd",
+   "reference": "64a3c9906ca2d9406cb8f592e39e4235e67b0504c980aa3732814b261e4f59db"
+  },
+  {
+   "n": 524287,
+   "m": 524288,
+   "kind": "uniform",
+   "input": "312cc472fbceb201f1541b44eda8db6e25d23f1c4fa871caf93c97c955086415",
+   "reference": "97d5a04c2fdf80504368e6ceff875f541b420916514eb1915915923fb1037d0b"
+  },
+  {
+   "n": 524288,
+   "m": 524287,
+   "kind": "top",
+   "input": "a52ba87ccbc8132765d91550e44bc02a16a07fa9f89fb780c4bc43e4398fba70",
+   "reference": "287ba621031af1abae0bf194b745fcf21a918c0f3e894c434821c9fa39d6c6e9"
+  },
+  {
+   "n": 463046,
+   "m": 412907,
+   "kind": "outlier",
+   "input": "597bd93e2d743b26e36e1fd9434c673e33899fae887a299d9128234425878f0f",
+   "reference": "d3f5143db5b2016446e57f428478c2585c60fcc69319de28b64cd58170d0619f"
+  },
+  {
+   "n": 400000,
+   "m": 386433,
+   "kind": "uniform",
+   "input": "6943916ad3a933bebaf63f26eb14c6a92660ca93e2d5f5754fdf28e4f6d861bc",
+   "reference": "18d069c37985bae8451b6f33d3ecd1fc9a896890cb3217ee6c0afe0336fd8773"
+  },
+  {
+   "n": 524288,
+   "m": 300000,
+   "kind": "top",
+   "input": "bf1f87f24ef4f22b90184e8768b5216765cbf01879686d8f24f5c9e9370130bd",
+   "reference": "61329fb111db38eb7e98316e7f171ef9f494ea77a65a8ff88dcfbe725e9abf16"
+  },
+  {
+   "n": 786370,
+   "m": 64,
+   "kind": "outlier",
+   "input": "56c7639694586ea3378a2676931c348590192eed6ddad5d3eaae1a91a91a692b",
+   "reference": "e8d94d65e1f5d98fff1589b2dac8149b896533cde6ca4be43e8352c119223335"
+  }
+ ],
+ "binary": "c1ed9db11e0df982c0d90cfb49f2702018417681f5d3cb0ccd04a643a1ab890d",
+ "source": "580e3f4aa0c2d6b49c6bec7a3b377615da443b83fe69716adf73fc04737f02df",
+ "coefficients": 7729551
+}

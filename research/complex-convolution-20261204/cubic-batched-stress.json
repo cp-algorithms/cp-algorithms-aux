@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "case": "uniform",
+      "n": 524288,
+      "input": "3ab1e1eeaf58c214d656dd183d81d7dc5838d90002e62fc1eb60e9f4eefc9498",
+      "reference": "10f1c2da21236add1b63e027cce5a94a2f2ba970f32933a2dd33ddeb3d258f70",
+      "raw_wrong": 0,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "autocorrelation",
+      "n": 524288,
+      "input": "bb056525b3e0e6b54b2cf135b4e28dc0fac45e1fadd16c912bd8e82ca4f802ae",
+      "reference": "db6c9b887883b67f5169fb32b859ffb2c9218167e3a44310dcc2753dd592402e",
+      "raw_wrong": 807,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "one-outlier",
+      "n": 524288,
+      "input": "0232fa2c3afa05ba8a02001542cf5dee370be7e9a5f834450f44e7000f18812a",
+      "reference": "3408b379fb262ff621a41383e2a2d4f6928fb072f3373abc2eae5ef930fc642f",
+      "raw_wrong": 1048575,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "alternating",
+      "n": 524288,
+      "input": "12c93832643b7fb45005acb1afaa5a2461326d4808bf7e93cf24f219b16d357a",
+      "reference": "43eb7208b89fb51f79c258975d560a590ab3ba47151d2a1a28349f52a35247e3",
+      "raw_wrong": 1048059,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "ramp",
+      "n": 524288,
+      "input": "0e393ceff24a58bfc3f82dffc62fd900f2b7f30070299a760d655e5983d36d7b",
+      "reference": "5d13860716404d8fbdc7466c70432a1e40234e5fd65df98933f95606bc48a2fc",
+      "raw_wrong": 1048496,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    },
+    {
+      "case": "narrow-bands",
+      "n": 524288,
+      "input": "22cef21176848d4acef25803ae8c1e1cd4eec207e1c6b05fcd42b27bd7cc3683",
+      "reference": "6af22266e6793cdc53fc40fe31b992499b21d43e84e18b43d4337ba11521b3a9",
+      "raw_wrong": 0,
+      "checked_wrong": 0,
+      "entropy_failure_wrong": 0
+    }
+  ],
+  "binaries": {
+    "billion-cubic-split-complex-plain": "b67c36e6829a15870abf682345118c4f041a325dbedc2fe4f3e428f5f82ff39b",
+    "billion-cubic-split-verified-batched-znver3": "fbfc5362c3225d2f105be89cbabc8aa620de6bf2bf23b6590770ff7762362792",
+    "correct": "e174d985bce4a146c9d52dbd67e0bd148e268f3e8f96ccb25e61f974dba164c0",
+    "certificate-seed.so": "cff5731f220fbd01c092e8cd31e4895b67ac16bcc67f4aa553ca8d800bd97998"
+  },
+  "sources": {
+    "billion-cubic-split-complex-plain": "94b8991d9972dc4b74d2d4eff1d817e571a194e157e8c9d11fa111deafca4d57",
+    "billion-cubic-split-verified-batched-znver3": "5a4601cfa209b6f22e7ac19b32415594de15103a437dd767a1398253cef926f1"
+  }
+}

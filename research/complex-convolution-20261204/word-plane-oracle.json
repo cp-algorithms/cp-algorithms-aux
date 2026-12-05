@@ -1,0 +1,38 @@
+{
+  "compiler": "g++-15 15.3.0",
+  "flags": [
+    "-std=c++23",
+    "-O2",
+    "-march=znver3"
+  ],
+  "binary": "3c2ca15902dca4c9b9beb2c0ec6d08904c235e956b775787c823608c008c2bc8",
+  "harness": "615f17e4235e2fb362f23d4c09c79b21784e2a8af399f7410074a45aae64152c",
+  "kernel": "348779546b1e3ad44323c886082a96af3ddcdc77731cab36f76c4166547ae4a1",
+  "lifts": 3996488720,
+  "runs": [
+    {
+      "prime": 1000000007,
+      "operand": 0,
+      "max_abs_l": 130309,
+      "max_abs_h": 3352
+    },
+    {
+      "prime": 1000000007,
+      "operand": 1,
+      "max_abs_l": 126092,
+      "max_abs_h": 3352
+    },
+    {
+      "prime": 998244353,
+      "operand": 0,
+      "max_abs_l": 55858,
+      "max_abs_h": 10543
+    },
+    {
+      "prime": 998244353,
+      "operand": 1,
+      "max_abs_l": 55868,
+      "max_abs_h": 10543
+    }
+  ]
+}

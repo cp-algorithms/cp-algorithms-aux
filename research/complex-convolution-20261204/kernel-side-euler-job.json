@@ -1,0 +1,149 @@
+{
+ "job": "23758708",
+ "directory": "/cluster/scratch/okulkov/lc-fft-kernel-20261205-cc4795a79c64",
+ "manifest": "cc4795a79c64186bfa29afaba4f96ad5e768fedf023f8bff964e623c5564459b",
+ "plan": {
+  "programs": {
+   "billion": [
+    "billion-low-words",
+    "billion-half-embedding-inverse",
+    "billion-stacked-half-certificate",
+    "billion-low-words-reuse",
+    "billion-stacked-reuse",
+    "billion-stacked-reuse-populate"
+   ]
+  },
+  "cases": [
+   [
+    "billion",
+    "all_same_00"
+   ],
+   [
+    "billion",
+    "all_same_01"
+   ],
+   [
+    "billion",
+    "all_same_02"
+   ],
+   [
+    "billion",
+    "all_same_03"
+   ],
+   [
+    "billion",
+    "fft_killer_00"
+   ],
+   [
+    "billion",
+    "fft_killer_01"
+   ],
+   [
+    "billion",
+    "fft_killer_02"
+   ],
+   [
+    "billion",
+    "fft_killer_03"
+   ],
+   [
+    "billion",
+    "fft_killer_04"
+   ],
+   [
+    "billion",
+    "fft_killer_05"
+   ],
+   [
+    "billion",
+    "fft_killer_06"
+   ],
+   [
+    "billion",
+    "fft_killer_07"
+   ],
+   [
+    "billion",
+    "fft_killer_08"
+   ],
+   [
+    "billion",
+    "fft_killer_09"
+   ],
+   [
+    "billion",
+    "max_ans_zero_00"
+   ],
+   [
+    "billion",
+    "max_random_00"
+   ],
+   [
+    "billion",
+    "max_random_01"
+   ]
+  ],
+  "outputs": {
+   "billion": {
+    "all_same_00": "17d9082fd8148760cdea3d84fb941a9ff23d2034a3df41c2f86d60dc416c6c39",
+    "all_same_01": "d12cd6528970e62f6d5e1c127cda519e71ba9ff09647cbefe0fe61e92278072e",
+    "all_same_02": "c248f82e3fd27885576408b8ba1097e6b6c0cdff624f98d58320f9cca1194090",
+    "all_same_03": "e346360852562a24e5bb41b9805b997a697a6d65bfa92b7c3913de543e9e82ee",
+    "fft_killer_00": "4053038e0c605be756d32632084ae747cb53011d184a5c3a2551827d1e7772fd",
+    "fft_killer_01": "0e5ce58ec9ab5063f5f8c7c87eeeb514917b9e9b3b58b558df87ab119b4629fd",
+    "fft_killer_02": "9202d0171ce2228a3ec7c0b8a31450e9a6cddc7044bbcf9246d3db1959c1b332",
+    "fft_killer_03": "20add5eedc621c7cd355968db2189d521bfa7fb72402a3b5d1bda398c52072ac",
+    "fft_killer_04": "3e2e492a62304ee71984fddb42a0055e53315314c4834db193d6766de8916505",
+    "fft_killer_05": "7425a641cec54497706e51eb93838204d1ec55be658616af6a3a3365555a5bbd",
+    "fft_killer_06": "c987d547babc3bf8ea21bf860124838d1a8059654b2141cf57ec77b0638b5619",
+    "fft_killer_07": "fba231d75892dac5b3d2f5bce7a58a5d9bb0fd8f1e2b4de0ba4cc321d050cd2f",
+    "fft_killer_08": "1644b2a4fe7b543abddda19884f0871c7f0d1be1849a70b0a598ccc5c0da558e",
+    "fft_killer_09": "1868f77aec5331a4389a54063b40c496101c2d07074f48a28fd75fbe87e83001",
+    "max_ans_zero_00": "605f703cd88ab410ea854d8408638822c983770bbf36d815f05a605abc0d347d",
+    "max_random_00": "a8d691e99a22214221c4a5c03055144f455720bfc7c2de0c86c1b4d48b88f79a",
+    "max_random_01": "a2687e62030528d8af278fa4fbd60a681a0284685aa5feec6e95cd5a5f1c2e09"
+   }
+  },
+  "input_hashes": {
+   "billion": {
+    "all_same_00": "455e20ddf45cafc6f7a4977216025dd55dca6039bddba9b7cfe34cdf59a02169",
+    "all_same_01": "93c5ad2cca7967fc698d291a62ce3c7432655b7a47a64c56984841aa024391e8",
+    "all_same_02": "1d5427b363155029e57fee5703211bb451b647fc79700e3ca27b9b20ae03628e",
+    "all_same_03": "6dad9a6c9f0a9442f1f73fe9f7b0f4dcbc846caa807a6e8f983f0f637b9fa570",
+    "fft_killer_00": "4eb0e6bebc4663b2aa6aa21cd030eb07dca3cf054d4627e7cf2e0026191285cd",
+    "fft_killer_01": "ad873a6f5d5657d270160f8ffe65d9abd56f41adf4cffdc86202136430e42f35",
+    "fft_killer_02": "ed69754b2aaa86d30751c6bbc6a7659438d198c9883f998c401ca8fbff17f8f9",
+    "fft_killer_03": "73eee0e31b39281547c725199a0dbc4fbd4ac251723f87b8100aa46462fc3811",
+    "fft_killer_04": "96a0ae0d0f1222c2b3867a73adc1f4d34c5ca77164081f07fb6af19c55750585",
+    "fft_killer_05": "a1de858bc2f8c6fe267eff8473579f790995b7fa3afdc2d89978605957d47678",
+    "fft_killer_06": "c50813eab9885a4e8773a53e847a1f7a637ee1e755c32b92435615766f4dafb4",
+    "fft_killer_07": "3d7e4951eb28702d725f3b75ca22e3539ea7e8b08bfb00d5c7d950141f921a44",
+    "fft_killer_08": "adab0aff4e385d7255e3fbc0e4e030722853ce7d035597727a21b6d5c5f3d144",
+    "fft_killer_09": "abd9375269602d4693f8a6d26789b629c596ce4e7d4d5084483448e53f317a69",
+    "max_ans_zero_00": "fdf42aae02c3335ed46b91a0c98bb6ebf4e468110ce13deebc06fb3eede67bf9",
+    "max_random_00": "7c7a885e1d1534bbf7ae71c1f26a92ffda9369b6800a9dc02d43b61934432e70",
+    "max_random_01": "951159f1eec46819d202948c359729a056194482dd13cf6df978084d9065d23b"
+   }
+  },
+  "rounds": 30,
+  "inputs": {
+   "billion": "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3/in/billion"
+  },
+  "binaries": {
+   "bin/billion-low-words": "21223221cd163546a134aa3056c77f504abe6b321c76444224761b9fe57c3b3d",
+   "bin/billion-half-embedding-inverse": "d7cc622262967b0df10ad7e83d06c6c102b6e220c8363423b42694f4ef527142",
+   "bin/billion-stacked-half-certificate": "41e889bb8a30b7aabf01125412219df4f504cccb4c05d971b1785dc2bd644d59",
+   "bin/billion-low-words-reuse": "702407ec68d9aaa2f816d9ca2fa140b9faa35b4a5148f4ffc22f301e58a5f27c",
+   "bin/billion-stacked-reuse": "1ccfea402b8e143a8d6e217a1eac07ad60cfb614182be89267684618bebe2def",
+   "bin/billion-stacked-reuse-populate": "c88ce883106d519b767f3d7fa0b701aeaa541118fb73205b5c2d50bea4a7dadc"
+  },
+  "sources": {
+   "bin/billion-low-words": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a",
+   "bin/billion-half-embedding-inverse": "7facb4c16badb726cf24235f8dddf5036456641a246b9926de64913502c6d453",
+   "bin/billion-stacked-half-certificate": "8b2150013165f63a8f996e5752a7b73cad9709c3911668bdefe95cfb8a9f80fe",
+   "bin/billion-low-words-reuse": "cd4697ac84d5ccdec566fd0dd3b5c66dcee0fba8ea85b35e722037a2d649bd52",
+   "bin/billion-stacked-reuse": "79e2697b13f60036513d5e655ecad4807de42eb931eb6a86a56f723bac0f143c",
+   "bin/billion-stacked-reuse-populate": "c3896a64c6c4cd60cb782e85758dfcd6258cf036afd516e3554c02769011ca57"
+  }
+ }
+}

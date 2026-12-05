@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-04T19:27:20.591604+00:00",
+  "total": 792,
+  "problems": {
+    "convolution_mod_1000000007": {
+      "adamant": {
+        "accepted": 344,
+        "current": 159,
+        "id": 421601,
+        "ms": 22
+      },
+      "Aiyiyi": {
+        "accepted": 19,
+        "current": 19,
+        "id": 409640,
+        "ms": 22
+      }
+    },
+    "convolution_mod": {
+      "adamant": {
+        "accepted": 85,
+        "current": 55,
+        "id": 421627,
+        "ms": 21
+      },
+      "Aiyiyi": {
+        "accepted": 45,
+        "current": 45,
+        "id": 409465,
+        "ms": 12
+      }
+    },
+    "convolution_mod_large": {
+      "adamant": {
+        "accepted": 283,
+        "current": 271,
+        "id": 421615,
+        "ms": 701
+      },
+      "Aiyiyi": {
+        "accepted": 16,
+        "current": 16,
+        "id": 409657,
+        "ms": 418
+      }
+    }
+  }
+}

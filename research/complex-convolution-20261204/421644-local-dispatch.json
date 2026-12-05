@@ -1,0 +1,16 @@
+{
+  "source": "de4eee7f9796f89598841655ff7ab0cf44cf74f48e61d6e2aa94d3c80ea22de5",
+  "binary": "7a955ff1dee52f1fe654502d2fba84a5e4c72042ce10f6381d5bc74285028dd6",
+  "cases": {
+    "fft_killer_02": "centered real",
+    "fft_killer_04": "centered real",
+    "fft_killer_06": "centered real",
+    "fft_killer_08": "centered real",
+    "small_and_large_00": "short wrapped FFT",
+    "small_and_large_01": "short wrapped FFT",
+    "small_and_large_02": "short wrapped FFT",
+    "small_and_large_03": "short wrapped FFT",
+    "random_01": "quadratic",
+    "max_random_01": "cubic"
+  }
+}

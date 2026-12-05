@@ -1,0 +1,106 @@
+{
+  "source": "0f3fa82860b6e306697b49943a344426c9ba3259bda1a2fa4893442f83267a82",
+  "probe": "42cb13f5c9f9d27a67151d5a6a2fd9a54591d3444547ae459bb3e05c3f8de24d",
+  "cases": [
+    {
+      "case": "max_random_01",
+      "root": 86583718,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.00665283203125,
+        0.0069580078125
+      ]
+    },
+    {
+      "case": "max_random_01",
+      "root": 911660635,
+      "seed": 1,
+      "coordinates": 2097152,
+      "max_error": [
+        0.00762939453125,
+        0.0074310302734375
+      ]
+    },
+    {
+      "case": "fft_killer_01",
+      "root": 86583718,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.0079345703125,
+        0.00775146484375
+      ]
+    },
+    {
+      "case": "fft_killer_01",
+      "root": 911660635,
+      "seed": 1,
+      "coordinates": 2097152,
+      "max_error": [
+        0.0069580078125,
+        0.00689697265625
+      ]
+    },
+    {
+      "case": "max_ans_zero_00",
+      "root": 86583718,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.0068817138671875,
+        0.006988525390625
+      ]
+    },
+    {
+      "case": "max_ans_zero_00",
+      "root": 911660635,
+      "seed": 1,
+      "coordinates": 2097152,
+      "max_error": [
+        0.00738525390625,
+        0.0072021484375
+      ]
+    },
+    {
+      "case": "quotient_edges",
+      "root": 86583718,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.008697509765625,
+        0.0089111328125
+      ]
+    },
+    {
+      "case": "quotient_edges",
+      "root": 911660635,
+      "seed": 1,
+      "coordinates": 2097152,
+      "max_error": [
+        0.00885009765625,
+        0.00927734375
+      ]
+    },
+    {
+      "case": "partial",
+      "root": 86583718,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.006683349609375,
+        0.006866455078125
+      ]
+    },
+    {
+      "case": "partial",
+      "root": 911660635,
+      "seed": 1,
+      "coordinates": 2097152,
+      "max_error": [
+        0.00714111328125,
+        0.006744384765625
+      ]
+    }
+  ]
+}

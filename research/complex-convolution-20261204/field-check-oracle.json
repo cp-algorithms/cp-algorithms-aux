@@ -1,0 +1,12 @@
+{
+  "prime": 1000000007,
+  "modulus": "x**3 - x - 2",
+  "frobenius_difference": "-411566773*x**2 - 265299693*x - 58955487",
+  "gcd": "1",
+  "degree": 3,
+  "max_false_accept": 1.0485739779799463e-21,
+  "source": "28d2ae0e55b1da2f4b2628abecafb0045021139b8b59fb783ff43efbdc40fd56",
+  "harness": "01cd581297965282b1e8d3a067cc6f2bc058ab665fa7d0eb857c75e088af52c6",
+  "test_binary": "ea52223c78ff7d610de2bd4d8eb46e5cccdb996ba32eee39d7fb5616cbf22261",
+  "checks": "10000 field products, 92 scalar Horner comparisons, 128 corrupted products rejected"
+}

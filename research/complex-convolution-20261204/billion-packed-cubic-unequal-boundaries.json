@@ -1,0 +1,95 @@
+{
+  "source": "01e5f1a1992307654ce16ffbcfe307b6b01bf1d1752aaba3d069b53abdbb4644",
+  "binary": "cd092ee03c6952caa8af8a090a0be8feb52aed1902969d8114461330cb830d79",
+  "oracle": "e174d985bce4a146c9d52dbd67e0bd148e268f3e8f96ccb25e61f974dba164c0",
+  "cases": [
+    {
+      "n": 63,
+      "m": 131072,
+      "coefficients": 131134,
+      "input": "522cde2d2c5bc495836411c02e19e0c389b7f7696941cd16a64e22409915786f",
+      "reference_output": "6443f8355085eab6d434a88df4b976bf27d501a120540fdf20317a62fd0abdea",
+      "candidate_output": "210303ee611f4d6ad67f47b5e950a51011caa96256a3f6b7fd232a2ded13a273"
+    },
+    {
+      "n": 64,
+      "m": 131072,
+      "coefficients": 131135,
+      "input": "7a05eea411b9e51de7c9d0e51ec60551f00140c9c821daa840f5520dc8873a8e",
+      "reference_output": "4d6c7490e2204df8034a8e75ec4ef66e31f1b89b3dd1d9ce1a9de1c007394496",
+      "candidate_output": "7f15d84fb6c86344ebcf43213c70ab9e60c62a3e2104d13cd6031fc11ed1517b"
+    },
+    {
+      "n": 1000,
+      "m": 131071,
+      "coefficients": 132070,
+      "input": "219408ad56017f8f15386e9aeab8cf509c4c76d8aca6a8595fab4797009cef1a",
+      "reference_output": "982afd4540793d7a0c32a1c8015031bb5caf6db2a07bb7d36e5e55bfa295d6a1",
+      "candidate_output": "8b5f34075df6c5906a0b852914f58cdb6beb11ca81348170478e800ec198fb6e"
+    },
+    {
+      "n": 1000,
+      "m": 131072,
+      "coefficients": 132071,
+      "input": "44cd94fcdf081206ef091701333950f1605f73ac13eb3bd992d93206ef05a4d7",
+      "reference_output": "dd409beb9f1506b8ef0f5904426da155057e294d8ca6eb625d53d2cf06684789",
+      "candidate_output": "67e5bf7c0208770668a5850fed45a18848749d914b40483ad9233fe73490b010"
+    },
+    {
+      "n": 131072,
+      "m": 1000,
+      "coefficients": 132071,
+      "input": "ebbf1719651738e411bdbdaf3d4099c5190a248a05316e2772dda1993ac38de6",
+      "reference_output": "5388dd6d43e5a4375418c8837954d9dbbad174c60a221ce4a041490dabee70e6",
+      "candidate_output": "6c15dc4ecf0c80818aa1cb63287090ee31dc98b4336cb1d31000e0ccc79d6a70"
+    },
+    {
+      "n": 2048,
+      "m": 131072,
+      "coefficients": 133119,
+      "input": "76fc0f3cc33c986b2e1783260a4b40a3bfefa9f1c9c14da3d00fcfffed3c9388",
+      "reference_output": "b3ea24ed24d87b71fa21d60ef6654c663e8f0e696560d3f5d10b1a52f2d5d4b7",
+      "candidate_output": "d1f65c1208ba762536e5b47e00ff62f180e2948c8f8292f5ecdd61be1bf06d67"
+    },
+    {
+      "n": 2049,
+      "m": 131072,
+      "coefficients": 133120,
+      "input": "554b6fa559247daed8ea825184b8c0e154f581833b30e090d8bbf936e0d7dc52",
+      "reference_output": "6f8a6fd82fbf36cc818654945d28c7d3363c3cdfd3e81e00196d962e00678cd5",
+      "candidate_output": "0312deb51274cd18c4c21c4515757308882239e5fc25e4420948a97dcac1cb21"
+    },
+    {
+      "n": 524288,
+      "m": 1000,
+      "coefficients": 525287,
+      "input": "7b654743deea90877533498bbeb972d0a04664a38c30cc8a2c9cdf87dd9f3521",
+      "reference_output": "a83dab1172a4cdbc0a206f79846f827b40ba9323805d94d5262707691ef7e801",
+      "candidate_output": "cd7ebb5aa2476fe235a283178a531064aa52c64a451a4f86a29a9294f40e0d54"
+    },
+    {
+      "n": 1000,
+      "m": 400207,
+      "coefficients": 401206,
+      "input": "ae2226a585b1f98120eb5f48bda6aaf5ebbf4478ca2ceacd0dbdfda914ee55ae",
+      "reference_output": "0723833bfa7bfd0d9ecb0cc47da16ea7eaea855e8354d334e8723ba56aef9a0d",
+      "candidate_output": "d0f617c0468304b9faa4ab7833bd6c882c4c653f81f11c521324d7c7bea147bb"
+    },
+    {
+      "n": 2048,
+      "m": 141335,
+      "coefficients": 143382,
+      "input": "e03342e57dac6e56c2e65a080b03d5d85aae889937057c7b924cd42f3e4bd788",
+      "reference_output": "1a6d3196e4b8ed9775908b79111061c45a0216f4d43f8c29fa87ca82ce61bb7f",
+      "candidate_output": "e808915f217437faa74731c21cf46f01f9f7f02972d509cf0f46abb655bbed7b"
+    },
+    {
+      "n": 2048,
+      "m": 141336,
+      "coefficients": 143383,
+      "input": "ed730639af27d0abd5aab20066f36c0ff5b98d4438e52e50fdeeb2bad8324485",
+      "reference_output": "0d3665fcee470e75ea48e95c8736deef63898b244f03e31f5aea9cd331008217",
+      "candidate_output": "e7ce08151551b372cf09f8892a31952fc501f688019bab8f2dccec62b08c95cf"
+    }
+  ]
+}

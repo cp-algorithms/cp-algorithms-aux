@@ -1,0 +1,56 @@
+{
+  "source": "804670cfdcc9b7e9eb816efc4f46ac551bfe41157de2481943fa7b8a891f467d",
+  "probe": "41ad44f0c4bc64d97fd24533b858ee7d443ecefce7ee6c7f1eb0145574795dec",
+  "cases": [
+    {
+      "case": "max_random_01",
+      "root": 911660635,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.01458740234375,
+        0.008941650390625
+      ]
+    },
+    {
+      "case": "fft_killer_01",
+      "root": 911660635,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.014507293701171875,
+        0.0081787109375
+      ]
+    },
+    {
+      "case": "max_ans_zero_00",
+      "root": 911660635,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.01434326171875,
+        0.0093994140625
+      ]
+    },
+    {
+      "case": "quotient_edges",
+      "root": 911660635,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.0184326171875,
+        0.0108489990234375
+      ]
+    },
+    {
+      "case": "partial",
+      "root": 911660635,
+      "seed": 0,
+      "coordinates": 2097152,
+      "max_error": [
+        0.01332855224609375,
+        0.006744384765625
+      ]
+    }
+  ]
+}

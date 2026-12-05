@@ -1,0 +1,781 @@
+{
+  "overview": [
+    {
+      "id": 421657,
+      "ms": 701,
+      "memory_bytes": 771682304,
+      "sha256": "0ffff68da41fb84ab8d243743fb6baf617826cefe0b90d40d7db5cae1c0ab78d"
+    },
+    {
+      "id": 421808,
+      "ms": 710,
+      "memory_bytes": 770887680,
+      "sha256": "202c47ecdcf345f4e6011d108835a8a20b1ee35197890c9175020da78d68fff9"
+    },
+    {
+      "id": 409657,
+      "ms": 418,
+      "memory_bytes": 642301952,
+      "sha256": "a0cbd1376adfa5744770e50c10321341573462046545bc22eed50b3d0bf4185b"
+    }
+  ],
+  "checked": 162,
+  "cases": {
+    "example_00": [
+      {
+        "ms": 0,
+        "memory_bytes": 544768
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 806912
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 532480
+      }
+    ],
+    "example_01": [
+      {
+        "ms": 0,
+        "memory_bytes": 565248
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 598016
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      }
+    ],
+    "small_00": [
+      {
+        "ms": 1,
+        "memory_bytes": 823296
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 536576
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 2924544
+      }
+    ],
+    "small_01": [
+      {
+        "ms": 1,
+        "memory_bytes": 827392
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 569344
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 561152
+      }
+    ],
+    "small_02": [
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 573440
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      }
+    ],
+    "small_03": [
+      {
+        "ms": 1,
+        "memory_bytes": 802816
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 659456
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 577536
+      }
+    ],
+    "small_04": [
+      {
+        "ms": 1,
+        "memory_bytes": 565248
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 565248
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 835584
+      }
+    ],
+    "small_05": [
+      {
+        "ms": 0,
+        "memory_bytes": 540672
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 569344
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 557056
+      }
+    ],
+    "small_06": [
+      {
+        "ms": 0,
+        "memory_bytes": 794624
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 835584
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 565248
+      }
+    ],
+    "small_07": [
+      {
+        "ms": 1,
+        "memory_bytes": 831488
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 806912
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 2916352
+      }
+    ],
+    "small_08": [
+      {
+        "ms": 0,
+        "memory_bytes": 614400
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 532480
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 647168
+      }
+    ],
+    "small_09": [
+      {
+        "ms": 0,
+        "memory_bytes": 544768
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 831488
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 2895872
+      }
+    ],
+    "small_10": [
+      {
+        "ms": 1,
+        "memory_bytes": 651264
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 561152
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 2895872
+      }
+    ],
+    "small_11": [
+      {
+        "ms": 1,
+        "memory_bytes": 655360
+      },
+      {
+        "ms": 9,
+        "memory_bytes": 561152
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 802816
+      }
+    ],
+    "small_12": [
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 806912
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 557056
+      }
+    ],
+    "small_13": [
+      {
+        "ms": 1,
+        "memory_bytes": 839680
+      },
+      {
+        "ms": 10,
+        "memory_bytes": 577536
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 573440
+      }
+    ],
+    "small_14": [
+      {
+        "ms": 1,
+        "memory_bytes": 823296
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 569344
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 729088
+      }
+    ],
+    "small_15": [
+      {
+        "ms": 0,
+        "memory_bytes": 532480
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 569344
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 565248
+      }
+    ],
+    "medium_00": [
+      {
+        "ms": 1,
+        "memory_bytes": 835584
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 1060864
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      }
+    ],
+    "medium_01": [
+      {
+        "ms": 9,
+        "memory_bytes": 831488
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 827392
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 819200
+      }
+    ],
+    "medium_02": [
+      {
+        "ms": 1,
+        "memory_bytes": 790528
+      },
+      {
+        "ms": 2,
+        "memory_bytes": 593920
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 544768
+      }
+    ],
+    "random_00": [
+      {
+        "ms": 372,
+        "memory_bytes": 367304704
+      },
+      {
+        "ms": 338,
+        "memory_bytes": 644128768
+      },
+      {
+        "ms": 180,
+        "memory_bytes": 286801920
+      }
+    ],
+    "random_01": [
+      {
+        "ms": 402,
+        "memory_bytes": 377507840
+      },
+      {
+        "ms": 364,
+        "memory_bytes": 648429568
+      },
+      {
+        "ms": 209,
+        "memory_bytes": 320237568
+      }
+    ],
+    "random_02": [
+      {
+        "ms": 654,
+        "memory_bytes": 766509056
+      },
+      {
+        "ms": 659,
+        "memory_bytes": 765992960
+      },
+      {
+        "ms": 374,
+        "memory_bytes": 570699776
+      }
+    ],
+    "max_random_00": [
+      {
+        "ms": 701,
+        "memory_bytes": 771432448
+      },
+      {
+        "ms": 701,
+        "memory_bytes": 770854912
+      },
+      {
+        "ms": 416,
+        "memory_bytes": 640217088
+      }
+    ],
+    "max_random_01": [
+      {
+        "ms": 700,
+        "memory_bytes": 771543040
+      },
+      {
+        "ms": 710,
+        "memory_bytes": 770826240
+      },
+      {
+        "ms": 418,
+        "memory_bytes": 640716800
+      }
+    ],
+    "fft_killer_00": [
+      {
+        "ms": 689,
+        "memory_bytes": 771239936
+      },
+      {
+        "ms": 683,
+        "memory_bytes": 770580480
+      },
+      {
+        "ms": 405,
+        "memory_bytes": 640999424
+      }
+    ],
+    "fft_killer_01": [
+      {
+        "ms": 683,
+        "memory_bytes": 771264512
+      },
+      {
+        "ms": 687,
+        "memory_bytes": 770736128
+      },
+      {
+        "ms": 402,
+        "memory_bytes": 640978944
+      }
+    ],
+    "fft_killer_02": [
+      {
+        "ms": 552,
+        "memory_bytes": 771543040
+      },
+      {
+        "ms": 547,
+        "memory_bytes": 770846720
+      },
+      {
+        "ms": 405,
+        "memory_bytes": 642265088
+      }
+    ],
+    "fft_killer_03": [
+      {
+        "ms": 685,
+        "memory_bytes": 771248128
+      },
+      {
+        "ms": 709,
+        "memory_bytes": 770613248
+      },
+      {
+        "ms": 404,
+        "memory_bytes": 641777664
+      }
+    ],
+    "fft_killer_04": [
+      {
+        "ms": 543,
+        "memory_bytes": 771682304
+      },
+      {
+        "ms": 547,
+        "memory_bytes": 770887680
+      },
+      {
+        "ms": 404,
+        "memory_bytes": 642043904
+      }
+    ],
+    "fft_killer_05": [
+      {
+        "ms": 686,
+        "memory_bytes": 771289088
+      },
+      {
+        "ms": 685,
+        "memory_bytes": 770842624
+      },
+      {
+        "ms": 402,
+        "memory_bytes": 642301952
+      }
+    ],
+    "fft_killer_06": [
+      {
+        "ms": 546,
+        "memory_bytes": 771514368
+      },
+      {
+        "ms": 547,
+        "memory_bytes": 770846720
+      },
+      {
+        "ms": 405,
+        "memory_bytes": 641810432
+      }
+    ],
+    "fft_killer_07": [
+      {
+        "ms": 684,
+        "memory_bytes": 771235840
+      },
+      {
+        "ms": 686,
+        "memory_bytes": 770613248
+      },
+      {
+        "ms": 403,
+        "memory_bytes": 641110016
+      }
+    ],
+    "fft_killer_08": [
+      {
+        "ms": 547,
+        "memory_bytes": 771502080
+      },
+      {
+        "ms": 543,
+        "memory_bytes": 770871296
+      },
+      {
+        "ms": 404,
+        "memory_bytes": 640245760
+      }
+    ],
+    "fft_killer_09": [
+      {
+        "ms": 685,
+        "memory_bytes": 771280896
+      },
+      {
+        "ms": 685,
+        "memory_bytes": 770813952
+      },
+      {
+        "ms": 404,
+        "memory_bytes": 642027520
+      }
+    ],
+    "medium_all_zero_00": [
+      {
+        "ms": 1,
+        "memory_bytes": 839680
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 589824
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 790528
+      }
+    ],
+    "medium_all_zero_01": [
+      {
+        "ms": 0,
+        "memory_bytes": 557056
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 573440
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 2936832
+      }
+    ],
+    "medium_all_zero_02": [
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 487424
+      }
+    ],
+    "max_ans_zero_00": [
+      {
+        "ms": 697,
+        "memory_bytes": 771538944
+      },
+      {
+        "ms": 704,
+        "memory_bytes": 770887680
+      },
+      {
+        "ms": 416,
+        "memory_bytes": 642285568
+      }
+    ],
+    "signed_overflow_00": [
+      {
+        "ms": 1,
+        "memory_bytes": 823296
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 569344
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 491520
+      }
+    ],
+    "unsigned_overflow_00": [
+      {
+        "ms": 0,
+        "memory_bytes": 536576
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 569344
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 806912
+      }
+    ],
+    "medium_pre_suf_zero_00": [
+      {
+        "ms": 1,
+        "memory_bytes": 827392
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 847872
+      },
+      {
+        "ms": 9,
+        "memory_bytes": 798720
+      }
+    ],
+    "medium_pre_suf_zero_01": [
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 577536
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 802816
+      }
+    ],
+    "medium_pre_suf_zero_02": [
+      {
+        "ms": 1,
+        "memory_bytes": 544768
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 565248
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 798720
+      }
+    ],
+    "medium_pre_suf_zero_03": [
+      {
+        "ms": 0,
+        "memory_bytes": 794624
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 819200
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 532480
+      }
+    ],
+    "medium_pre_suf_zero_04": [
+      {
+        "ms": 0,
+        "memory_bytes": 544768
+      },
+      {
+        "ms": 1,
+        "memory_bytes": 548864
+      },
+      {
+        "ms": 0,
+        "memory_bytes": 602112
+      }
+    ],
+    "small_and_large_00": [
+      {
+        "ms": 213,
+        "memory_bytes": 304295936
+      },
+      {
+        "ms": 215,
+        "memory_bytes": 304553984
+      },
+      {
+        "ms": 312,
+        "memory_bytes": 472666112
+      }
+    ],
+    "small_and_large_01": [
+      {
+        "ms": 226,
+        "memory_bytes": 304386048
+      },
+      {
+        "ms": 226,
+        "memory_bytes": 303988736
+      },
+      {
+        "ms": 315,
+        "memory_bytes": 472920064
+      }
+    ],
+    "small_and_large_02": [
+      {
+        "ms": 209,
+        "memory_bytes": 236982272
+      },
+      {
+        "ms": 209,
+        "memory_bytes": 236347392
+      },
+      {
+        "ms": 312,
+        "memory_bytes": 473468928
+      }
+    ],
+    "small_and_large_03": [
+      {
+        "ms": 220,
+        "memory_bytes": 238817280
+      },
+      {
+        "ms": 219,
+        "memory_bytes": 238436352
+      },
+      {
+        "ms": 314,
+        "memory_bytes": 473194496
+      }
+    ],
+    "all_same_00": [
+      {
+        "ms": 251,
+        "memory_bytes": 537665536
+      },
+      {
+        "ms": 251,
+        "memory_bytes": 537018368
+      },
+      {
+        "ms": 364,
+        "memory_bytes": 641748992
+      }
+    ],
+    "all_same_01": [
+      {
+        "ms": 292,
+        "memory_bytes": 538501120
+      },
+      {
+        "ms": 291,
+        "memory_bytes": 537583616
+      },
+      {
+        "ms": 403,
+        "memory_bytes": 642297856
+      }
+    ],
+    "all_same_02": [
+      {
+        "ms": 293,
+        "memory_bytes": 538144768
+      },
+      {
+        "ms": 292,
+        "memory_bytes": 538345472
+      },
+      {
+        "ms": 412,
+        "memory_bytes": 641998848
+      }
+    ]
+  }
+}

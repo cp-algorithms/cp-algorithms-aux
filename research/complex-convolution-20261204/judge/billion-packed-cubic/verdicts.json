@@ -1,0 +1,1 @@
+{"convolution_mod_1000000007": {"id": 421655, "status": "AC", "ms": 21, "tests_current": true, "user": "adamant", "sha256": "01e5f1a1992307654ce16ffbcfe307b6b01bf1d1752aaba3d069b53abdbb4644", "memory_bytes": 26464256, "tested_cases": 48, "non_ac": [], "slowest_cases": [["max_random_00", 21], ["max_ans_zero_00", 21], ["max_random_01", 20]]}}

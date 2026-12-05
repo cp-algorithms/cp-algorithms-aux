@@ -1,0 +1,106 @@
+{
+  "n": 524288,
+  "polynomial": "t^3+7",
+  "cases": [
+    {
+      "input": "max_random_00",
+      "coefficients": 1048575,
+      "wrong_field": 3221,
+      "wrong_integers": [
+        3220,
+        1,
+        0
+      ],
+      "maximum_error": [
+        1.0,
+        0.53125,
+        0.34375
+      ],
+      "max_coordinate": [
+        1881473248479211,
+        401048118470253,
+        377792090731725
+      ]
+    },
+    {
+      "input": "max_random_01",
+      "coefficients": 1048575,
+      "wrong_field": 3162,
+      "wrong_integers": [
+        3162,
+        0,
+        0
+      ],
+      "maximum_error": [
+        1.0,
+        0.4912109375,
+        0.3203125
+      ],
+      "max_coordinate": [
+        1896884100498536,
+        394810173467956,
+        372136366447702
+      ]
+    },
+    {
+      "input": "max_ans_zero_00",
+      "coefficients": 1048575,
+      "wrong_field": 3161,
+      "wrong_integers": [
+        3160,
+        1,
+        0
+      ],
+      "maximum_error": [
+        1.0,
+        0.515625,
+        0.34375
+      ],
+      "max_coordinate": [
+        1881419239102867,
+        401185065743784,
+        377769390921628
+      ]
+    },
+    {
+      "input": "fft_killer_00",
+      "coefficients": 1048575,
+      "wrong_field": 108,
+      "wrong_integers": [
+        108,
+        0,
+        0
+      ],
+      "maximum_error": [
+        0.625,
+        0.296875,
+        0.2314453125
+      ],
+      "max_coordinate": [
+        1002158479009660,
+        248554096195569,
+        140881714416120
+      ]
+    },
+    {
+      "input": "fft_killer_01",
+      "coefficients": 1048575,
+      "wrong_field": 396,
+      "wrong_integers": [
+        396,
+        0,
+        0
+      ],
+      "maximum_error": [
+        0.625,
+        0.3125,
+        0.234375
+      ],
+      "max_coordinate": [
+        1003878347597404,
+        243080591471966,
+        141233052176580
+      ]
+    }
+  ]
+}

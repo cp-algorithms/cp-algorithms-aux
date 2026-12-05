@@ -1,0 +1,334 @@
+{
+  "id": 421615,
+  "status": "AC",
+  "ms": 701,
+  "tests_current": true,
+  "memory": 771534848,
+  "source": "0fbc8648fba114cbe26bc75d152eaadb85582e671c772a18cd0892a7e74578a1",
+  "cases": {
+    "example_00": {
+      "status": "AC",
+      "ms": 7,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "example_01": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_00": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_01": {
+      "status": "AC",
+      "ms": 9,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_02": {
+      "status": "AC",
+      "ms": 11,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_03": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "small_04": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_05": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_06": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_07": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_08": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_09": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_10": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 1
+    },
+    "small_11": {
+      "status": "AC",
+      "ms": 9,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_12": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_13": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_14": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "small_15": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "medium_00": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_01": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_02": {
+      "status": "AC",
+      "ms": 2,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "random_00": {
+      "status": "AC",
+      "ms": 373,
+      "baseline_ms": 410,
+      "lc_opt_ms": 180
+    },
+    "random_01": {
+      "status": "AC",
+      "ms": 405,
+      "baseline_ms": 451,
+      "lc_opt_ms": 209
+    },
+    "random_02": {
+      "status": "AC",
+      "ms": 659,
+      "baseline_ms": 735,
+      "lc_opt_ms": 374
+    },
+    "max_random_00": {
+      "status": "AC",
+      "ms": 700,
+      "baseline_ms": 804,
+      "lc_opt_ms": 416
+    },
+    "max_random_01": {
+      "status": "AC",
+      "ms": 701,
+      "baseline_ms": 803,
+      "lc_opt_ms": 418
+    },
+    "fft_killer_00": {
+      "status": "AC",
+      "ms": 690,
+      "baseline_ms": 772,
+      "lc_opt_ms": 405
+    },
+    "fft_killer_01": {
+      "status": "AC",
+      "ms": 688,
+      "baseline_ms": 773,
+      "lc_opt_ms": 402
+    },
+    "fft_killer_02": {
+      "status": "AC",
+      "ms": 689,
+      "baseline_ms": 775,
+      "lc_opt_ms": 405
+    },
+    "fft_killer_03": {
+      "status": "AC",
+      "ms": 687,
+      "baseline_ms": 775,
+      "lc_opt_ms": 404
+    },
+    "fft_killer_04": {
+      "status": "AC",
+      "ms": 697,
+      "baseline_ms": 771,
+      "lc_opt_ms": 404
+    },
+    "fft_killer_05": {
+      "status": "AC",
+      "ms": 687,
+      "baseline_ms": 774,
+      "lc_opt_ms": 402
+    },
+    "fft_killer_06": {
+      "status": "AC",
+      "ms": 683,
+      "baseline_ms": 774,
+      "lc_opt_ms": 405
+    },
+    "fft_killer_07": {
+      "status": "AC",
+      "ms": 685,
+      "baseline_ms": 775,
+      "lc_opt_ms": 403
+    },
+    "fft_killer_08": {
+      "status": "AC",
+      "ms": 685,
+      "baseline_ms": 782,
+      "lc_opt_ms": 404
+    },
+    "fft_killer_09": {
+      "status": "AC",
+      "ms": 683,
+      "baseline_ms": 777,
+      "lc_opt_ms": 404
+    },
+    "medium_all_zero_00": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_all_zero_01": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_all_zero_02": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "max_ans_zero_00": {
+      "status": "AC",
+      "ms": 699,
+      "baseline_ms": 806,
+      "lc_opt_ms": 416
+    },
+    "signed_overflow_00": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "unsigned_overflow_00": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_00": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 9
+    },
+    "medium_pre_suf_zero_01": {
+      "status": "AC",
+      "ms": 0,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_02": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 1
+    },
+    "medium_pre_suf_zero_03": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 1,
+      "lc_opt_ms": 0
+    },
+    "medium_pre_suf_zero_04": {
+      "status": "AC",
+      "ms": 1,
+      "baseline_ms": 0,
+      "lc_opt_ms": 0
+    },
+    "small_and_large_00": {
+      "status": "AC",
+      "ms": 368,
+      "baseline_ms": 410,
+      "lc_opt_ms": 312
+    },
+    "small_and_large_01": {
+      "status": "AC",
+      "ms": 373,
+      "baseline_ms": 414,
+      "lc_opt_ms": 315
+    },
+    "small_and_large_02": {
+      "status": "AC",
+      "ms": 369,
+      "baseline_ms": 412,
+      "lc_opt_ms": 312
+    },
+    "small_and_large_03": {
+      "status": "AC",
+      "ms": 373,
+      "baseline_ms": 416,
+      "lc_opt_ms": 314
+    },
+    "all_same_00": {
+      "status": "AC",
+      "ms": 245,
+      "baseline_ms": 757,
+      "lc_opt_ms": 364
+    },
+    "all_same_01": {
+      "status": "AC",
+      "ms": 284,
+      "baseline_ms": 761,
+      "lc_opt_ms": 403
+    },
+    "all_same_02": {
+      "status": "AC",
+      "ms": 293,
+      "baseline_ms": 763,
+      "lc_opt_ms": 412
+    }
+  }
+}

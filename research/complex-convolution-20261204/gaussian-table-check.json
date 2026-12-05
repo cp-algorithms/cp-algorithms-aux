@@ -1,0 +1,6 @@
+{
+  "result": "1871107 exact stochastic lifts and 3742214 deterministic range and congruence checks; 0 differences from the published floating lift",
+  "test": "c11f8f9020be6405c12a11576a69437be4aedf8c27825da67c6b96d1c2b958e6",
+  "binary": "f441df962b013f329320363f506c78557dfe81b27ebf183b56eeea7b69fae073",
+  "kernel": "41d594a52445ac59110488e3e49d05243eefbf2bd70cdeb314362b050cbfaaf4"
+}

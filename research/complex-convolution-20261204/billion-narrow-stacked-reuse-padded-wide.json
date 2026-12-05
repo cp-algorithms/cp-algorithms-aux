@@ -1,0 +1,41 @@
+{
+ "cases": [
+  {
+   "n": 524288,
+   "m": 524288,
+   "where": "first",
+   "ten_digit_outputs": 1,
+   "reference": "b93da2454543dbba5962787a1a39272a3d3f3fc39328fcb8bcb87047081b2de6"
+  },
+  {
+   "n": 524288,
+   "m": 524288,
+   "where": "last",
+   "ten_digit_outputs": 1,
+   "reference": "ea767c6195403b3273b912d479b9ff1d3765944c574c23a9f88715f7a13f55f8"
+  },
+  {
+   "n": 463046,
+   "m": 412907,
+   "where": "first",
+   "ten_digit_outputs": 1,
+   "reference": "c50945097617e0b3dbbc5dedb8f88f6b8854a43b39072464aec1e837e2401fca"
+  },
+  {
+   "n": 463046,
+   "m": 412907,
+   "where": "last",
+   "ten_digit_outputs": 1,
+   "reference": "9c3393bd1d69ef83d97df658a50e3e6083857042187b17c6c6a3c02ad628ce85"
+  },
+  {
+   "n": 524288,
+   "m": 524288,
+   "where": "none",
+   "ten_digit_outputs": 0,
+   "reference": "fac04f547a38c8441fd46074e8aa3f6e85d544570f99167c2e01839c3dbcae93"
+  }
+ ],
+ "binary": "7694a8424a151e260f5235e67ad32d08f678aa3732867655c17c03a83907e527",
+ "source": "bbca7beaa71d9ed31e59ccdf7f07674042e5f056f2304a9c1142515ea8a6e019"
+}

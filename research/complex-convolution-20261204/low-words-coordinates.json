@@ -1,0 +1,7 @@
+{
+  "source": "7b4618e494daa068567ee599f053e434381bcd6c5e18283bcce5f45061f6040a",
+  "harness": "a25c39f7916fa100f7f51b9b017812822374c6a26657ce855b1647496a5ef5c7",
+  "binary": "edb69a2c2e9214a13d75db05387b4d5a9b4ca0ea61cd8c0d7136d9fba51b1324",
+  "lifts": 2097152,
+  "output": "2097152 cubic lifts, all finite coordinates exact, largest embedding discrepancy 2.2249e-10"
+}

@@ -1,0 +1,34 @@
+{
+  "billion": {
+    "prime": 1000000007,
+    "degree_limit": 1048574,
+    "block": 96,
+    "probes_per_test": 4,
+    "max_tests": 2,
+    "false_accept_bound": {
+      "numerator": 402279239541601265583605633937197385230562942551072401,
+      "denominator": 14134776518227074636666380005943348126619871175004951664972849610340958208
+    },
+    "planted_errors": 164,
+    "collisions": 18,
+    "ambiguous": 18,
+    "checker": "409774c8478d2c450c9bf20fe429b23abdb9566997e351a08fe4edfb33830087",
+    "program": "3d416d22832200bb3ce1cd7e8bddb36f4e68fe985207d26429d9e135181e7f2b"
+  },
+  "regular": {
+    "prime": 998244353,
+    "degree_limit": 1048574,
+    "block": 96,
+    "probes_per_test": 4,
+    "max_tests": 2,
+    "false_accept_bound": {
+      "numerator": 6481867765152120697365850580193814112540066375212705681,
+      "denominator": 226156424291633194186662080095093570025917938800079226639565593765455331328
+    },
+    "planted_errors": 164,
+    "collisions": 18,
+    "ambiguous": 18,
+    "checker": "4e8ef3a62b53e85b2c857962674cf5390ee9963a7474a0fcb08f5003cf83c424",
+    "program": "dbd60dab72f52fbc95ddc67a368ed2a1e591e719279425afb3ed665829971f5a"
+  }
+}

@@ -1,0 +1,214 @@
+[
+  {
+    "case": "max_random_01",
+    "plan": "cubic",
+    "n": 524288,
+    "source": "52897be09a264bb4b22a4aae1a68612bd397a3dd84937fc36cea6532fb2e0332",
+    "probe": "e82ae3288eae9cb2a966c166081324e1e9fb2d80e80217def91fe92069a3907e",
+    "actual_cpp_errors": 20,
+    "max_embedding_error": [
+      1.2475814819335938,
+      0.56329345703125,
+      0.5716171264648438
+    ],
+    "modes": {
+      "native_embeddings_double_matrix": {
+        "wrong_coordinates": [
+          1,
+          18,
+          3
+        ],
+        "wrong_after": [
+          1,
+          18,
+          3
+        ],
+        "flagged": 0,
+        "wrong_field": 44,
+        "maximum_error": [
+          0.515625,
+          0.5625,
+          0.53125
+        ]
+      },
+      "native_embeddings_long_double_matrix": {
+        "wrong_coordinates": [
+          1,
+          9,
+          1
+        ],
+        "wrong_after": [
+          1,
+          9,
+          1
+        ],
+        "flagged": 0,
+        "wrong_field": 22,
+        "maximum_error": [
+          0.5170822143554688,
+          0.5915679931640625,
+          0.5006866455078125
+        ]
+      }
+    }
+  },
+  {
+    "case": "max_random_01",
+    "plan": "parity",
+    "n": 524288,
+    "source": "8792cf6ac313860d1d9764237b2829f23ce98664396f1ec1d5d7e58d400d3c9d",
+    "probe": "e742737bda97e7748c5ca222fb63de31cd40859beff76a8ecdedecfb257a2398",
+    "actual_cpp_errors": 150,
+    "max_embedding_error": [
+      2.26202392578125,
+      0.7575836181640625,
+      0.929443359375
+    ],
+    "modes": {
+      "native_embeddings_double_matrix": {
+        "wrong_coordinates": [
+          1057,
+          4156,
+          305
+        ],
+        "wrong_after": [
+          174,
+          325,
+          181
+        ],
+        "flagged": 4946,
+        "wrong_field": 680,
+        "maximum_error": [
+          0.8046875,
+          1.125,
+          0.8125
+        ]
+      },
+      "native_embeddings_long_double_matrix": {
+        "wrong_coordinates": [
+          413,
+          1804,
+          67
+        ],
+        "wrong_after": [
+          24,
+          70,
+          46
+        ],
+        "flagged": 2176,
+        "wrong_field": 140,
+        "maximum_error": [
+          0.7433395385742188,
+          0.945648193359375,
+          0.699859619140625
+        ]
+      }
+    }
+  },
+  {
+    "case": "fft_killer_00",
+    "plan": "cubic",
+    "n": 524288,
+    "source": "52897be09a264bb4b22a4aae1a68612bd397a3dd84937fc36cea6532fb2e0332",
+    "probe": "e82ae3288eae9cb2a966c166081324e1e9fb2d80e80217def91fe92069a3907e",
+    "actual_cpp_errors": 20,
+    "max_embedding_error": [
+      1.4039154052734375,
+      0.5522079467773438,
+      0.549713134765625
+    ],
+    "modes": {
+      "native_embeddings_double_matrix": {
+        "wrong_coordinates": [
+          0,
+          24,
+          2
+        ],
+        "wrong_after": [
+          0,
+          24,
+          2
+        ],
+        "flagged": 0,
+        "wrong_field": 52,
+        "maximum_error": [
+          0.5,
+          0.546875,
+          0.53125
+        ]
+      },
+      "native_embeddings_long_double_matrix": {
+        "wrong_coordinates": [
+          0,
+          9,
+          1
+        ],
+        "wrong_after": [
+          0,
+          9,
+          1
+        ],
+        "flagged": 0,
+        "wrong_field": 20,
+        "maximum_error": [
+          0.49353790283203125,
+          0.5598487854003906,
+          0.5213165283203125
+        ]
+      }
+    }
+  },
+  {
+    "case": "fft_killer_00",
+    "plan": "parity",
+    "n": 524288,
+    "source": "8792cf6ac313860d1d9764237b2829f23ce98664396f1ec1d5d7e58d400d3c9d",
+    "probe": "e742737bda97e7748c5ca222fb63de31cd40859beff76a8ecdedecfb257a2398",
+    "actual_cpp_errors": 150,
+    "max_embedding_error": [
+      2.229888916015625,
+      0.73309326171875,
+      0.782135009765625
+    ],
+    "modes": {
+      "native_embeddings_double_matrix": {
+        "wrong_coordinates": [
+          1181,
+          4237,
+          289
+        ],
+        "wrong_after": [
+          206,
+          354,
+          184
+        ],
+        "flagged": 5097,
+        "wrong_field": 744,
+        "maximum_error": [
+          0.875,
+          1.0625,
+          0.71875
+        ]
+      },
+      "native_embeddings_long_double_matrix": {
+        "wrong_coordinates": [
+          464,
+          1827,
+          59
+        ],
+        "wrong_after": [
+          29,
+          74,
+          45
+        ],
+        "flagged": 2236,
+        "wrong_field": 148,
+        "maximum_error": [
+          0.75830078125,
+          0.85858154296875,
+          0.6189193725585938
+        ]
+      }
+    }
+  }
+]

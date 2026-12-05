@@ -13,7 +13,7 @@ SSH = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=8", "-o", "Connection
 OLD = "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3"  # in/, lib/, seed.so, verified by job 23670037
 REFERENCE = {"billion": ("low-words-official-zen", "billion-low-words"),
              "large": ("park-right-official-zen", "large-centered-short"),
-             "regular": ("regular-short-words-gcc152-official", "regular-short-words-8192")}
+             "regular": ("regular-cubic-official-zen", "regular-bounded-packed")}
 name, mode = sys.argv[1:3]
 assert re.fullmatch(r"[a-z0-9-]+", name)
 receipt = here / (name + "-euler-job.json")

@@ -9,24 +9,27 @@ import numpy as np
 from measure import catalog, tasks, work, here, seed_so, hash_file
 
 name = sys.argv[1]
-p = 1000000007
+tag = sys.argv[2] if len(sys.argv) > 2 else "billion"
+p = 998244353 if tag == "regular" else 1000000007
 exe = work / "gcc152" / (name + "-znver3")
-ref = catalog / tasks["billion"] / "sol/correct"
+ref = catalog / tasks[tag] / "sol/correct"
 fault = work.parent / "lc-reclaim-20261202/goal22/radix-verified/certificate-seed.so"
 rng = np.random.default_rng(51206)
-shapes = [(524288, 262146), (262146, 524288), (393217, 393217), (524287, 524288), (524288, 524287),
+shapes = [(524288, 524288), (524288, 524288), (524288, 524288), (524288, 524288), (524288, 524288), (524288, 262146), (262146, 524288), (393217, 393217), (524287, 524288), (524288, 524287),
           (463046, 412907), (400000, 386433), (524288, 300000), (786370, 64)]
-kinds = ["uniform", "top", "outlier"]
+kinds = ["uniform", "top", "outlier", "alternating", "ramp"]
 rows = []
 with tempfile.TemporaryDirectory() as d:
     inp = Path(d) / "input"
     for i, (n, m) in enumerate(shapes):
-        kind = kinds[i % 3]
+        kind = kinds[i % len(kinds)]
         if kind == "uniform": a, b = rng.integers(0, p, n), rng.integers(0, p, m)
         elif kind == "top": a, b = np.full(n, p - 1), np.full(m, p - 1)
+        elif kind == "alternating": a, b = np.resize([493826137, 997531], n), np.resize([926850217 % p, 1855903], m)
+        elif kind == "ramp": a, b = np.arange(n, dtype=np.int64) * (p - 1) // (n - 1), (np.arange(m, dtype=np.int64) * (p - 1) // (m - 1))[::-1]
         else:
-            a, b = np.full(n, 840000013), np.full(m, 790000017)
-            a[3] -= 800000011; b[17] -= 750000013
+            a, b = np.full(n, 840000013 % p), np.full(m, 790000017 % p)
+            a[3] = (a[3] - 800000011) % p; b[17] = (b[17] - 750000013) % p
         with inp.open("wb") as f:
             f.write(f"{n} {m}\n".encode())
             for v in (a, b): f.write((" ".join(map(str, v.tolist())) + "\n").encode())

@@ -62,7 +62,7 @@ No SSH failure occurred. No Euler job is pending.
 
 `large-park-right` and `large-park-right-populate` (GCC 15.2, znver3) pass 54/54 official cases through the official checker, with output bytes identical to `large-centered-short` (421657) on every case (`park-right-official-zen.jsonl`, 162 rows). Still open for Large: independent products, x86-64-v3 build, and an Euler timing.
 
-### 6 Dec, early: two 1e9+7 submissions, headline still 20 ms
+### 5 Dec, about 22:30 CET: two 1e9+7 submissions, headline still 20 ms
 
 - **421830** (`billion-stacked-reuse-release`, SHA-256 `c86caf41…`): AC, 26 ms. The two cases that set 20 ms in 421796 (`fft_killer_07`, `max_ans_zero_00`) took 18 ms. The 26 ms came from `fft_killer_06` (16 → 26) and `medium_02` (1 → 12), both on unchanged code: judge outliers. `random_01` took 20 on the old unequal-size path. Per-case table: `stacked-reuse-judge.json`. Before posting: stress products on this variant passed, x86-64-v3 build passed 48/48, and the release differs from the tested build only by a header comment (identical `.text`, `.rodata`, `.data`).
 - **`billion-stacked-reuse-padded`** (`padded-cubic.py`): unequal operands of a 2^20-point product are zero-padded to 2^19 words and take the cubic path. Euler job 23759670 (eu-a2p-532, 30 rounds, 19 cases incl. `random_00/01` sent as extras): `random_00` +2.26 ms, `random_01` +2.14 ms (29/30 rounds each) against 421796; dense cases +0.5 to +0.9 ms as before. Checks: 48/48 on znver3 and x86-64-v3, 37 independent products, nine unequal boundary shapes with and without entropy (`…-padded-boundaries.json`), six stress products.
@@ -72,13 +72,13 @@ So the full-size random product sits on the 19/20 boundary. Another 0.5 ms on th
 
 Large inputs are not on Euler (no `in/large` under any `lc-fft-*` scratch directory), so timing `large-park-right` needs an upload of about 320 MB per case.
 
-### 6 Dec: Large `large-park-right`, timed, not submitted
+### 5 Dec, late evening: Large `large-park-right`, timed, not submitted
 
 Euler job 23760373 (eu-a2p-528, 12 rounds, three full-size inputs uploaded with the packet, 144 hashed runs; `large-park-euler-summary.json`). Against 421657's source (about 870–880 ms wall there): `large-park-right` paired medians +8.2, +2.1, +10.0 ms on `max_random_00`, `max_random_01`, `max_ans_zero_00`, but only 7/12 rounds faster on each, so the evidence is weak. `MAP_POPULATE` variants were neutral or slower; drop them. Checks for `large-park-right` (SHA-256 `9ce9ad81…`): 54/54 official cases on znver3 and x86-64-v3 with bytes identical to 421657 (`park-right-official-zen.jsonl`, `park-right-official-v3.jsonl`). The parked path only exists at n = m = 2^24, which the official maximum cases cover; no smaller independent product reaches it.
 
-The submit command `python3 judge-claude.py convolution_mod_large large-park-right 54 submit` was refused by the session's permission classifier on 6 Dec, so the decision was put to okulkov.
+The submit command `python3 judge-claude.py convolution_mod_large large-park-right 54 submit` was refused by the session's permission classifier on 5 Dec, so the decision was put to okulkov.
 
-### 6 Dec: radix-four butterflies on the padded release
+### 5 Dec, late evening: radix-four butterflies on the padded release
 
 `padded-centered-butterfly.py` applies Codex's `short-centered-butterfly.py` to `billion-stacked-reuse-padded`. Both modes pass 48/48 (znver3, `padded-butterfly-official-zen.jsonl`). Euler job 23760619 times them on the four key cases, 40 rounds; collect with `python3 euler-stage.py padded-butterfly collect`.
 
@@ -86,24 +86,24 @@ The submit command `python3 judge-claude.py convolution_mod_large large-park-rig
 
 Transforms about 39%, pointwise products 12.5%, cubic lift and interpolation 19.4%, input parsing 8.8%, output formatting 5.3%, certificate 5.2%. Random inputs contain about 10% tokens shorter than nine digits, so the fixed-width reader stops within the first block and the general parser reads the rest; `fft_killer_*` inputs are all nine digits. This accounts for the roughly 0.7 ms by which `max_random_*` trails `fft_killer_*`. A hybrid reader was estimated at 0.25 ms at best and not built.
 
-### 6 Dec: butterflies positive, combined candidate prepared; Large posted
+### 5 Dec, late evening: butterflies positive, combined candidate prepared; Large posted
 
 - Euler job 23760619 (eu-a2p-513, 40 rounds, four key cases, baseline padded release): `billion-padded-centered-butterfly-1` +0.37 (31/40), +0.30 (23/40), +0.47 (31/40) ms on `max_ans_zero_00`, `max_random_00`, `max_random_01`, and −0.02 on `fft_killer_07`. Mode 2 is weaker. Summary `padded-butterfly-euler-summary.json`.
 - `padded-narrow.py` tracks the largest output word during interpolation so the writer skips its width scan. `narrow-wide-check.py` forces ten-digit outputs on full-size and padded shapes.
 - Combined candidate `billion-narrow-padded-centered-butterfly-1` (SHA-256 `580e3f4a…`): 48/48 on znver3 and x86-64-v3 (`final-official-zen.jsonl`, `final-official-v3.jsonl`), 37 independent products, nine boundary shapes, five ten-digit checks, six stress products. Euler job 23761255 (`padded-final`) compares it with the padded release; if it holds its gain on `max_random_00`, submit it once with `python3 judge-claude.py convolution_mod_1000000007 billion-narrow-padded-centered-butterfly-1 48 submit`.
-- Large: okulkov answered "Submit it (Recommended)" to the prompt for `large-park-right` on 6 Dec. Posted once as **421837**. Collect with `python3 judge-claude.py convolution_mod_large large-park-right 54 watch`.
+- Large: okulkov answered "Submit it (Recommended)" to the prompt for `large-park-right` on 5 Dec. Posted once as **421837**. Collect with `python3 judge-claude.py convolution_mod_large large-park-right 54 watch`.
 
 ### 998244353 against lc-opt (judge case times, 421627 vs 409465)
 
 All dense cases take 20–21 ms against 11–12 ms. The short-by-long cases of 421803 are already at 7 ms against 7–9. The 1e9+7 cubic path now runs the same-size product in 18–19 ms, so porting it to 998244353 could gain 1–2 ms at most, and Codex found the cubic's raw answers misround on that prime (34 outputs over five inputs), which forces the fallback. No route to 12 ms with double-precision transforms is in sight; the difference is transform arithmetic (about 12 ms against 3.5 ms in Codex's matched profile).
 
-### 6 Dec: Large 421837 accepted at 700 ms; final 1e9+7 timing
+### 5 Dec, late evening: Large 421837 accepted at 700 ms; final 1e9+7 timing
 
 - **421837** (`large-park-right`): AC 54/54, **700 ms** (previous best 701). `max_random_00` 701 → 695, `max_random_01` 700 → 697, `max_ans_zero_00` 697 → 698. The headline case was `fft_killer_01` at 700 (683 in 421657), which does not use the changed path. Thirteen other heavy cases: median change 0. Table `park-right-judge.json`. The gain is a few ms on the two random maxima and within the judge's run-to-run noise overall.
 - Euler job 23761255 (eu-a2p-534, 40 rounds, key cases, baseline padded release 421834): combined candidate `billion-narrow-padded-centered-butterfly-1` +0.37, +0.12, +0.02, +0.26 ms on `fft_killer_07`, `max_ans_zero_00`, `max_random_00`, `max_random_01`. The butterfly's earlier +0.30 on `max_random_00` did not reproduce. All four variants are within about 0.3 ms of the baseline; this is the noise floor of the method. Summary `padded-final-euler-summary.json`.
 - The submit command for the combined candidate was refused by the permission classifier; the decision was put to okulkov.
 
-### 6 Dec: 421839 accepted at 19 ms
+### 5 Dec, late evening: 421839 accepted at 19 ms
 
 okulkov answered "Submit it (Recommended)". **421839** (`billion-narrow-padded-centered-butterfly-1`, SHA-256 `580e3f4a…`): AC 48/48, **19 ms**, the first complex FFT strictly below 20 ms on `convolution_mod_1000000007` (lc-opt 22 ms). Against 421796: 15 cases faster, 21 tied, 12 slower. `fft_killer_07` 20 → 18, `max_ans_zero_00` 20 → 19, `max_random_00/01` 19, `random_00/01` 19 → 18/16. One unchanged-path case moved 9 → 18 (`small_and_large_03`), an outlier. Table `final-judge.json`.
 
@@ -120,3 +120,49 @@ The full-size random products sit near 19.4 ms, so a rerun of the same source ca
 Submissions this session: 421830 (26 ms, outliers), 421834 (20 ms), 421837 (Large, 700 ms), 421839 (19 ms). No Euler job is pending, no SSH failure occurred, nothing is committed. Scratch directories on Euler: `/cluster/scratch/okulkov/lc-fft-kernel-20261205-*` (five).
 
 Open ideas, none started: a 998244353 port of the improved cubic path (at most 1–2 ms, needs the misrounding solved); a hybrid fixed/general reader for random inputs (about 0.25 ms); for Large nothing concrete beyond the 64 MiB already saved.
+
+### 5 Dec, late evening: okulkov's decisions, experimental branch, 998244353 cubic port
+
+- okulkov chose "Port cubic path to 998" for the remaining gaps, and for the commit question answered: "We probably should want to do it in a separate branch... And generally keep experimental branch for things like this...". The folder as of then is commit `e5cfcce` on the new local branch `experiment/complex-convolution` (parent `origin/main`, made with a temporary index; the shared checkout stayed on `codex/modint-input`; not pushed). Later files in this folder are not in that commit yet.
+- Codex had already generated the 998244353 analog of the low-words cubic (`regular-wide-plane-{plain,conditional}` in the build cache, from `word-plane-wide.py`). The lift has no random seed, so the unchecked result is deterministic per binary. `regular-raw-seeds.py`: the plain interpolation misrounds two outputs on `fft_killer_05`; the sequential ("conditional") interpolation is exact on all 17 full-size cases, and with GCC 15.2 znver3 also on the padded `random_00/01` (`regular-cubic-padded-raw-gcc152.json`).
+- `regular-cubic-port.py` adds the answer-buffer reuse and the zero padding; `regular-cubic-short.py` adds 421803's 8,192-point short-operand path and the assistance note. Final candidate **`regular-cubic-padded-short`** (SHA-256 `6809ce52…`). Checks: 53/53 official cases on znver3 and x86-64-v3 with bytes identical to 421627's source (`regular-final-official-*.jsonl`), 37 independent products, 14 adversarial/boundary shapes with and without entropy (`…-boundaries.json`), nine short-path boundary products (`…-boundary.json`).
+- Euler job 23762503 (`regular-cubic`) times `regular-cubic-conditional-padded` and `-reuse` against 421627's source on 19 cases; collect with `python3 euler-stage.py regular-cubic collect`. If the dense cases gain, time the final candidate too and put the submission to okulkov (the classifier refuses unprompted submits): `python3 judge-claude.py convolution_mod regular-cubic-padded-short 53 submit`.
+- Not ported to 998244353: composed half-block embeddings (changes the numerics, and the margin on this prime is thin) and the cubic-field certificate (`extension-check.hpp` is specific to 1,000,000,007).
+
+### Large: where the time goes (Euler job 23760373, full-size cases)
+
+Wall about 870 ms there, of which user 590–610 ms and kernel 250–275 ms; about 8,000 minor faults, 5,000 of them from the 320 MB input mapping (16-page fault-around). The kernel share is the 335 MB of `write`, first touch of about 670 MiB (two 256 MiB spectra, 64 MiB per operand, 31 MiB of tables) and the input mapping with its teardown. lc-opt pays the same input and output costs and peaks at 612 MiB, so its lead is user-side transform time.
+
+Considered and not built, with the reason:
+- Output through a mapping, `O_DIRECT`, `splice`: the earlier Claude session judged the mapping at 940 ms against 829; the others still copy into the page cache or wait for the disk.
+- `MAP_POPULATE` on the input: neutral or slower in this job.
+- Fewer fresh pages: after `large-park-right` every remaining buffer is live in both branches. The 31 MiB of root tables is the only block not forced by the algorithm, about 3–4 ms of first touch.
+- Transform arithmetic: untouched this session. The September notes in the memory file list the kernels that were judged and rejected.
+
+With the judge's run-to-run spread of about ±10 ms on the 680–700 ms cases, changes worth under 1% cannot be confirmed there.
+
+### 5 Dec, about 23:50 CET: 998244353 cubic timing
+
+Euler job 23762503 (eu-a2p-531, 30 rounds, 19 cases, baseline 421627's source `regular-bounded-packed`, about 27 ms wall): `regular-cubic-conditional-padded` saved 0.90–1.30 ms on the nine dense cubic cases (22–30 of 30 rounds faster each), 0.43–0.63 ms on the centered `fft_killer_02/04/06/08`, and 2.40 / 2.61 ms on `random_00/01`. Summary `regular-cubic-euler-summary.json`.
+
+`regular-half-embedding.py` adds the forward-side composed embeddings (not the inverse side: the sequential interpolation has its own constants). `regular-half-cubic-conditional-padded-raw` is exact on all 19 dense cases with GCC 15.2 znver3 (`regular-half-cubic-raw-gcc152.json`). `regular-half-cubic-padded-short` (SHA-256 `230d24cf…`): 53/53 on both targets, 37 independent, 14 adversarial/boundary shapes, nine short-path products.
+
+Euler job 23763163 (`regular-final`) compares `regular-cubic-padded-short` and `regular-half-cubic-padded-short` with the baseline on 23 cases (the four short-by-long ones included). Submit the better one once.
+
+### 6 Dec, about 00:15 CET: 421847 accepted at 20 ms on convolution_mod
+
+Euler job 23763163 (eu-a2p-529, a busier node, baseline about 29–30 ms): both final candidates ahead of 421627's source on the dense cases by 0.1–1.2 ms, on `random_00/01` by about 2 ms and on the four short-by-long cases by 6.1–6.9 ms (30/30 rounds). The half-embedding variant was equal or better on the three maximum cases. Summary `regular-final-euler-summary.json`.
+
+okulkov answered "Submit it (Recommended)". **421847** (`regular-half-cubic-padded-short`, SHA-256 `230d24cf…`): AC 53/53, **20 ms** (previous best 21 ms, 421627; lc-opt 12 ms). 24 cases faster, 24 tied, 5 slower. `max_random_00` 21 → 18, `max_ans_zero_00` 21 → 19, `fft_killer_05` 21 → 17, `random_00/01` 20 → 16/18, the short-by-long cases 12/12/19/12 → 7/7/7/8 (lc-opt 8/8/7/9). The only case at 20 is `max_random_01`. Table `regular-cubic-judge.json`.
+
+## State at hand-over (supersedes the table above)
+
+| Problem | Best | Submission | lc-opt |
+|---|---:|---|---:|
+| 1,000,000,007 | 19 ms | 421839 | 22 ms |
+| 998244353 | 20 ms | 421847 | 12 ms |
+| Large | 700 ms | 421837 | 418 ms |
+
+Submissions this session: 421830, 421834, 421839 (1e9+7), 421837 (Large), 421847 (998244353). Each submit command was refused by the auto-mode classifier until okulkov approved it in a prompt; the first two went through unprompted. No Euler job is pending and no SSH failure occurred.
+
+Not done for 998244353: the inverse-side embedding composition and the cubic-field certificate (each worth 0.1–0.3 ms on 1e9+7). `max_random_01` at 20 ms is the case to move for 19.

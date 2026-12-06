@@ -1,0 +1,313 @@
+{
+ "job": "23821074",
+ "node": "eu-a2p-514",
+ "thp": "[always] madvise never",
+ "samples": 1520,
+ "archive": "84816a75e2f915e9baf3359b21e59279cc9806e8dc370b61fb1d028cd0a080fe",
+ "cases": {
+  "regular/all_same_00": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 11.752,
+    "min_wall": 10.71,
+    "median_user": 3.401,
+    "median_sys": 7.078
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": 0.088,
+    "faster": 23,
+    "median_wall": 11.648,
+    "min_wall": 10.901,
+    "median_user": 3.333,
+    "median_sys": 6.791
+   }
+  },
+  "regular/all_same_01": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 13.931,
+    "min_wall": 12.969,
+    "median_user": 4.016,
+    "median_sys": 8.113
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.007,
+    "faster": 20,
+    "median_wall": 13.893,
+    "min_wall": 12.851,
+    "median_user": 3.541,
+    "median_sys": 8.707
+   }
+  },
+  "regular/all_same_02": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 13.885,
+    "min_wall": 13.116,
+    "median_user": 4.008,
+    "median_sys": 9.022
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": 0.053,
+    "faster": 22,
+    "median_wall": 13.896,
+    "min_wall": 13.081,
+    "median_user": 4.034,
+    "median_sys": 8.079
+   }
+  },
+  "regular/all_same_03": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 13.902,
+    "min_wall": 12.813,
+    "median_user": 3.975,
+    "median_sys": 8.455
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.023,
+    "faster": 18,
+    "median_wall": 13.837,
+    "min_wall": 13.09,
+    "median_user": 3.973,
+    "median_sys": 8.207
+   }
+  },
+  "regular/fft_killer_00": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.996,
+    "min_wall": 25.584,
+    "median_user": 12.879,
+    "median_sys": 12.205
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.361,
+    "faster": 15,
+    "median_wall": 26.893,
+    "min_wall": 25.41,
+    "median_user": 13.248,
+    "median_sys": 12.443
+   }
+  },
+  "regular/fft_killer_01": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.682,
+    "min_wall": 24.911,
+    "median_user": 12.801,
+    "median_sys": 12.191
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.402,
+    "faster": 13,
+    "median_wall": 26.971,
+    "min_wall": 25.97,
+    "median_user": 12.735,
+    "median_sys": 12.442
+   }
+  },
+  "regular/fft_killer_02": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 24.151,
+    "min_wall": 22.562,
+    "median_user": 11.42,
+    "median_sys": 11.42
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.134,
+    "faster": 18,
+    "median_wall": 24.132,
+    "min_wall": 23.04,
+    "median_user": 11.381,
+    "median_sys": 11.255
+   }
+  },
+  "regular/fft_killer_03": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.572,
+    "min_wall": 25.316,
+    "median_user": 15.46,
+    "median_sys": 10.222
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.486,
+    "faster": 10,
+    "median_wall": 27.027,
+    "min_wall": 25.72,
+    "median_user": 14.644,
+    "median_sys": 11.042
+   }
+  },
+  "regular/fft_killer_04": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 24.231,
+    "min_wall": 23.078,
+    "median_user": 11.722,
+    "median_sys": 11.221
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": 0.1,
+    "faster": 21,
+    "median_wall": 24.186,
+    "min_wall": 23.36,
+    "median_user": 11.667,
+    "median_sys": 11.007
+   }
+  },
+  "regular/fft_killer_05": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.891,
+    "min_wall": 25.049,
+    "median_user": 13.494,
+    "median_sys": 11.464
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.277,
+    "faster": 14,
+    "median_wall": 27.033,
+    "min_wall": 25.489,
+    "median_user": 16.39,
+    "median_sys": 8.658
+   }
+  },
+  "regular/fft_killer_06": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 24.191,
+    "min_wall": 22.962,
+    "median_user": 12.311,
+    "median_sys": 10.184
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.008,
+    "faster": 20,
+    "median_wall": 24.095,
+    "min_wall": 22.071,
+    "median_user": 11.136,
+    "median_sys": 11.115
+   }
+  },
+  "regular/fft_killer_07": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.678,
+    "min_wall": 25.648,
+    "median_user": 13.935,
+    "median_sys": 11.611
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.351,
+    "faster": 13,
+    "median_wall": 27.025,
+    "min_wall": 25.509,
+    "median_user": 13.942,
+    "median_sys": 11.99
+   }
+  },
+  "regular/fft_killer_08": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 24.232,
+    "min_wall": 22.23,
+    "median_user": 11.312,
+    "median_sys": 11.737
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.006,
+    "faster": 20,
+    "median_wall": 24.08,
+    "min_wall": 22.665,
+    "median_user": 13.294,
+    "median_sys": 9.061
+   }
+  },
+  "regular/fft_killer_09": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.867,
+    "min_wall": 25.062,
+    "median_user": 14.727,
+    "median_sys": 10.732
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.239,
+    "faster": 14,
+    "median_wall": 27.099,
+    "min_wall": 25.154,
+    "median_user": 14.985,
+    "median_sys": 11.392
+   }
+  },
+  "regular/max_ans_zero_00": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 27.237,
+    "min_wall": 26.22,
+    "median_user": 16.881,
+    "median_sys": 8.535
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.193,
+    "faster": 12,
+    "median_wall": 27.394,
+    "min_wall": 26.392,
+    "median_user": 15.007,
+    "median_sys": 10.994
+   }
+  },
+  "regular/max_random_00": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 27.107,
+    "min_wall": 26.212,
+    "median_user": 15.009,
+    "median_sys": 10.816
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.22,
+    "faster": 16,
+    "median_wall": 27.5,
+    "min_wall": 26.313,
+    "median_user": 16.911,
+    "median_sys": 9.901
+   }
+  },
+  "regular/max_random_01": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 27.357,
+    "min_wall": 26.243,
+    "median_user": 14.64,
+    "median_sys": 11.17
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.17,
+    "faster": 15,
+    "median_wall": 27.549,
+    "min_wall": 25.769,
+    "median_user": 14.823,
+    "median_sys": 11.498
+   }
+  },
+  "regular/random_00": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 25.239,
+    "min_wall": 24.447,
+    "median_user": 15.665,
+    "median_sys": 7.921
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.266,
+    "faster": 14,
+    "median_wall": 25.586,
+    "min_wall": 24.232,
+    "median_user": 15.661,
+    "median_sys": 8.301
+   }
+  },
+  "regular/random_01": {
+   "regular-half-cubic-padded-short": {
+    "median_wall": 26.045,
+    "min_wall": 25.168,
+    "median_user": 14.481,
+    "median_sys": 10.037
+   },
+   "regular-lift-once-cubic-padded-short": {
+    "paired_median_saved": -0.193,
+    "faster": 15,
+    "median_wall": 26.257,
+    "min_wall": 24.713,
+    "median_user": 16.085,
+    "median_sys": 8.298
+   }
+  }
+ }
+}

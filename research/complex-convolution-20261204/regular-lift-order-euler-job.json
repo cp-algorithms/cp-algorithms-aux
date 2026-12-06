@@ -1,0 +1,154 @@
+{
+ "job": "23821380",
+ "directory": "/cluster/scratch/okulkov/lc-fft-kernel-20261205-f363243996bf",
+ "manifest": "f363243996bf0798d0c848326238ef36dc39969614027c9dddb567c65ba69bbd",
+ "plan": {
+  "programs": {
+   "regular": [
+    "regular-half-cubic-padded-short",
+    "regular-lift-order-cubic-padded-short",
+    "regular-lift-once-cubic-padded-short"
+   ]
+  },
+  "cases": [
+   [
+    "regular",
+    "all_same_00"
+   ],
+   [
+    "regular",
+    "all_same_01"
+   ],
+   [
+    "regular",
+    "all_same_02"
+   ],
+   [
+    "regular",
+    "all_same_03"
+   ],
+   [
+    "regular",
+    "fft_killer_00"
+   ],
+   [
+    "regular",
+    "fft_killer_01"
+   ],
+   [
+    "regular",
+    "fft_killer_02"
+   ],
+   [
+    "regular",
+    "fft_killer_03"
+   ],
+   [
+    "regular",
+    "fft_killer_04"
+   ],
+   [
+    "regular",
+    "fft_killer_05"
+   ],
+   [
+    "regular",
+    "fft_killer_06"
+   ],
+   [
+    "regular",
+    "fft_killer_07"
+   ],
+   [
+    "regular",
+    "fft_killer_08"
+   ],
+   [
+    "regular",
+    "fft_killer_09"
+   ],
+   [
+    "regular",
+    "max_ans_zero_00"
+   ],
+   [
+    "regular",
+    "max_random_00"
+   ],
+   [
+    "regular",
+    "max_random_01"
+   ],
+   [
+    "regular",
+    "random_00"
+   ],
+   [
+    "regular",
+    "random_01"
+   ]
+  ],
+  "outputs": {
+   "regular": {
+    "all_same_00": "17d9082fd8148760cdea3d84fb941a9ff23d2034a3df41c2f86d60dc416c6c39",
+    "all_same_01": "eba8fdb1ebb32d9bbab47885f32b6fa401364dae4fb0505e091c419a037886bb",
+    "all_same_02": "2fc41c612b19cb9c67e1f932814d9f6075e539a704921337effef6e8b06b1f08",
+    "all_same_03": "7ab8232d15d40d324dffd6ae3c9c58346a7e22aa36ce05a62cfd2cffd497bef2",
+    "fft_killer_00": "005da8c59da3eb15fe7976c1bd0693c09ad426657fe5b7a9578dafdb0e37e8af",
+    "fft_killer_01": "03185cf6d65d2c22a20cec203db87a92e737475b44ed174e7d4a7b34c9909f4b",
+    "fft_killer_02": "573bfafe3dbc5f4e7fb4329b2124d39261f89b9d788ff3274c51769072db8b71",
+    "fft_killer_03": "0ad787274f795394704d40b9894f85e713fe7f53fa8fe2080356f118f77e097a",
+    "fft_killer_04": "3036726cd5f95fa08010a205dbcddd76d3b5f447809a54683c4e4767a994da7f",
+    "fft_killer_05": "7ee3842ab7b05c77fa03b936bf1772d52e5c86dfc671fd45dba9d99c0f79ea9a",
+    "fft_killer_06": "c157c42baf393f3a1dd2e4fde111487f8ff0459866b12e0d2aa8065203473b78",
+    "fft_killer_07": "18bd58ac5f7eaccefe86bfbf13b4b8c86c8bb79f88aa2887bca67f19ad853787",
+    "fft_killer_08": "4b7d58414bbb9683afdfd611ff250dae3601434c5ea7e1dc1a7ac1be2d2f1dbb",
+    "fft_killer_09": "9abac8f36d89da07d917736acdcb5b0b806937a80a7c34172ab35c6ddb9f5361",
+    "max_ans_zero_00": "19f9259d3e7d9da9e490708e66db9e2662609b90746d2eec734c423939b003ff",
+    "max_random_00": "2d7c4c53e8b0615180aed4e790fdd95089d3e645b6d37a60c723c6e3834322fe",
+    "max_random_01": "bd5d9d2b402d8cea776aa759c0d89d88804e08c868f1846b38a3886eadba6cfe",
+    "random_00": "284744bf1d3df3344e284bfca340a6ca8c9ef68f98585294389b05b398be7248",
+    "random_01": "3646aa77cc28f359da419767cbf3c79c8b78bb3c1763a3138d0f5c96f4503e35"
+   }
+  },
+  "input_hashes": {
+   "regular": {
+    "all_same_00": "455e20ddf45cafc6f7a4977216025dd55dca6039bddba9b7cfe34cdf59a02169",
+    "all_same_01": "93c5ad2cca7967fc698d291a62ce3c7432655b7a47a64c56984841aa024391e8",
+    "all_same_02": "1d5427b363155029e57fee5703211bb451b647fc79700e3ca27b9b20ae03628e",
+    "all_same_03": "6dad9a6c9f0a9442f1f73fe9f7b0f4dcbc846caa807a6e8f983f0f637b9fa570",
+    "fft_killer_00": "a18d5fedc34e9a374f21c11b9d98b2efc57d98d7d05585ea41ccdc82b3ffee11",
+    "fft_killer_01": "a624e97bd32fbb1a2f76534f29072b8ef97cb1cc32e2e30c43d61ecb57d450db",
+    "fft_killer_02": "b9ba76d8a8a4f0a968475601d1a088333a1469604c3a5007e2245d78e39af544",
+    "fft_killer_03": "f7710d184d527c071fdd0fea78c0b05605c6287c7fe754bc412b8c97de07c471",
+    "fft_killer_04": "0cd439fa2d751c147949cd2e37a489f771f341765eed8a8105a480c65bbf82ff",
+    "fft_killer_05": "a63716e1bfc10a5f665fd1c9994a1640eafc544ceea07fc20346d6154a87a9ef",
+    "fft_killer_06": "496047846324f77317a67ff00ec270f0657c8e4363094841895142a4d1d30728",
+    "fft_killer_07": "ac83d881b41535714d2e2f45b13ea219179c4f4879b740bffe2dc31d21280cfa",
+    "fft_killer_08": "f085ceac341cbf1d497725b5643b68389b2104672f14234866d78013201467a4",
+    "fft_killer_09": "ca172142ef8f6781efc316f53e3f4461d1ed6b9a5e934977b02934d9bc136432",
+    "max_ans_zero_00": "45932122a32f92e6a87b35cd980553a17082807a7f54c5594c92de911f88e181",
+    "max_random_00": "3bbe45c5ce2820f3961db9f5746dfad939c09cb78d62bb1f9729ff3ac83e4208",
+    "max_random_01": "9662f2e421cb15a04decf66ad413a6d24a46698488875ebe6c7f65876d168a03",
+    "random_00": "906564d88d2ad9d00ffe804cc9b8b2ed06107e69f345138784021ec78a73f6a8",
+    "random_01": "b74d2e1172370c9ccd93262e808f68d627d90a1e5d5a36027a1a4d0f1b1c2601"
+   }
+  },
+  "rounds": 40,
+  "inputs": {
+   "regular": "/cluster/scratch/okulkov/lc-fft-reg-pair-20261204-e9f7123bb4a3/in/regular"
+  },
+  "binaries": {
+   "extra/regular/random_00.in": "906564d88d2ad9d00ffe804cc9b8b2ed06107e69f345138784021ec78a73f6a8",
+   "extra/regular/random_01.in": "b74d2e1172370c9ccd93262e808f68d627d90a1e5d5a36027a1a4d0f1b1c2601",
+   "bin/regular-half-cubic-padded-short": "0d47f75e03bda56c455aa850f02a1fa780955cf1b7f427340aabfca7b1dd8f38",
+   "bin/regular-lift-order-cubic-padded-short": "c444154c3b9208e44c9cf806b47daab7384fa6ac8ddb23578533c560f47051ae",
+   "bin/regular-lift-once-cubic-padded-short": "d863d21aa2eab8e89229086ae9c8daf0b55dfb15a70cd3a004bcbcb65292c35b"
+  },
+  "sources": {
+   "bin/regular-half-cubic-padded-short": "230d24cf12bd67fcf0e29c7cf4d7761f418fa6d5b75e1115128d0211765b4ad7",
+   "bin/regular-lift-order-cubic-padded-short": "b061d30890a3a79bec37b837f105a2f295cd85f41f21793f3ea8daaac6186501",
+   "bin/regular-lift-once-cubic-padded-short": "38aceba3127aafd909ea2ac5b3df351f798630e306134fa47182fa91fa4c864f"
+  }
+ }
+}

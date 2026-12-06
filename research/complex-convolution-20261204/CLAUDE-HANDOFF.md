@@ -199,3 +199,14 @@ The cubic's lifted digits are about 2^19–2^20 (plane constants 2^-12 times 31-
 Result (Euler job 23820214, eu-a2p-528, 40 rounds, 19 cases, baseline 421847's source at about 24 ms): the certificate variant changed the dense cases by −0.24 to +0.36 ms, with `max_random_00/01` at −0.21 each (16–19 of 40 rounds faster). No gain; not submitted. The same job reconfirms 421847 against the 21 ms source: 1.0–1.5 ms ahead on the maxima, 2.3–2.7 ms on `random_00/01`. Summary `regular-certified-euler-summary.json`.
 
 Untried, with expected value: computing the right operand's three embeddings in one pass needs a fifth 4 MiB spectrum (about +0.6 ms of first touch for about −0.4 ms of arithmetic; Codex's schedule variants on 1e9+7 were mixed for the same reason).
+
+### 6 Dec: lift restructuring on 998244353 (okulkov chose "Restructure the 998 lift"), both variants negative
+
+Generator `regular-lift-once.py`; both variants produce bytes identical to 421627's source on 53/53 cases, znver3 and x86-64-v3.
+
+- `regular-lift-once-cubic-padded-short`: both complex inputs of the right operand in one pass, with a fifth 4 MiB spectrum. Euler job 23821074 (eu-a2p-514, 40 rounds, baseline 421847's source): −0.17 to −0.49 ms on all eleven cubic-path dense cases (10–16 of 40 rounds faster). Slower.
+- `regular-lift-order-cubic-padded-short`: complex products first, then the real product in the two freed spectra, so the right operand's complex parts are formed once and no extra buffer is needed. Euler job 23821380 (eu-a2p-529, a loaded node, baseline about 30 ms, unchanged cases scatter by ±0.5 ms): −0.95 to +0.52 ms on the cubic cases, `max_random_00` +0.15, `max_random_01` −0.50, `random_00/01` −0.54 / −0.95. No consistent gain.
+
+Neither was submitted. Best on convolution_mod stays 20 ms (421847).
+
+okulkov also answered "Push it" for the branch: `experiment/complex-convolution` was pushed to origin at `b75c4bd` (verified with `git ls-remote`). Commits after that are local until he says otherwise.

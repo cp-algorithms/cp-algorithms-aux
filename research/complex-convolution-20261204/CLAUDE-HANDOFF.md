@@ -166,3 +166,36 @@ okulkov answered "Submit it (Recommended)". **421847** (`regular-half-cubic-padd
 Submissions this session: 421830, 421834, 421839 (1e9+7), 421837 (Large), 421847 (998244353). Each submit command was refused by the auto-mode classifier until okulkov approved it in a prompt; the first two went through unprompted. No Euler job is pending and no SSH failure occurred.
 
 Not done for 998244353: the inverse-side embedding composition and the cubic-field certificate (each worth 0.1–0.3 ms on 1e9+7). `max_random_01` at 20 ms is the case to move for 19.
+
+### 6 Dec, afternoon: okulkov's direction and first analysis
+
+okulkov (6 Dec, prompt answer): "Investigate 998 and large kernels more". Profile job on Euler: `/cluster/scratch/okulkov/lc-fft-prof-20261206` (`prof.sbatch`; user-side `perf stat` and `perf record` of our two solvers and lc-opt's 409465 / 409657 on `max_random_01` and Large `max_random_00`).
+
+Density argument (reasoning, not measured): a product of length 2^20 costs the Gaussian path 4 x 2^18 complex points per transform (2 reals per output coefficient) and the cubic path 3 x 2^18 (1.5 reals). Rounding error grows like sqrt(n) B^2 2^-53 for lifted digits of size B, and the cubic at 2^19 already sits at the edge (the plain interpolation misrounds on one official case), so a quartic field or a cubic on Large (sqrt(32) more error at n = 2^24) is out. Fewer points per coefficient is closed; what is left is the cost per point (kernel), the lift and interpolation, and I/O.
+
+### 6 Dec: user-side profiles against lc-opt (Euler job 23819870, eu node EPYC 7763, `perf` user events only)
+
+998244353, `max_random_01`, user cycles per run (30 runs): ours `regular-half-cubic-padded-short` 42.3 M, previous `regular-bounded-packed` 47.6 M, lc-opt 409465 22.2 M.
+
+| Part | Ours (M cycles) | lc-opt |
+|---|---:|---:|
+| Transforms (nine of 2^18 complex points) | 16.3 | NTT total about 14.0 |
+| Leaf products (`dot_fused16`) | 5.2 | included |
+| Cubic lift + interpolation (`cubic_fft::multiply`) | 9.0 | none |
+| Check (`fold_four`, twice) | 2.9 | none |
+| Parse | 3.9 | 3.4 |
+| Format | 2.2 | 2.2 |
+
+So the transforms cost 21.5 M against 14 M (1.5x), and lift, interpolation and check add 11.9 M that an NTT does not have. I/O is equal. Halving the 11.9 M would give about 36 M cycles, roughly 17 ms; matching 12 ms would also need the transforms 1.5x faster.
+
+Large, `max_random_00`: ours 2,047 M user cycles, lc-opt 952 M. Ours: in-cache transforms 33.5%, leaf products 14.8%, sweeps 15.0%, `cache_product` 7.2%, projection/recombination (`mul_branches`) 12.2%, lift (`fill`) 5.2%, parse 6.0%, format 4.4%. Transform work alone (about 1,440 M) exceeds lc-opt's whole run.
+
+The cubic's lifted digits are about 2^19–2^20 (plane constants 2^-12 times 31-bit words), so it has no precision slack; the Gaussian path on Large has about five bits (worst error 0.0156 at 2^24 per the September notes). A cubic or any denser packing on Large is therefore out.
+
+### 6 Dec: cubic-field certificate for 998244353
+
+`t^3 - t - 2` has a root modulo 998244353; `t^3 - t - 1` is irreducible (gcd with `t^p - t` has degree 0, script inline in the session). `regular-certificate.py` builds `regular-certified-cubic-padded-short` (SHA-256 `0232053f…`). `regular-certificate-probe.py`: accepted on all 11 cubic-path dense cases, rejected 66/66 planted single-coefficient corruptions with correct output through the fallback. 53/53 on both targets, 37 independent, 14 adversarial/boundary, nine short-path products. Euler job 23820214 (`regular-certified`) times it against 421847's source.
+
+Result (Euler job 23820214, eu-a2p-528, 40 rounds, 19 cases, baseline 421847's source at about 24 ms): the certificate variant changed the dense cases by −0.24 to +0.36 ms, with `max_random_00/01` at −0.21 each (16–19 of 40 rounds faster). No gain; not submitted. The same job reconfirms 421847 against the 21 ms source: 1.0–1.5 ms ahead on the maxima, 2.3–2.7 ms on `random_00/01`. Summary `regular-certified-euler-summary.json`.
+
+Untried, with expected value: computing the right operand's three embeddings in one pass needs a fifth 4 MiB spectrum (about +0.6 ms of first touch for about −0.4 ms of arithmetic; Codex's schedule variants on 1e9+7 were mixed for the same reason).

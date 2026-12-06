@@ -1,0 +1,105 @@
+{
+ "cases": [
+  {
+   "n": 524288,
+   "m": 524288,
+   "kind": "uniform",
+   "input": "0d4bdaff1bdcd9f48af7578b36fdc03b66d3fea14bd30380a5c41d0ecc99d3d3",
+   "reference": "df3dbcae37ad155fea6f4342823de391fbb7e9fc1a9042958ce0cdc126acc708"
+  },
+  {
+   "n": 524288,
+   "m": 524288,
+   "kind": "top",
+   "input": "0b8b3d04c382dd9ab214f8b9640e4ca25c6fa0bbc7fc536a73f234d4658e2fb7",
+   "reference": "abecadaa5e415f1935bb15c3894b0292a0129cdc4957abd3e7702cadb1fdecbc"
+  },
+  {
+   "n": 524288,
+   "m": 524288,
+   "kind": "outlier",
+   "input": "0232fa2c3afa05ba8a02001542cf5dee370be7e9a5f834450f44e7000f18812a",
+   "reference": "8a8054e5b6b4c770fc99ac68718e4eba8f4b1ffccc00605c04a6fc8937db35c5"
+  },
+  {
+   "n": 524288,
+   "m": 524288,
+   "kind": "alternating",
+   "input": "12c93832643b7fb45005acb1afaa5a2461326d4808bf7e93cf24f219b16d357a",
+   "reference": "cdc7b010ca205339efbe2b223566fdae0044395831a8ae8c88f03921189eae31"
+  },
+  {
+   "n": 524288,
+   "m": 524288,
+   "kind": "ramp",
+   "input": "a98778616d72e171873e825b5a301f39b1836c9c1d2a8eabf2f6b0a9076246a5",
+   "reference": "85ad2d6dc92c4da3dbfe74dd04b9ff4457ffd74bf5f20190bc2ea318613b1230"
+  },
+  {
+   "n": 524288,
+   "m": 262146,
+   "kind": "uniform",
+   "input": "e18ca62df7dd679ba8508974e6c67ca0e70e3e4ef571bab1dcb62ee07cdbcd03",
+   "reference": "482b1d56071a34b290f6d16c6d2c0b1ea00022ec147a47f0a5f3413abb551182"
+  },
+  {
+   "n": 262146,
+   "m": 524288,
+   "kind": "top",
+   "input": "dea92f9c2f9c9d6ed58e657c5f3f26d7b4630e0b9d137168df2c382495f3a67b",
+   "reference": "1195f0cb52c720033d3668888397b69ba02d86e0c269d3f7faccad69f29db3cf"
+  },
+  {
+   "n": 393217,
+   "m": 393217,
+   "kind": "outlier",
+   "input": "38a3bcfc42f27876a52d9883019d49c24a2cecc45bd20321c18c4bd60d16c8cd",
+   "reference": "adecccc57dc70640b82170c0f2851dc664ac164ae64041fe3eeb47b0599262d6"
+  },
+  {
+   "n": 524287,
+   "m": 524288,
+   "kind": "alternating",
+   "input": "b05614634c897a73a15db15fc00f39a1be7242909c103247afb43a4d690e8d57",
+   "reference": "7181a2ad03f6c06ba566123504df107a2f70b02a7885114ee83fdefa2be06120"
+  },
+  {
+   "n": 524288,
+   "m": 524287,
+   "kind": "ramp",
+   "input": "743bc44cc1741268756e17c63bb09ae94e38c4bef5f1a08ec813add8f3d58433",
+   "reference": "3ade2265190afc538787dbfbb2a8724c723400f4a9eab2b25f099165b71ec386"
+  },
+  {
+   "n": 463046,
+   "m": 412907,
+   "kind": "uniform",
+   "input": "af5662002f3d51ec01ee68c6ff4308ac2482ba0b87a494ac97e915fb015e3392",
+   "reference": "ac2f717a9f3b7a314db32cf87191ca838cd700ecae0cd35bf59b004ed3e3c674"
+  },
+  {
+   "n": 400000,
+   "m": 386433,
+   "kind": "top",
+   "input": "8f3145f80a64f42c153b146ce53c0680bd8022d6291ba6dac85248542c00b91b",
+   "reference": "7785bac01e6c4f7700c5f7a54082351a70f8a31a6ee6a20468e4d73b61fca74e"
+  },
+  {
+   "n": 524288,
+   "m": 300000,
+   "kind": "outlier",
+   "input": "7b9948891a3a4f44b625559b1c2620ce2c466981cb571e2d478868c07ad67734",
+   "reference": "094d610c9d1a9e8e7e213336a5de05e9b81147d2e01f894b1cfa3362f5ef8b24"
+  },
+  {
+   "n": 786370,
+   "m": 64,
+   "kind": "alternating",
+   "input": "0aaf424739ad7764e38cec110b47edf2f405162b7535b88d2eb1e98dd2c8aa85",
+   "reference": "790adb1e3f38dc8a205ddd20cb49d487608500b825d708b5815fba6555e9fd25"
+  }
+ ],
+ "binary": "d417b85c883c7dc7eb2324d778468e2ecd12ff648b778b73bad678c9594aed3d",
+ "source": "0232053fcf86929be2cf966863b2b7e5349110a8238f1792df91cf1d2c03f430",
+ "coefficients": 12972426
+}

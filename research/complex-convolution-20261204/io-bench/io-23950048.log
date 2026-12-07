@@ -1,0 +1,41 @@
+ COMPLETED 
+5.15.0-203-generic
+tmpfs          tmpfs 130726320    20648 130705672   1% /dev/shm
+/dev/nvme0n1p2 xfs   903695556 23217268 880478288   3% /scratch
+format 25600 wall 29.3 user 29.1 sys 0.1 sink 68810
+okulkov-io-23950048 both 25600 wall 207.5 user 18.3 sys 189.0 sink 0
+okulkov-io-23950048 both 409600 wall 203.4 user 28.0 sys 174.9 sink 0
+okulkov-io-23950048 both 3276800 wall 238.2 user 41.9 sys 195.4 sink 0
+tmp.23950048.okulkov both 25600 wall 408.6 user 44.9 sys 363.1 sink 0
+tmp.23950048.okulkov both 409600 wall 378.0 user 56.2 sys 321.3 sink 0
+tmp.23950048.okulkov both 3276800 wall 361.9 user 33.3 sys 328.2 sink 0
+format 25600 wall 24.9 user 24.7 sys 0.2 sink 68810
+okulkov-io-23950048 both 25600 wall 174.0 user 25.7 sys 148.0 sink 0
+okulkov-io-23950048 both 409600 wall 171.1 user 20.2 sys 147.8 sink 0
+okulkov-io-23950048 both 3276800 wall 184.1 user 32.8 sys 151.0 sink 0
+tmp.23950048.okulkov both 25600 wall 305.5 user 49.4 sys 255.8 sink 0
+tmp.23950048.okulkov both 409600 wall 418.3 user 62.4 sys 355.2 sink 0
+tmp.23950048.okulkov both 3276800 wall 472.0 user 51.0 sys 419.7 sink 0
+format 25600 wall 31.2 user 31.2 sys 0.0 sink 68810
+okulkov-io-23950048 both 25600 wall 186.3 user 51.3 sys 134.7 sink 0
+okulkov-io-23950048 both 409600 wall 169.6 user 33.1 sys 136.2 sink 0
+okulkov-io-23950048 both 3276800 wall 198.7 user 41.9 sys 156.2 sink 0
+tmp.23950048.okulkov both 25600 wall 348.6 user 41.0 sys 307.3 sink 0
+tmp.23950048.okulkov both 409600 wall 331.6 user 40.2 sys 291.0 sink 0
+tmp.23950048.okulkov both 3276800 wall 345.5 user 38.8 sys 306.2 sink 0
+format 25600 wall 24.8 user 24.7 sys 0.1 sink 68810
+okulkov-io-23950048 both 25600 wall 176.8 user 29.4 sys 147.1 sink 0
+okulkov-io-23950048 both 409600 wall 167.9 user 4.2 sys 163.5 sink 0
+okulkov-io-23950048 both 3276800 wall 178.4 user 23.2 sys 155.0 sink 0
+tmp.23950048.okulkov both 25600 wall 282.3 user 29.0 sys 252.9 sink 0
+tmp.23950048.okulkov both 409600 wall 312.5 user 68.6 sys 243.3 sink 0
+tmp.23950048.okulkov both 3276800 wall 619.4 user 48.7 sys 570.0 sink 0
+format 25600 wall 24.3 user 24.3 sys 0.0 sink 68810
+okulkov-io-23950048 both 25600 wall 171.0 user 32.2 sys 138.5 sink 0
+okulkov-io-23950048 both 409600 wall 164.5 user 20.8 sys 143.4 sink 0
+okulkov-io-23950048 both 3276800 wall 179.3 user 27.9 sys 151.2 sink 0
+tmp.23950048.okulkov both 25600 wall 525.3 user 52.9 sys 471.9 sink 0
+tmp.23950048.okulkov both 409600 wall 609.1 user 71.9 sys 536.4 sink 0
+tmp.23950048.okulkov both 3276800 wall 664.9 user 57.9 sys 606.0 sink 0
+
+[exited with code 0]

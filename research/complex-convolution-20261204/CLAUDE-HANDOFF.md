@@ -259,3 +259,7 @@ Remaining 998244353 options: (1) a single remainder over F_(p^2) for the check, 
 Euler job 23948179 (eu-a2p-526, 40 rounds, baseline 421847's source at about 25.8 ms): fused4 −0.21 to −0.88 ms on the cubic cases (slower), fused2 −0.32 to +0.14 (noise), ext2 −0.35 to +0.00 (noise or slower). The lift and interpolation loops have no spare integer throughput, and halving the fold multiplications buys nothing measurable. Nothing submitted: no variant beats 421847.
 
 Conclusion for 998244353 within this design: the check's 1 ms cannot be cut without dropping verification; the transforms run near their floor; the spectra must stay cached. 20 ms (421847) stands.
+
+### 7 Dec, evening: okulkov "Keep investigating"; Large output path
+
+`io-bench/large-write-bench.cpp` reuses the Large `fields10` formatter on 2^25 − 1 random residues (335 MB). Euler job 23950048 (EPYC 7763, kernel 5.15, 5 rounds, log `io-bench/io-23950048.log`): formatting alone 24–31 ms. Format plus write to tmpfs: 171–207 ms with 256 kB writes (the current size), 164–203 ms with 4 MB, 178–238 ms with 32 MB; almost all of it is `sys`. The same to the node's local XFS: 280–660 ms, very noisy. So about 150 ms of the 177 ms is the kernel's page-cache copy, which user code cannot shorten (lc-opt pays it too). Variable-width output would save about 1% of the bytes (about 1.5 ms). A 4 MB write size might gain a few ms on tmpfs; that is inside the judge's spread (678–700 ms on the heavy cases), so a judge probe could not resolve it. No lever above 10 ms here.

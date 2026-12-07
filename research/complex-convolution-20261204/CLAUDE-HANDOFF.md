@@ -210,3 +210,23 @@ Generator `regular-lift-once.py`; both variants produce bytes identical to 42162
 Neither was submitted. Best on convolution_mod stays 20 ms (421847).
 
 okulkov also answered "Push it" for the branch: `experiment/complex-convolution` was pushed to origin at `b75c4bd` (verified with `git ls-remote`). Commits after that are local until he says otherwise.
+
+## SSH hold on Euler (7 Dec 2026, about 00:40 CET)
+
+The coordinator reported that another session got `Permission denied (publickey,keyboard-interactive)` from euler.ethz.ch and the local `euler` ControlMaster is gone. No Euler connection from this session until okulkov confirms access is restored. This session had no Euler job pending at that time.
+
+The hold was cleared on 7 Dec (SESSION-RULES.md: okulkov answered "Restored, try once" to the coordinator, whose recovery connection succeeded).
+
+### 7 Dec: okulkov's answers, push, and the next round
+
+okulkov (7 Dec, prompt answers): "Keep trying on both" (998244353 and Large) and "Yes, push it (Recommended)". `experiment/complex-convolution` pushed to origin at `1dd0c65` (verified with `git ls-remote`).
+
+Judge spread on 421847: one case at 20 ms (`max_random_01`), four at 19, `max_random_00` at 18. The same input class reads 18 and 20, so the headline is within judge noise of 19.
+
+998244353 lineage against the 1e9+7 one: the port lacked Codex's phase-shifted radix-four butterflies on the three cubic products (+0.3 to +0.47 ms there in job 23760619, not reproduced on `max_random_00` in 23761255). The writer has no width scan on this prime, so `padded-narrow.py` has nothing to port.
+
+- `regular-centered-butterfly.py` builds `regular-butterfly-cubic-padded-short` (SHA-256 `14542a26…`) and the unchecked `regular-butterfly-cubic-conditional-padded-raw`. GCC 15.2: the raw build is exact on all 19 dense cases (`regular-butterfly-raw-gcc152.json`); the release passes 53/53 on znver3 and x86-64-v3 with bytes identical to 421627's source (`regular-butterfly-official-*.jsonl`), 37 independent products, the boundary shapes and nine short-path products.
+- Euler job 23936629 (`regular-butterfly`, 40 rounds, 19 cases) times it against 421847's source. Collect with `python3 euler-stage.py regular-butterfly collect`.
+- A diagnostic packet `regular-nocheck` (421847's source against the unchecked build, to price the verification) was staged in `/cluster/scratch/okulkov/lc-fft-kernel-20261205-86c4de2482d0` but not submitted: `euler-stage.py` refuses to queue a second `lc-fft-kernel` job. Relaunch it with a different `--rounds` once the first job is done.
+
+Density, in general form (reasoning): lifting to a degree-d number field through k primes above p costs d reals per k output residues with digits of size p^(k/d); the rounding error grows like sqrt(n) times the squared digit. Gaussian is (2,1), the cubic (3,2). At n = 2^24 the Gaussian path has about five bits left, which allows k/d up to about 0.58; the next fractions above 1/2 with small d are 3/5 and 4/7, both over that before their worse lattice constants. A real digit split with products modulo X^n - i needs 4 forward and 3 inverse transforms against 6. So on Large the number of transformed points is at its minimum, and what is left is cycles per point.

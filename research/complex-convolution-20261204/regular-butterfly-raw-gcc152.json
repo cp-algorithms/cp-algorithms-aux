@@ -1,0 +1,123 @@
+{
+ "seeds": 1,
+ "wrong": {
+  "gcc152/regular-butterfly-cubic-conditional-padded-raw-znver3": {
+   "all_same_00": [
+    0
+   ],
+   "all_same_01": [
+    0
+   ],
+   "all_same_02": [
+    0
+   ],
+   "all_same_03": [
+    0
+   ],
+   "fft_killer_00": [
+    0
+   ],
+   "fft_killer_01": [
+    0
+   ],
+   "fft_killer_02": [
+    0
+   ],
+   "fft_killer_03": [
+    0
+   ],
+   "fft_killer_04": [
+    0
+   ],
+   "fft_killer_05": [
+    0
+   ],
+   "fft_killer_06": [
+    0
+   ],
+   "fft_killer_07": [
+    0
+   ],
+   "fft_killer_08": [
+    0
+   ],
+   "fft_killer_09": [
+    0
+   ],
+   "max_ans_zero_00": [
+    0
+   ],
+   "max_random_00": [
+    0
+   ],
+   "max_random_01": [
+    0
+   ],
+   "random_00": [
+    0
+   ],
+   "random_01": [
+    0
+   ]
+  },
+  "gcc152/regular-half-cubic-conditional-padded-raw-znver3": {
+   "all_same_00": [
+    0
+   ],
+   "all_same_01": [
+    0
+   ],
+   "all_same_02": [
+    0
+   ],
+   "all_same_03": [
+    0
+   ],
+   "fft_killer_00": [
+    0
+   ],
+   "fft_killer_01": [
+    0
+   ],
+   "fft_killer_02": [
+    0
+   ],
+   "fft_killer_03": [
+    0
+   ],
+   "fft_killer_04": [
+    0
+   ],
+   "fft_killer_05": [
+    0
+   ],
+   "fft_killer_06": [
+    0
+   ],
+   "fft_killer_07": [
+    0
+   ],
+   "fft_killer_08": [
+    0
+   ],
+   "fft_killer_09": [
+    0
+   ],
+   "max_ans_zero_00": [
+    0
+   ],
+   "max_random_00": [
+    0
+   ],
+   "max_random_01": [
+    0
+   ],
+   "random_00": [
+    0
+   ],
+   "random_01": [
+    0
+   ]
+  }
+ }
+}

@@ -284,3 +284,5 @@ okulkov: "Try anyway". Radix-8 in-cache passes had not been tried (September onl
 | 4 MB, 2048 | 0.358 | 0.374 | 0.395 | 0.391 |
 
 Radix-8 spills (21 stack references in its loop) and lands within ±5% of radix-4; balancing adds onto FMA pipes is slower everywhere. At most a few percent on the in-L2 levels, about 1% of the run: not worth porting into the recursion.
+
+okulkov: "You're too eager to give up, surely there are more things we can try." Output write size on a disk filesystem: the judge's stdout is a regular file (September note on `judge.go`), and recent kernels give ext4 large folios, which tmpfs and Euler's 5.15 do not show. Local ext4, kernel 7.3, `io-bench/lwb-gcc152 both`, 6 interleaved rounds (diagnosis only): wall median 91.7 ms with 256 kB writes, 80.7–81.1 with 1, 2, 4 and 8 MB (sys 69.4 against 56.5–64.9). `large-park-right-w1m` = `large-park-right` with `fields10::kBlock` 25600 → 102400 (1 MB per write). GCC 15.2 znver3: 54/54 official cases checked, output bytes identical to `large-park-right` on every case (`park-right-w1m-official.jsonl`). Whether the judge's kernel and filesystem reward it can only be seen with a judge probe.

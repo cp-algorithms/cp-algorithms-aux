@@ -238,3 +238,16 @@ Result of Euler job 23936629 (eu-a2p-534, 40 rounds, baseline 421847's source at
 Result of Euler job 23940634 (eu-a2p-523, 30 rounds, baseline 421847's source at about 26.5 ms): all three blocked variants within ±0.3 ms on every case, no consistent sign (`max_random_00/01`: all −0.10/−0.12, complex +0.08/+0.09, real −0.16/+0.12). No gain; not submitted. Summary `regular-blocks-euler-summary.json`.
 
 Large: in 421837 ten cases lie between 678 and 700 ms, so the headline moves only with a change worth well over 10 ms on all dense cases. No lever of that size is known: points per coefficient are at the minimum (density note above), and the September record lists the judged kernel, fusion, prefetch, radix and threading variants as rejected.
+
+### 7 Dec, evening: okulkov "Then investigate more and find the lever"; phase clocks and three probes
+
+Phase clock, 998244353 (`regular-phase-clock.py`, rdtsc marks, Euler job 23943750, 40-run medians, `max_random_01`, TSC ticks): parse 6.9 M, lift of a with first touch of three spectra 4.8 M, lifts of b 2.9 M in total, six forward transforms 1.7–1.8 M each, three inverse+leaf 3.3 M each, interpolation 5.0 M, check 2.8 M, format and write 15.2 M (mostly kernel; perf counted 2.2 M user cycles). Peak RSS 35.7 MB against lc-opt's 22.9 MB on the same input.
+
+Euler job 23945422 (eu-a2p-527, 30 rounds, baseline 421847's source at about 26.8 ms):
+- `regular-stream-fill-cubic-padded-short` (non-temporal stores for the three a-side spectra): 1.6–2.3 ms slower on every cubic case. The spectra are reused from L3; keeping the working set cached is worth about 2 ms.
+- `regular-early-fold-cubic-padded-short` (fold a and b right after padding; same points, same bound; probe: 11/11 accepted, 66/66 planted corruptions rejected, `regular-early-fold-probe.json`): within noise (+0.03 and +0.41 on the maxima).
+- The unchecked build (upper bound only, not a candidate): 0.7–1.5 ms faster. The check costs about 1 ms, and it is arithmetic, not memory (the early fold did not help).
+
+Phase clock, Large (`large-phase-clock.py`, library checkpoints, CPU time, Euler job 23945642, 8-run medians, `max_random_00`): blocks with leaf products 334 ms, format and write 177, sweeps 114 + 51, lifts 113 (including first touch of 512 MiB of spectra, about 45 ms), parse 84, recombination 51; wall 945, sys 255. The 512 MiB of spectra are the minimum for a 2^25 product in doubles, and the word arrays cannot live inside them because a is lifted once per branch. No lever of the required size (more than 10 ms on all ten heavy cases) is visible.
+
+Remaining 998244353 options: (1) a single remainder over F_(p^2) for the check, halving its multiplications (at most about 0.5 ms) but weakening the false-accept bound from about 2^-63 to about 2^-46 per wrong product; (2) folding a and b inside the lift loops and c inside the interpolation, same bound, at most about 0.5 ms and only if those loops have spare integer throughput.

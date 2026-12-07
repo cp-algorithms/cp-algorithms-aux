@@ -263,3 +263,12 @@ Conclusion for 998244353 within this design: the check's 1 ms cannot be cut with
 ### 7 Dec, evening: okulkov "Keep investigating"; Large output path
 
 `io-bench/large-write-bench.cpp` reuses the Large `fields10` formatter on 2^25 − 1 random residues (335 MB). Euler job 23950048 (EPYC 7763, kernel 5.15, 5 rounds, log `io-bench/io-23950048.log`): formatting alone 24–31 ms. Format plus write to tmpfs: 171–207 ms with 256 kB writes (the current size), 164–203 ms with 4 MB, 178–238 ms with 32 MB; almost all of it is `sys`. The same to the node's local XFS: 280–660 ms, very noisy. So about 150 ms of the 177 ms is the kernel's page-cache copy, which user code cannot shorten (lc-opt pays it too). Variable-width output would save about 1% of the bytes (about 1.5 ms). A 4 MB write size might gain a few ms on tmpfs; that is inside the judge's spread (678–700 ms on the heavy cases), so a judge probe could not resolve it. No lever above 10 ms here.
+
+okulkov then chose "Large transforms" (keep going on the transform kernels). Before starting, the September record was re-read. The reports `.verify-helper/cache/fft-{kernel-search,sub800,axis,scaled,continue}-20260919/REPORT.md` cover:
+- 36 generated fused-leaf schedules, including an annealing register-allocation and spill search;
+- 24 generated butterfly functions;
+- scaled conjugate-pair split-radix (Johnson–Frigo), much slower;
+- shear rotation axes (judged at 837 against 841, heavy median worse);
+- compact tables (judged);
+- Karatsuba schedules, tail fusion, sweep constants, cached lifts and packed integer lifts.
+None gave a judge gain. Rough floor estimate (reasoning): the in-cache blocks do about 1.6e9 complex point-levels in about 686 M cycles, roughly 0.43 cycles each, about 60–70% of Zen 3's AVX2 FP peak at 4.25 N log N flops. A 10–15% kernel gain is the most plausible ceiling, about 30–40 ms on the judge, and the September searches did not find it. The leaf (`dot_fused16`) is a radix-4 level on each operand, a 4-coefficient Karatsuba and an inverse level, so it is not an oversized schoolbook leaf.

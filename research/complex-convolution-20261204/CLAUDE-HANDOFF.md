@@ -272,3 +272,15 @@ okulkov then chose "Large transforms" (keep going on the transform kernels). Bef
 - compact tables (judged);
 - Karatsuba schedules, tail fusion, sweep constants, cached lifts and packed integer lifts.
 None gave a judge gain. Rough floor estimate (reasoning): the in-cache blocks do about 1.6e9 complex point-levels in about 686 M cycles, roughly 0.43 cycles each, about 60–70% of Zen 3's AVX2 FP peak at 4.25 N log N flops. A 10–15% kernel gain is the most plausible ceiling, about 30–40 ms on the judge, and the September searches did not find it. The leaf (`dot_fused16`) is a radix-4 level on each operand, a 4-coefficient Karatsuba and an inverse level, so it is not an oversized schoolbook leaf.
+
+okulkov: "Try anyway". Radix-8 in-cache passes had not been tried (September only used radix-8 in the sweeps). By the per-pass floor (reasoning), radix-4 is bounded by one 256-bit store per cycle and two FADD pipes at about 0.25 cycles per point-level; radix-8 with adds moved onto the FMA pipes would be about 0.2. `radix8/passbench.cpp` times one pass of each, with and without the balanced adds, in L1, L2 and 4 MB buffers. Euler job 23952532 (EPYC 7763, GCC 15.2 static, 3 rounds, `radix8/pb-23952532.log`), median TSC ticks per point-level:
+
+| buffer, stride | r4 | r4 balanced | r8 | r8 balanced |
+|---|---|---|---|---|
+| 32 KB, 64 | 0.332 | 0.346 | 0.318 | 0.334 |
+| 32 KB, 8 | 0.324 | 0.374 | 0.330 | 0.336 |
+| 512 KB, 512 | 0.366 | 0.378 | 0.357 | 0.388 |
+| 512 KB, 32 | 0.399 | 0.417 | 0.383 | 0.382 |
+| 4 MB, 2048 | 0.358 | 0.374 | 0.395 | 0.391 |
+
+Radix-8 spills (21 stack references in its loop) and lands within ±5% of radix-4; balancing adds onto FMA pipes is slower everywhere. At most a few percent on the in-L2 levels, about 1% of the run: not worth porting into the recursion.

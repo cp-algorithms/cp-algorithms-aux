@@ -1,0 +1,147 @@
+ COMPLETED 
+max_random_00 1 base c7a58b8868f55cd8
+max_random_00 1 stream c7a58b8868f55cd8
+max_random_00 2 stream c7a58b8868f55cd8
+max_random_00 2 base c7a58b8868f55cd8
+max_random_00 3 base c7a58b8868f55cd8
+max_random_00 3 stream c7a58b8868f55cd8
+max_random_00 4 stream c7a58b8868f55cd8
+max_random_00 4 base c7a58b8868f55cd8
+max_random_00 5 base c7a58b8868f55cd8
+max_random_00 5 stream c7a58b8868f55cd8
+max_random_00 6 stream c7a58b8868f55cd8
+max_random_00 6 base c7a58b8868f55cd8
+max_random_00 7 base c7a58b8868f55cd8
+max_random_00 7 stream c7a58b8868f55cd8
+max_random_00 8 stream c7a58b8868f55cd8
+max_random_00 8 base c7a58b8868f55cd8
+max_random_00 9 base c7a58b8868f55cd8
+max_random_00 9 stream c7a58b8868f55cd8
+max_random_00 10 stream c7a58b8868f55cd8
+max_random_00 10 base c7a58b8868f55cd8
+max_random_00 11 base c7a58b8868f55cd8
+max_random_00 11 stream c7a58b8868f55cd8
+max_random_00 12 stream c7a58b8868f55cd8
+max_random_00 12 base c7a58b8868f55cd8
+max_random_01 1 base 71202d11cd8e42b0
+max_random_01 1 stream 71202d11cd8e42b0
+max_random_01 2 stream 71202d11cd8e42b0
+max_random_01 2 base 71202d11cd8e42b0
+max_random_01 3 base 71202d11cd8e42b0
+max_random_01 3 stream 71202d11cd8e42b0
+max_random_01 4 stream 71202d11cd8e42b0
+max_random_01 4 base 71202d11cd8e42b0
+max_random_01 5 base 71202d11cd8e42b0
+max_random_01 5 stream 71202d11cd8e42b0
+max_random_01 6 stream 71202d11cd8e42b0
+max_random_01 6 base 71202d11cd8e42b0
+max_random_01 7 base 71202d11cd8e42b0
+max_random_01 7 stream 71202d11cd8e42b0
+max_random_01 8 stream 71202d11cd8e42b0
+max_random_01 8 base 71202d11cd8e42b0
+max_random_01 9 base 71202d11cd8e42b0
+max_random_01 9 stream 71202d11cd8e42b0
+max_random_01 10 stream 71202d11cd8e42b0
+max_random_01 10 base 71202d11cd8e42b0
+max_random_01 11 base 71202d11cd8e42b0
+max_random_01 11 stream 71202d11cd8e42b0
+max_random_01 12 stream 71202d11cd8e42b0
+max_random_01 12 base 71202d11cd8e42b0
+max_ans_zero_00 1 base 95c530cad5c4efe9
+max_ans_zero_00 1 stream 95c530cad5c4efe9
+max_ans_zero_00 2 stream 95c530cad5c4efe9
+max_ans_zero_00 2 base 95c530cad5c4efe9
+max_ans_zero_00 3 base 95c530cad5c4efe9
+max_ans_zero_00 3 stream 95c530cad5c4efe9
+max_ans_zero_00 4 stream 95c530cad5c4efe9
+max_ans_zero_00 4 base 95c530cad5c4efe9
+max_ans_zero_00 5 base 95c530cad5c4efe9
+max_ans_zero_00 5 stream 95c530cad5c4efe9
+max_ans_zero_00 6 stream 95c530cad5c4efe9
+max_ans_zero_00 6 base 95c530cad5c4efe9
+max_ans_zero_00 7 base 95c530cad5c4efe9
+max_ans_zero_00 7 stream 95c530cad5c4efe9
+max_ans_zero_00 8 stream 95c530cad5c4efe9
+max_ans_zero_00 8 base 95c530cad5c4efe9
+max_ans_zero_00 9 base 95c530cad5c4efe9
+max_ans_zero_00 9 stream 95c530cad5c4efe9
+max_ans_zero_00 10 stream 95c530cad5c4efe9
+max_ans_zero_00 10 base 95c530cad5c4efe9
+max_ans_zero_00 11 base 95c530cad5c4efe9
+max_ans_zero_00 11 stream 95c530cad5c4efe9
+max_ans_zero_00 12 stream 95c530cad5c4efe9
+max_ans_zero_00 12 base 95c530cad5c4efe9
+max_random_00 1 base wall 1.07 user 0.73 sys 0.33
+max_random_00 1 stream wall 0.86 user 0.63 sys 0.23
+max_random_00 2 stream wall 0.86 user 0.61 sys 0.24
+max_random_00 2 base wall 0.87 user 0.67 sys 0.19
+max_random_00 3 base wall 0.87 user 0.61 sys 0.25
+max_random_00 3 stream wall 0.90 user 0.64 sys 0.26
+max_random_00 4 stream wall 0.86 user 0.58 sys 0.28
+max_random_00 4 base wall 0.86 user 0.61 sys 0.24
+max_random_00 5 base wall 0.86 user 0.58 sys 0.28
+max_random_00 5 stream wall 0.85 user 0.57 sys 0.28
+max_random_00 6 stream wall 0.86 user 0.61 sys 0.24
+max_random_00 6 base wall 0.87 user 0.62 sys 0.24
+max_random_00 7 base wall 0.92 user 0.67 sys 0.25
+max_random_00 7 stream wall 0.87 user 0.65 sys 0.21
+max_random_00 8 stream wall 0.86 user 0.63 sys 0.23
+max_random_00 8 base wall 0.86 user 0.62 sys 0.24
+max_random_00 9 base wall 0.86 user 0.62 sys 0.23
+max_random_00 9 stream wall 0.91 user 0.63 sys 0.27
+max_random_00 10 stream wall 0.86 user 0.62 sys 0.23
+max_random_00 10 base wall 0.88 user 0.62 sys 0.26
+max_random_00 11 base wall 0.90 user 0.65 sys 0.25
+max_random_00 11 stream wall 0.87 user 0.61 sys 0.25
+max_random_00 12 stream wall 0.86 user 0.62 sys 0.24
+max_random_00 12 base wall 0.87 user 0.59 sys 0.27
+max_random_01 1 base wall 0.88 user 0.62 sys 0.25
+max_random_01 1 stream wall 0.87 user 0.56 sys 0.30
+max_random_01 2 stream wall 0.93 user 0.68 sys 0.24
+max_random_01 2 base wall 0.93 user 0.69 sys 0.23
+max_random_01 3 base wall 0.87 user 0.61 sys 0.25
+max_random_01 3 stream wall 0.86 user 0.64 sys 0.21
+max_random_01 4 stream wall 0.86 user 0.61 sys 0.24
+max_random_01 4 base wall 0.92 user 0.66 sys 0.25
+max_random_01 5 base wall 0.91 user 0.64 sys 0.27
+max_random_01 5 stream wall 0.86 user 0.63 sys 0.23
+max_random_01 6 stream wall 0.88 user 0.60 sys 0.27
+max_random_01 6 base wall 0.88 user 0.66 sys 0.21
+max_random_01 7 base wall 0.86 user 0.62 sys 0.23
+max_random_01 7 stream wall 0.88 user 0.66 sys 0.21
+max_random_01 8 stream wall 0.87 user 0.61 sys 0.25
+max_random_01 8 base wall 0.91 user 0.65 sys 0.26
+max_random_01 9 base wall 0.88 user 0.62 sys 0.25
+max_random_01 9 stream wall 0.86 user 0.58 sys 0.28
+max_random_01 10 stream wall 0.89 user 0.63 sys 0.25
+max_random_01 10 base wall 0.89 user 0.64 sys 0.24
+max_random_01 11 base wall 0.88 user 0.64 sys 0.23
+max_random_01 11 stream wall 0.86 user 0.62 sys 0.23
+max_random_01 12 stream wall 0.87 user 0.60 sys 0.26
+max_random_01 12 base wall 0.86 user 0.58 sys 0.27
+max_ans_zero_00 1 base wall 0.87 user 0.60 sys 0.27
+max_ans_zero_00 1 stream wall 0.86 user 0.61 sys 0.24
+max_ans_zero_00 2 stream wall 0.92 user 0.70 sys 0.22
+max_ans_zero_00 2 base wall 0.87 user 0.60 sys 0.27
+max_ans_zero_00 3 base wall 0.94 user 0.68 sys 0.26
+max_ans_zero_00 3 stream wall 0.86 user 0.61 sys 0.24
+max_ans_zero_00 4 stream wall 0.88 user 0.62 sys 0.25
+max_ans_zero_00 4 base wall 0.86 user 0.63 sys 0.23
+max_ans_zero_00 5 base wall 0.87 user 0.62 sys 0.25
+max_ans_zero_00 5 stream wall 0.89 user 0.65 sys 0.23
+max_ans_zero_00 6 stream wall 0.93 user 0.67 sys 0.25
+max_ans_zero_00 6 base wall 0.86 user 0.59 sys 0.27
+max_ans_zero_00 7 base wall 0.86 user 0.61 sys 0.25
+max_ans_zero_00 7 stream wall 0.89 user 0.61 sys 0.27
+max_ans_zero_00 8 stream wall 0.87 user 0.61 sys 0.26
+max_ans_zero_00 8 base wall 0.86 user 0.62 sys 0.24
+max_ans_zero_00 9 base wall 0.87 user 0.61 sys 0.25
+max_ans_zero_00 9 stream wall 0.87 user 0.65 sys 0.22
+max_ans_zero_00 10 stream wall 0.91 user 0.66 sys 0.24
+max_ans_zero_00 10 base wall 0.86 user 0.62 sys 0.23
+max_ans_zero_00 11 base wall 0.86 user 0.61 sys 0.25
+max_ans_zero_00 11 stream wall 0.85 user 0.59 sys 0.26
+max_ans_zero_00 12 stream wall 0.89 user 0.65 sys 0.23
+max_ans_zero_00 12 base wall 0.87 user 0.62 sys 0.24
+
+[exited with code 0]

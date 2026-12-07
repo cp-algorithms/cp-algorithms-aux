@@ -1,0 +1,3680 @@
+{
+ "regular-fused4-cubic-padded-short": [
+  {
+   "case": "all_same_00",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 800734,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 875951,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  }
+ ],
+ "regular-fused2-cubic-padded-short": [
+  {
+   "case": "all_same_00",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 800734,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 875951,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  }
+ ],
+ "regular-ext2-cubic-padded-short": [
+  {
+   "case": "all_same_00",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_00",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_01",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "all_same_03",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_02",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_03",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_04",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_05",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_06",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_07",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": null,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 0,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 5,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 262147,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 524287,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 524288,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 700001,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_08",
+   "corrupt": 1048574,
+   "verdicts": [],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "fft_killer_09",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_ans_zero_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "max_random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 800734,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_00",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": null,
+   "verdicts": [
+    "accepted"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 0,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 5,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 875951,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 262147,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 524287,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 524288,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 700001,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  },
+  {
+   "case": "random_01",
+   "corrupt": 1048574,
+   "verdicts": [
+    "rejected"
+   ],
+   "correct": true
+  }
+ ]
+}

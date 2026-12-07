@@ -292,3 +292,5 @@ okulkov approved one probe. **422189** (`large-park-right-w1m`): AC, **707 ms**.
 Streamed lower half, Euler (12 paired rounds, 10 ms timer resolution): on w1m (job 23954736) −10, −10, +20 ms on max_random_00/01, max_ans_zero_00; on 256 kB writes (`large-park-right-stream`, job 23955536, 54/54 identical in `park-right-stream256-official.jsonl`) −10, 0, 0 ms with 7/12, 3/12, 3/12 faster. Noise; not worth a probe on its own.
 
 Prepared, not submitted: `large-park-right-w128k` (kBlock 12800, 128 kB writes, text stays in L2; motivated by 1 MB being +10 ms on the judge). 54/54 identical (`park-right-w128k-official.jsonl`). Needs okulkov's approval for a probe: `python3 judge-claude.py convolution_mod_large large-park-right-w128k 54 submit`.
+
+okulkov approved the 128 kB probe. **422195** (`large-park-right-w128k`): AC, **701 ms**. Against 421837 the 14 heavy cases are a median +4 ms (1 faster, sum +61); the 40 light cases sum +24 ms (same-hour drift, similar to 422189's +34). Neutral to slightly worse. The write size of 421837 (256 kB) stays; the output path is closed.

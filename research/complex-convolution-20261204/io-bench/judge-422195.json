@@ -1,0 +1,54 @@
+422195 convolution_mod_large WJ 0
+422195 convolution_mod_large - 54
+422195 convolution_mod_large 0/54 54
+422195 convolution_mod_large 12/54 54
+422195 convolution_mod_large 18/54 54
+422195 convolution_mod_large 22/54 54
+422195 convolution_mod_large 23/54 54
+422195 convolution_mod_large 24/54 54
+422195 convolution_mod_large 25/54 54
+422195 convolution_mod_large 26/54 54
+422195 convolution_mod_large 27/54 54
+422195 convolution_mod_large 28/54 54
+422195 convolution_mod_large 29/54 54
+422195 convolution_mod_large 30/54 54
+422195 convolution_mod_large 31/54 54
+422195 convolution_mod_large 32/54 54
+422195 convolution_mod_large 33/54 54
+422195 convolution_mod_large 34/54 54
+422195 convolution_mod_large 35/54 54
+422195 convolution_mod_large 36/54 54
+422195 convolution_mod_large 46/54 54
+422195 convolution_mod_large 48/54 54
+422195 convolution_mod_large 49/54 54
+422195 convolution_mod_large 51/54 54
+422195 convolution_mod_large 52/54 54
+422195 convolution_mod_large 53/54 54
+422195 convolution_mod_large AC 54
+{
+ "convolution_mod_large": {
+  "id": 422195,
+  "status": "AC",
+  "ms": 701,
+  "tests_current": true,
+  "user": "adamant",
+  "sha256": "cb3f52fb1c12b6fb53120816239a3332d9dc56eeb426f5ce7aa17df9dedb6f25",
+  "memory_bytes": 771686400,
+  "tested_cases": 54,
+  "non_ac": [],
+  "slowest_cases": [
+   [
+    "max_random_01",
+    701
+   ],
+   [
+    "max_ans_zero_00",
+    700
+   ],
+   [
+    "max_random_00",
+    698
+   ]
+  ]
+ }
+}

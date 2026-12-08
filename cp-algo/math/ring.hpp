@@ -135,6 +135,10 @@ namespace cp_algo::math::fft {
             if(!available || std::min(as, bs) < size_t(magic)) {
                 return false;
             }
+            // cvector's root table reaches root(4N), so a transform has at most 2^28 points.
+            if(length(as, bs) > (size_t(1) << 28)) {
+                return false;
+            }
             size_t need = as + bs - 1;
             using wide = unsigned __int128;
             return wide(need) * d * base::mod() * base::mod() <= wide(1) << 91;

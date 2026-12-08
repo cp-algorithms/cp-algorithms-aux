@@ -52,4 +52,6 @@ int main() {
     check<1000000007>(h, h, false, rng);
     check<1000000007>(h, 0, true, rng);
     check<2147483647>(h + 3, h - 7, false, rng);
+    // d = 3 at operands of 2^26, just inside the rounding budget: 2^27 points.
+    check<2147483647>(4 * h + 3, 4 * h - 7, false, rng);
 }

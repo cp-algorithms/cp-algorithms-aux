@@ -499,6 +499,12 @@ namespace cp_algo::math::fft {
             size_t as = std::size(a), bs = square ? as : std::size(b), need = as + bs - 1;
             size_t n = length(as, bs);
             assert(available && d == 1);
+            // Branches of 2^23 points have no kernel tiled for data outside the caches; one
+            // transform of 2^24 points has.
+            if(n == (1 << 23)) {
+                mul_single(a, b, square);
+                return;
+            }
             // Coefficients from 2n on come back negated at the bottom; there are few of them.
             std::array<uint32_t, short_tail> high{};
             size_t tail = need > 2 * n ? need - 2 * n : 0;
@@ -597,11 +603,11 @@ namespace cp_algo::math::fft {
         }
         // a <- a * b for d > 1, or a <- a * a with square set: i is not in the ring, so two
         // branches could only be recombined as complex numbers, which is slower and less exact
-        // than one full transform.
+        // than one full transform. Also used for d = 1 when the branches would be 2^23 points.
         static void mul_single(auto &a, auto const& b, bool square) {
             size_t as = std::size(a), bs = square ? as : std::size(b), need = as + bs - 1;
-            size_t n = length(as, bs), tail = need > n ? need - n : 0;
-            assert(available && d > 1);
+            size_t n = (d == 1 ? 2 : 1) * length(as, bs), tail = need > n ? need - n : 0;
+            assert(available);
             const lattice L;
             cvector A(0), B(0);
             std::span<base const> none;

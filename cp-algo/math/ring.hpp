@@ -126,9 +126,7 @@ namespace cp_algo::math::fft {
         }
         // Whether this path is used for operands of these sizes. With n = com_size(as, bs) it
         // takes six transforms of n points (three of 2n for d > 1), four for a square, where the
-        // split representation takes seven and five, so it is preferred whenever it is exact,
-        // unless a transform exceeds 2^24 points, the only length with a kernel tiled for data
-        // outside the caches (which in turn does not let an operand wrap around).
+        // split representation takes seven and five, so it is preferred whenever it is exact.
         // Empirical rounding budget. Reusing a spectrum for a tiled square correlates its
         // errors, so that optimization uses a stricter budget below and otherwise keeps
         // independent lifts of the two operands.
@@ -137,10 +135,7 @@ namespace cp_algo::math::fft {
             if(!available || std::min(as, bs) < size_t(magic)) {
                 return false;
             }
-            size_t need = as + bs - 1, n = length(as, bs);
-            if(n > (1 << 24) || (n == (1 << 24) && d == 1 && std::max(as, bs) > n)) {
-                return false;
-            }
+            size_t need = as + bs - 1;
             using wide = unsigned __int128;
             return wide(need) * d * base::mod() * base::mod() <= wide(1) << 90;
         }
@@ -531,8 +526,10 @@ namespace cp_algo::math::fft {
             auto b_upper = square ? std::span<base const>(a_upper) : std::span<base const>(b).subspan(b_lower.size());
             cvector A(0), B(0);
             auto *out = reinterpret_cast<uint32_t*>(std::data(a));
+            // The kernel tiled for 2^24 points streams its input and so cannot wrap an operand.
+            bool tiled = n == (1 << 24) && std::max(as, bs) <= n;
             for(bool negative: {false, true}) {
-                if(n == (1 << 24)) {
+                if(tiled) {
                     if constexpr(cvector::fuse_forward) {
                         cvector::fuse_args fa{
                             out, as, seed_a[0], L.a, L.b, L.a / double(base::mod()), L.b / double(base::mod())};

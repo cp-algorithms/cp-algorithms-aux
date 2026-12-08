@@ -137,7 +137,7 @@ namespace cp_algo::math::fft {
             }
             size_t need = as + bs - 1;
             using wide = unsigned __int128;
-            return wide(need) * d * base::mod() * base::mod() <= wide(1) << 90;
+            return wide(need) * d * base::mod() * base::mod() <= wide(1) << 91;
         }
         // Lattice constants as doubles, hoisted out of the hot loops (the statics are 32-bit
         // integers and could alias the 32-bit output stream).

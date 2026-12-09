@@ -6,6 +6,7 @@
 #include "../util/big_alloc.hpp"
 #include <immintrin.h>
 #include <numbers>
+#include <cassert>
 #include <cstring>
 #include <ranges>
 #include <cmath>
@@ -186,9 +187,9 @@ namespace cp_algo::math::fft {
             checkpoint("dot");
         }
         // normalize=false leaves the inverse-transform scale for the caller.
-        template<bool partial = true, bool normalize = true, size_t fixed = 0>
+        template<bool partial = true, bool normalize = true>
         void ifft() {
-            size_t n = fixed ? fixed : size();
+            size_t n = size();
             if constexpr(!partial) {
                 prepare_roots(n / 4);
                 point pi(0, 1);
@@ -218,7 +219,7 @@ namespace cp_algo::math::fft {
                 });
             }
 
-            transform<true, fixed>(n, parity);
+            transform<true>(n, parity);
             checkpoint("ifft");
             if constexpr(normalize) {
                 auto scale = vz + ftype(partial ? flen : 1) / ftype(n);
@@ -227,12 +228,12 @@ namespace cp_algo::math::fft {
                 }
             }
         }
-        template<bool partial = true, size_t fixed = 0>
+        template<bool partial = true>
         void fft() {
-            size_t n = fixed ? fixed : size();
+            size_t n = size();
             prepare_roots(n / (partial ? 16 : 4));
             bool parity = std::countr_zero(n) % 2;
-            transform<false, fixed>(n, parity);
+            transform<false>(n, parity);
             if(parity) {
                 exec_on_evals<2>(n / (2 * flen), [&] [[gnu::always_inline]] (size_t k, point rt) {
                     k *= 2 * flen;
@@ -279,10 +280,10 @@ namespace cp_algo::math::fft {
         // The weights rt, rt^2, rt^3 of a tile of groups are computed four groups per SIMD
         // operation ahead of the tile, so the product loop only broadcasts them from memory.
         static constexpr size_t dot_tile = 64;
-        template<size_t fixed, bool square = false>
+        template<bool square = false>
         void dot_fused16(cvector const& t, size_t offset, size_t length) {
             constexpr size_t T = dot_tile;
-            const size_t n = fixed ? fixed : size();
+            const size_t n = size();
             point factor = root(n);
             auto fr = _mm256_set1_pd(real(factor)), fi = _mm256_set1_pd(imag(factor));
             alignas(32) double tw[6][T];
@@ -398,7 +399,7 @@ namespace cp_algo::math::fft {
                 }
             }
             for(size_t offset = 0; offset < n; offset += part) {
-                transform<false, 0, 0, true>(n, false, offset, part);
+                transform<false, false, 0, true>(n, false, offset, part);
             }
             checkpoint("fft");
         }
@@ -408,10 +409,10 @@ namespace cp_algo::math::fft {
                 return ifft<true, false>();
             }
             size_t n = size(), part = fused_part();
-            dot_fused16<0>(t, 0, n);
+            dot_fused16(t, 0, n);
             checkpoint("dot");
             for(size_t offset = 0; offset < n; offset += part) {
-                transform<true, 0, 0, true>(n, false, offset, part);
+                transform<true, false, 0, true>(n, false, offset, part);
             }
             if(part < n) {
                 vpoint cvrt = {vz + real(roots[4]), vz - imag(roots[4])};
@@ -423,7 +424,8 @@ namespace cp_algo::math::fft {
             }
             checkpoint("ifft");
         }
-        // Radix-64 out-of-cache pass for n = 2^24, run as two tiled radix-8 stages.
+        // Out-of-cache passes over the levels of a transform of n = 2^24..2^28 points above the
+        // blocks of tile_block points that cache_product completes in cache.
         // With Fuse=1 (forward only) the first stage lifts u32 residues to Gaussian
         // coordinates on load, so the spectrum buffer is written once and never re-read
         // before the in-cache block phase. The index-keyed noise makes both branches see
@@ -434,35 +436,47 @@ namespace cp_algo::math::fft {
             uint64_t seed = 0;
             double a = 0, b = 0, a_over_p = 0, b_over_p = 0;
         };
-        static constexpr size_t sweep_tile = 256;
-        template<bool inverse, int Mode, size_t Tile, int Fuse = 0, bool Neg = false>
-        void sweep8(fuse_args const& fa = {}) {
-            constexpr size_t n = 1 << 24;
-            static const std::array<std::array<point, 7>, 9> weights = []() {
-                std::array<std::array<point, 7>, 9> table;
-                for(size_t count: {size_t(1), size_t(8)}) {
-                    for(size_t k = 0; k < count; k++) {
-                        size_t rev = 0, x = k;
-                        for(size_t c = count; c > 1; c >>= 1) {
-                            rev = (rev << 1) | (x & 1);
-                            x >>= 1;
-                        }
-                        long double angle = std::numbers::pi_v<long double> * (1 + 4 * rev) / (16 * count);
-                        if(k & 1) {
-                            angle -= std::numbers::pi_v<long double> / 4;
-                        }
-                        for(size_t j = 1; j < 8; j++) {
-                            long double a = j * angle;
-                            if constexpr(Mode == 0) {
-                                table[(count - 1) / 7 + k][j - 1] = {double(cosl(a)), double(sinl(a))};
-                            } else {
-                                table[(count - 1) / 7 + k][j - 1] = {double(sinl(a)), double(tanl(a / 2))};
-                            }
+        static constexpr size_t tile_block = 1 << 18;
+        // Levels lo..hi-1 of the transform (level l has 2^l nodes) in one pass of tiled stages from
+        // the top: radix 8, then the remainder of (hi - lo) / 3. The strips of a tile take 256 KiB.
+        template<bool inverse, int Mode, int Fuse = 0, bool Neg = false>
+        void sweep(size_t lo, size_t hi, fuse_args const& fa = {}) {
+            const size_t n = size();
+            std::array<size_t, 4> radix{};
+            size_t stages = 0;
+            for(size_t left = hi - lo; left; left -= radix[stages++]) {
+                radix[stages] = std::min<size_t>(left, 3);
+            }
+            // The radix-R stage of a node k of count nodes works modulo x^length - w^R with
+            // w = exp(i pi (1 + 4 rev(k)) / (2 R count)). Odd nodes take w exp(-2 pi i / R) instead,
+            // which keeps every angle j arg(w) inside (-pi, pi) for the shear rotation, and their
+            // outputs are permuted to match. Node k of level l has its weights at first[l] + k.
+            std::array<size_t, 12> first{};
+            big_vector<std::array<point, 7>> weights;
+            for(size_t s = 0, log_count = lo; s < stages; log_count += radix[s++]) {
+                size_t count = size_t(1) << log_count, R = size_t(1) << radix[s];
+                first[log_count] = weights.size();
+                for(size_t k = 0; k < count; k++) {
+                    size_t rev = 0;
+                    for(size_t b = 0; b < log_count; b++) {
+                        rev |= (k >> b & 1) << (log_count - 1 - b);
+                    }
+                    long double angle = std::numbers::pi_v<long double> * (1 + 4 * rev) / (2 * R * count);
+                    if(k & 1) {
+                        angle -= 2 * std::numbers::pi_v<long double> / R;
+                    }
+                    std::array<point, 7> w{};
+                    for(size_t j = 1; j < R; j++) {
+                        long double a = j * angle;
+                        if constexpr(Mode == 0) {
+                            w[j - 1] = {double(cosl(a)), double(sinl(a))};
+                        } else {
+                            w[j - 1] = {double(sinl(a)), double(tanl(a / 2))};
                         }
                     }
+                    weights.push_back(w);
                 }
-                return table;
-            }();
+            }
             auto lift = [&] [[gnu::always_inline]] (size_t idx) -> vpoint {
                 i32x4 bits{};
                 if(idx + 4 <= fa.count) {
@@ -488,9 +502,10 @@ namespace cp_algo::math::fft {
                 auto re = x - q * fa.a - t * fa.b, im = t * fa.a - q * fa.b;
                 return vpoint{re, Neg ? -im : im};
             };
-            auto stage = [&]<bool top> [[gnu::always_inline]] (size_t offset, size_t length, size_t begin, size_t end) {
-                size_t step = length / 8, k = offset / length;
-                auto const& w = weights[(n / length - 1) / 7 + k];
+            auto stage = [&]<size_t Log, bool top> [[gnu::always_inline]] (size_t offset, size_t length, size_t begin,
+                                                                          size_t end) {
+                size_t step = length >> Log, k = offset / length;
+                auto const& w = weights[first[std::countr_zero(n / length)] + k];
                 auto rot = [&]<size_t J> [[gnu::always_inline]] (vpoint z) {
                     auto c = w[J - 1];
                     if constexpr(Mode == 0) {
@@ -541,6 +556,51 @@ namespace cp_algo::math::fft {
                         return vpoint{(-real(z) - imag(z)) * q, (real(z) - imag(z)) * q};
                     }
                 };
+                if constexpr(Log < 3) {
+                    constexpr size_t R = size_t(1) << Log;
+                    std::array<vpoint*, R> in, out;
+                    for(size_t j = 0; j < R; j++) {
+                        in[j] = out[j] = r.data() + (offset + begin + j * step) / flen;
+                    }
+                    if(k & 1) {
+                        auto& moved = inverse ? in : out;
+                        if constexpr(R == 2) {
+                            moved = {in[1], in[0]};
+                        } else {
+                            moved = {in[3], in[2], in[0], in[1]};
+                        }
+                    }
+                    for(size_t j = 0; j < (end - begin) / flen; j++) {
+                        if constexpr(R == 2) {
+                            auto A = in[0][j], B = in[1][j];
+                            if constexpr(inverse) {
+                                out[0][j] = A + B;
+                                out[1][j] = rot.template operator()<1>(A - B);
+                            } else {
+                                B = rot.template operator()<1>(B);
+                                out[0][j] = A + B;
+                                out[1][j] = A - B;
+                            }
+                        } else {
+                            auto A = in[0][j], B = in[1][j], C = in[2][j], D = in[3][j];
+                            if constexpr(inverse) {
+                                out[0][j] = (A + B) + (C + D);
+                                out[2][j] = rot.template operator()<2>((A + B) - (C + D));
+                                out[1][j] = rot.template operator()<1>((A - B) - vi(C - D));
+                                out[3][j] = rot.template operator()<3>((A - B) + vi(C - D));
+                            } else {
+                                B = rot.template operator()<1>(B);
+                                C = rot.template operator()<2>(C);
+                                D = rot.template operator()<3>(D);
+                                out[0][j] = (A + C) + (B + D);
+                                out[1][j] = (A + C) - (B + D);
+                                out[2][j] = (A - C) + vi(B - D);
+                                out[3][j] = (A - C) - vi(B - D);
+                            }
+                        }
+                    }
+                    return;
+                }
                 std::array<vpoint*, 8> input, output;
                 for(size_t j = 0; j < 8; j++) {
                     input[j] = output[j] = r.data() + (offset + begin + j * step) / flen;
@@ -599,63 +659,87 @@ namespace cp_algo::math::fft {
                     }
                 }
             };
-            constexpr size_t h = n / 64;
-            for(size_t j = 0; j < h; j += Tile) {
-                size_t end = std::min(h, j + Tile);
-                auto first = [&]() {
-                    for(size_t t = 0; t < 8; t++) {
-                        stage.template operator()<true>(0, n, j + t * h, end + t * h);
+            // Stage s acts on the nodes of level log_count under the node of level lo at base.
+            auto stage_on = [&]<size_t Log, bool top>(size_t log_count, size_t h, size_t base, size_t j, size_t end) {
+                size_t length = n >> log_count;
+                for(size_t k = 0; k < (size_t(1) << (log_count - lo)); k++) {
+                    for(size_t t = 0; t < (length >> Log) / h; t++) {
+                        stage.template operator()<Log, top>(base + k * length, length, j + t * h, end + t * h);
                     }
-                };
-                auto second = [&]() {
-                    for(size_t k = 0; k < 8; k++) {
-                        stage.template operator()<false>(k * n / 8, n / 8, j, end);
-                    }
-                };
-                if constexpr(inverse) {
-                    second();
-                    first();
+                }
+            };
+            auto run = [&](size_t s, auto... args) {
+                if(radix[s] == 1) {
+                    stage_on.template operator()<1, false>(args...);
+                } else if(radix[s] == 2) {
+                    stage_on.template operator()<2, false>(args...);
+                } else if(s == 0 && lo == 0) {
+                    stage_on.template operator()<3, true>(args...);
                 } else {
-                    first();
-                    second();
+                    stage_on.template operator()<3, false>(args...);
+                }
+            };
+            const size_t h = n >> hi, Tile = std::max<size_t>(16 << 10 >> (hi - lo), 16);
+            for(size_t base = 0; base < n; base += n >> lo) {
+                for(size_t j = 0; j < h; j += Tile) {
+                    size_t stop = std::min(h, j + Tile);
+                    if constexpr(inverse) {
+                        for(size_t s = stages, log_count = hi; s-- > 0;) {
+                            log_count -= radix[s];
+                            run(s, log_count, h, base, j, stop);
+                        }
+                    } else {
+                        for(size_t s = 0, log_count = lo; s < stages; log_count += radix[s++]) {
+                            run(s, log_count, h, base, j, stop);
+                        }
+                    }
                 }
             }
         }
-        // Product for n = 2^24: the top three stages split each input into 64 independent
-        // blocks. Both forward transforms read the u32 inputs directly; each block then
-        // completes its two forward transforms, the product, and the inverse before the
-        // final three inverse stages combine the results.
+        // Product for n = 2^24..2^28: the top levels split each input into blocks of tile_block
+        // points. Each block then completes its two forward transforms, the product, and the
+        // inverse before the final inverse levels combine the results.
+        // The top levels take one tiled pass up to 2^24 points and two passes above: the strips of
+        // a single pass over 7 levels and more no longer stream well (EPYC 9654).
         // Fusing the Gaussian lift into the first pass saves a write and a read of each
         // spectrum, but makes that pass compute-bound on the judge (measured slower there),
         // so it stays opt-in; by default both spectra are filled first and swept in place.
         static constexpr bool fuse_forward = false;
         template<bool Neg, bool Fused = fuse_forward, bool Square = false>
         void cache_product(cvector& b, fuse_args const& fa = {}, fuse_args const& fb = {}) {
-            constexpr size_t n = 1 << 24, block = 1 << 18;
+            const size_t n = size(), levels = std::countr_zero(n / tile_block);
+            assert(n >= (1 << 24) && n <= (1 << 28));
+            const size_t split = levels > 6 ? 3 : levels;
             prepare_roots(n / 16);
-            prepare_shear_roots();
-            if constexpr(Fused) {
-                sweep8<false, 2, sweep_tile, 1, Neg>(fa);
-                if constexpr(!Square) {
-                    b.sweep8<false, 2, sweep_tile, 1, Neg>(fb);
+            prepare_shear_roots(n);
+            auto forward = [&](cvector& c, fuse_args const& f) {
+                if constexpr(Fused) {
+                    c.sweep<false, 2, 1, Neg>(0, split, f);
+                } else {
+                    c.sweep<false, 2>(0, split);
                 }
-            } else {
-                sweep8<false, 2, sweep_tile>();
-                if constexpr(!Square) {
-                    b.sweep8<false, 2, sweep_tile>();
+                if(split < levels) {
+                    c.sweep<false, 2>(split, levels);
                 }
+            };
+            forward(*this, fa);
+            if constexpr(!Square) {
+                forward(b, fb);
             }
             checkpoint("sweep forward");
-            for(size_t offset = 0; offset < n; offset += block) {
-                transform<false, n, block, true>(n, false, offset, block);
+            for(size_t offset = 0; offset < n; offset += tile_block) {
+                transform<false, true, tile_block, true>(n, false, offset, tile_block);
                 if constexpr(!Square) {
-                    b.transform<false, n, block, true>(n, false, offset, block);
+                    b.transform<false, true, tile_block, true>(n, false, offset, tile_block);
                 }
-                dot_fused16<n, Square>(b, offset, block);
-                transform<true, n, block, true>(n, false, offset, block);
+                dot_fused16<Square>(b, offset, tile_block);
+                transform<true, true, tile_block, true>(n, false, offset, tile_block);
             }
             checkpoint("blocks");
-            sweep8<true, 2, sweep_tile>();
+            if(split < levels) {
+                sweep<true, 2>(split, levels);
+            }
+            sweep<true, 2>(0, split);
             checkpoint("sweep inverse");
         }
         static constexpr size_t pre_evals = 1 << 16;
@@ -671,16 +755,17 @@ namespace cp_algo::math::fft {
             return fused_part() >= 16 * dot_tile;
         }
         // Tile two radix-four stages together before descending into each child.
-        template<bool inverse, size_t fixed = 0, size_t range_fixed = 0, bool omit16 = false>
+        // With tabled set the shear roots come from the table that prepare_shear_roots(n) fills.
+        template<bool inverse, bool tabled = false, size_t range_fixed = 0, bool omit16 = false>
         void transform(size_t input_n, bool parity, size_t range_offset = 0, size_t range_length = 0) {
             if constexpr(range_fixed) {
                 range_length = range_fixed;
             }
-            const size_t n = fixed ? fixed : input_n;
+            const size_t n = input_n;
             if constexpr(!range_fixed) {
                 prepare_roots(n / 16);
-                if constexpr(fixed == (1 << 24)) {
-                    prepare_shear_roots();
+                if constexpr(tabled) {
+                    prepare_shear_roots(n);
                 }
             }
             size_t log_n = std::countr_zero(n);
@@ -697,8 +782,8 @@ namespace cp_algo::math::fft {
                 auto run = [&]<bool shear> [[gnu::always_inline]] () {
                     vpoint v1, v2, v3;
                     vftype t1{}, t2{}, t3{};
-                    if constexpr(shear && fixed == (1 << 24)) {
-                        auto const& c = shear_roots[((n >> log_length) - 1) / 3 + k];
+                    if constexpr(shear && tabled) {
+                        auto const& c = shear_roots[((n >> log_length) - (n / tile_block)) / 3 + k];
                         v1 = {vz, inverse ? vz - real(c[0]) : vz + real(c[0])};
                         v2 = {vz, inverse ? vz - real(c[1]) : vz + real(c[1])};
                         v3 = {vz, inverse ? vz - real(c[2]) : vz + real(c[2])};
@@ -769,7 +854,7 @@ namespace cp_algo::math::fft {
                         }
                     }
                 };
-                if(length >= shear_min<fixed>) {
+                if(length >= shear_min<tabled>) {
                     run.template operator()<true>();
                 } else {
                     run.template operator()<false>();
@@ -875,20 +960,23 @@ namespace cp_algo::math::fft {
             // Radix two is performed separately at the leaves.
             recurse(range_offset, range_length ? range_length : n);
         }
-        // Shortest butterfly that uses the shear rotation; the fixed 2^24 transform reads its
+        // Shortest butterfly that uses the shear rotation; the blocks of cache_product read their
         // shear roots from a table, so they are worth using down to the last in-block level.
-        template<size_t fixed>
-        static constexpr size_t shear_min = fixed == (1 << 24) ? 64 : 256;
+        template<bool tabled>
+        static constexpr size_t shear_min = tabled ? 64 : 256;
+        // Shear roots of the in-block levels of a transform of n points, tile_block points and
+        // shorter. The levels with count = n / len nodes start at (count - n / tile_block) / 3.
         static big_vector<std::array<point, 3>> shear_roots;
-        static void prepare_shear_roots() {
-            constexpr size_t n = 1 << 24;
-            if(!shear_roots.empty()) {
+        static inline size_t shear_n = 0;
+        static void prepare_shear_roots(size_t n) {
+            if(shear_n == n) {
                 return;
             }
-            shear_roots.resize((n / 16 - 1) / 3, std::array<point, 3>{});
-            for(size_t len = n; len >= shear_min<n>; len /= 4) {
-                size_t count = n / len, base = (count - 1) / 3;
-                point factor = roots[29 - std::countr_zero(len)];
+            shear_n = n;
+            shear_roots.resize((n / 16 - n / tile_block) / 3, std::array<point, 3>{});
+            for(size_t len = tile_block; len >= shear_min<true>; len /= 4) {
+                size_t count = n / len, base = (count - n / tile_block) / 3;
+                point factor = roots[std::countr_zero(n) + 5 - std::countr_zero(len)];
                 for(size_t k = 0; k < count; k++) {
                     point rt = factor * (k < pre_evals ? evalp[k] : extra[k - pre_evals]);
                     vpoint v1 = {vz + real(rt), vz + imag(rt)};

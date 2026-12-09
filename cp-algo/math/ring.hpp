@@ -184,7 +184,7 @@ namespace cp_algo::math::fft {
         // The xorshift stream is advanced once per 8 residues and restarted from the same
         // seed for both branches, so both see the same representatives.
         // With stream set the spectrum is written with non-temporal stores and left for
-        // cache_product to transform: for n = 2^24 it is far larger than the caches and is next
+        // cache_product to transform: for n >= 2^24 it is far larger than the caches and is next
         // read by a separate pass, so this saves the read-for-ownership of every destination line.
         // Coefficients from n on (d = 1 only) wrap around: x^n = i in the branch modulo x^n - i,
         // and the conjugated branch modulo x^n + i sees conj(-i * z) = i * conj(z).
@@ -530,8 +530,10 @@ namespace cp_algo::math::fft {
             auto b_upper = square ? std::span<base const>(a_upper) : std::span<base const>(b).subspan(b_lower.size());
             cvector A(0), B(0);
             auto *out = reinterpret_cast<uint32_t*>(std::data(a));
-            // The kernel tiled for 2^24 points streams its input and so cannot wrap an operand.
-            bool tiled = n == (1 << 24) && std::max(as, bs) <= n;
+            // The tiled kernel takes 2^24 points and more. Its input is streamed unless an operand
+            // wraps around, which needs the lift to add to coefficients already written; the opt-in
+            // fused lift cannot wrap.
+            bool wraps = std::max(as, bs) > n, tiled = n >= (1 << 24) && !(cvector::fuse_forward && wraps);
             for(bool negative: {false, true}) {
                 if(tiled) {
                     if constexpr(cvector::fuse_forward) {
@@ -550,7 +552,11 @@ namespace cp_algo::math::fft {
                             A.template cache_product<false>(B, fa, fb);
                         }
                     } else {
-                        fill<true, true>(A, a_lower, a_upper, n, negative, seed_a);
+                        if(wraps) {
+                            fill<false, true>(A, a_lower, a_upper, n, negative, seed_a, false);
+                        } else {
+                            fill<true, true>(A, a_lower, a_upper, n, negative, seed_a);
+                        }
                         if(square && __uint128_t(need) * d * prime * prime <= (__uint128_t(1) << 88)) {
                             if(negative) {
                                 A.template cache_product<true, false, true>(A);
@@ -558,7 +564,11 @@ namespace cp_algo::math::fft {
                                 A.template cache_product<false, false, true>(A);
                             }
                         } else {
-                            fill<true, true>(B, b_lower, b_upper, n, negative, seed_b);
+                            if(wraps) {
+                                fill<false, true>(B, b_lower, b_upper, n, negative, seed_b, false);
+                            } else {
+                                fill<true, true>(B, b_lower, b_upper, n, negative, seed_b);
+                            }
                             if(negative) {
                                 A.template cache_product<true>(B);
                             } else {
@@ -621,7 +631,7 @@ namespace cp_algo::math::fft {
                     }
                 }
             };
-            if(n == (1 << 24)) {
+            if(n >= (1 << 24)) {
                 fill<true, false>(A, a, none, n, false, seed());
                 if(square && __uint128_t(need) * d * prime * prime <= (__uint128_t(1) << 88)) {
                     wrapped(A);

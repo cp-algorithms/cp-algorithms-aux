@@ -57,6 +57,9 @@ namespace cp_algo::math::fft {
         static inline uint32_t d = 0, root = 0, prime = 0;
         // (a, b) and (a2, b2): reduced basis of the pairs (re, im) that represent zero.
         static inline int32_t a = 0, b = 0, a2 = 0, b2 = 0;
+        // (|(a, b)|^2 + |(a2, b2)|^2) / p under the norm x^2 + d*y^2: an integer between 2*sqrt(d)
+        // and d + 1. The mean square of a lift, and with it the rounding error, is proportional to it.
+        static inline uint32_t shape = 0;
         // A fixed modulus settles d at compile time, so only the path in use is instantiated.
         static constexpr bool fixed_mod = requires { typename std::bool_constant<(base::mod(), true)>; };
         static constexpr uint32_t fixed_d = [] {
@@ -114,6 +117,7 @@ namespace cp_algo::math::fft {
             }
             assert(base(a) + base(b) * base(root) == base(0) && base(a2) + base(b2) * base(root) == base(0));
             assert(std::abs(int64_t(a) * b2 - int64_t(a2) * b) == int64_t(p));
+            shape = uint32_t((int64_t(a) * a + int64_t(d) * b * b + int64_t(a2) * a2 + int64_t(d) * b2 * b2) / int64_t(p));
             available = true;
         }
         // Points per transform: two branches of half the padded product length for d = 1, one
@@ -127,9 +131,11 @@ namespace cp_algo::math::fft {
         // Whether this path is used for operands of these sizes. With n = com_size(as, bs) it
         // takes six transforms of n points (three of 2n for d > 1), four for a square, where the
         // split representation takes seven and five, so it is preferred whenever it is exact.
-        // Empirical rounding budget. Reusing a spectrum for a tiled square correlates its
-        // errors, so that optimization uses a stricter budget below and otherwise keeps
-        // independent lifts of the two operands.
+        // Empirical rounding budget: need * shape^2 * p^2 <= 2^97 / 7 for a product of need
+        // coefficients. The same d gives different shapes for different primes, from about
+        // 2*sqrt(d) up to d + 1 when p = x^2 + d*y^2, so the budget follows the shape, not d.
+        // Reusing a spectrum for a tiled square correlates its errors, so that optimization
+        // uses a stricter budget below and otherwise keeps independent lifts of the two operands.
         static bool usable(size_t as, size_t bs) {
             init();
             if(!available || std::min(as, bs) < size_t(magic)) {
@@ -141,7 +147,9 @@ namespace cp_algo::math::fft {
             }
             size_t need = as + bs - 1;
             using wide = unsigned __int128;
-            return wide(need) * d * base::mod() * base::mod() <= wide(1) << 91;
+            // The largest rounding error grows like shape * p * sqrt(need) and is near 0.1 at
+            // this limit, against 1/2 for a wrong coefficient.
+            return 7 * wide(need) * shape * shape * base::mod() * base::mod() <= wide(1) << 97;
         }
         // Lattice constants as doubles, hoisted out of the hot loops (the statics are 32-bit
         // integers and could alias the 32-bit output stream).

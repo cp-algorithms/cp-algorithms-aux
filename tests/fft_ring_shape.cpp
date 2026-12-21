@@ -29,6 +29,9 @@ void check_shape(uint32_t d, uint32_t shape, size_t accepted, size_t rejected) {
     assert(ring::usable(accepted, accepted));
     assert(ring::d == d && ring::shape == shape);
     assert(!rejected || !ring::usable(rejected, rejected));
+    // Both lattice coordinates share one rounding noise, so the basis must not be acute.
+    int64_t dot = int64_t(ring::a) * ring::a2 + int64_t(d) * ring::b * ring::b2;
+    assert(dot <= 0 && dot % mod == 0);
 }
 
 template<int mod>

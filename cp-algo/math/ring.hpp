@@ -112,6 +112,13 @@ namespace cp_algo::math::fft {
                 a2 = b;
                 b2 = -a;
             } else {
+                // Both coordinates are rounded with the same noise, so their errors are positively
+                // correlated; an obtuse basis makes the cross term of the lift's variance nonpositive
+                // (for 10^9 + 7 the mean squared lift drops from about p to 2p/3).
+                if(x1 * x2 + d * y1 * y2 > 0) {
+                    x2 = -x2;
+                    y2 = -y2;
+                }
                 a2 = int32_t(x2);
                 b2 = int32_t(y2);
             }

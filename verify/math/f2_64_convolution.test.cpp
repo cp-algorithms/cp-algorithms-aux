@@ -8,7 +8,7 @@
 #define CP_ALGO_CHECKPOINT
 #include "cp-algo/util/big_alloc.hpp"
 #include "cp-algo/number_theory/nimber.hpp"
-#include "cp-algo/math/karatsuba.hpp"
+#include "cp-algo/math/additive_fft.hpp"
 #include <bits/stdc++.h>
 
 using namespace std;
@@ -21,7 +21,7 @@ void solve() {
     cp_algo::big_vector<f2_64> a(n), b(m);
     for (auto &x : a) cin >> x.r;
     for (auto &x : b) cin >> x.r;
-    auto c = cp_algo::math::karatsuba(a, b);
+    auto c = cp_algo::math::additive_fft::mul(a, b);
     for (auto x : c) cout << x.r << " ";
     cout << "\n";
 }
